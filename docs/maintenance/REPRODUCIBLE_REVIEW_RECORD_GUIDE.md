@@ -73,3 +73,7 @@ The condition is strictly greater than 370. Equality is not sufficient; record t
 ## 18. Explain crossing versus detection
 
 A move can carry a turtle beyond the threshold after its check has already occurred. The next visit is when that crossing can be detected.
+
+## 19. Trace the outer loop flag
+
+When a finish is detected, the race flag is set false. Record that assignment, but do not assume it interrupts the current inner loop.
