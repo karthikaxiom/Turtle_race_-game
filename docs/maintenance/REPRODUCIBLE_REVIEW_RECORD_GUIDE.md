@@ -85,3 +85,7 @@ The participant loop has no break after the finish branch. Remaining participant
 ## 21. Account for multiple result lines
 
 If more than one participant meets the condition during one pass, multiple messages can be emitted. Preserve their order in the evidence record.
+
+## 22. Verify winner identity
+
+The result branch reads the participant's pen color. Do not infer the winner solely from lane position, screen appearance, or the user's guess.
