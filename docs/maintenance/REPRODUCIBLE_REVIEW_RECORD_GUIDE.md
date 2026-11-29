@@ -61,3 +61,7 @@ The movement call uses a random integer from zero through ten on each participan
 ## 15. Avoid false determinism claims
 
 Do not promise an exact winner or duration from an ordinary run. The source does not seed the random generator or persist a replay trace.
+
+## 16. Trace one participant turn
+
+For a selected participant, record the order of threshold check, possible result handling, and movement. This order explains delayed recognition at the finish boundary.
