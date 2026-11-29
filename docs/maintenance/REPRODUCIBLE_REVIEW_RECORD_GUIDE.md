@@ -29,3 +29,7 @@ Capture the operating system, Python version, launch method, and availability of
 ## 7. Check runtime prerequisites
 
 Confirm that the standard-library modules and Tk-based turtle graphics support are available in the chosen Python installation. Do not infer GUI availability from Python installation alone.
+
+## 8. Record the launch command
+
+Save the exact command and working directory used to start the script. This helps distinguish application behavior from path or interpreter selection errors.
