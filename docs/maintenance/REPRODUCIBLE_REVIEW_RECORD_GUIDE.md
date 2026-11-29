@@ -17,3 +17,7 @@ Inspect `main.py` at the recorded revision. Treat explanatory documentation as n
 ## 4. State the review question
 
 Write one testable question for the review, such as whether an empty input skips the race loop. Avoid combining unrelated behaviors into one result.
+
+## 5. Define the review boundary
+
+List the files, functions, runtime stages, and observable outputs included. Explicitly note areas that were not examined.
