@@ -13,3 +13,7 @@ Record the full commit SHA and branch before inspecting behavior. A branch name 
 ## 3. Confirm the source of truth
 
 Inspect `main.py` at the recorded revision. Treat explanatory documentation as navigation and context, not as a substitute for the executable source.
+
+## 4. State the review question
+
+Write one testable question for the review, such as whether an empty input skips the race loop. Avoid combining unrelated behaviors into one result.
