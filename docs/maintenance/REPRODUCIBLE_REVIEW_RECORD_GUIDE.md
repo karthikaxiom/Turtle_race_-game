@@ -97,3 +97,7 @@ The guess is lowercased for comparison, but the source does not trim whitespace 
 ## 24. Distinguish empty and unsupported input
 
 An empty or cancelled value makes the race flag false. A nonempty unsupported value still starts the race and will not match a configured winner color.
+
+## 25. Locate result output
+
+The win/loss message is sent to standard output through `print`. Capture the launching terminal, not just the graphics window.
