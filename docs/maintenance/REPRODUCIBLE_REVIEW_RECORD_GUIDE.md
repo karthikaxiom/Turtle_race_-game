@@ -49,3 +49,7 @@ Note that screen setup and the input dialog occur before turtle creation. A repo
 ## 12. Verify the configured participant set
 
 Compare the six configured colors with the six vertical lane positions. Record order as well as membership because traversal follows the constructed list.
+
+## 13. Record initial placement
+
+The participants begin at x = -370 and use the configured y coordinates. Record observed placement separately from values read in source.
