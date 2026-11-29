@@ -133,3 +133,7 @@ Choose a provisional category: source logic, input interpretation, random progre
 ## 33. Separate observation from interpretation
 
 Write what happened first, then the proposed explanation. Mark an explanation as unconfirmed until evidence supports it.
+
+## 34. Record negative results precisely
+
+If a behavior was not observed, state how many attempts were made and under what conditions. Do not generalize a small sample into proof of impossibility.
