@@ -141,3 +141,7 @@ If a behavior was not observed, state how many attempts were made and under what
 ## 35. Document limitations
 
 List missing GUI access, unavailable logs, incomplete reproduction, or any other constraint that limits confidence. A transparent limitation is better than an unsupported pass claim.
+
+## 36. Link evidence to the revision
+
+Attach the full commit SHA to each evidence set. If source changes during review, restart or clearly split the record by revision.
