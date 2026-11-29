@@ -105,3 +105,7 @@ The win/loss message is sent to standard output through `print`. Capture the lau
 ## 26. Record the terminal state
 
 Note whether the process is still running, has returned to the shell, or is waiting in the screen click handler. These states can look similar from the window alone.
+
+## 27. Verify the close interaction
+
+After the race loop ends or is skipped, the script calls `screen.exitonclick()`. Record whether a click was required and whether the window closed.
