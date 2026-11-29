@@ -121,3 +121,7 @@ Copy exact output lines and retain their order. Include the command prompt conte
 ## 30. Repeat only with a stated purpose
 
 If a second run is needed, state what uncertainty it addresses. Random movement means differences between runs are not automatically regressions.
+
+## 31. Compare runs on equivalent conditions
+
+Keep interpreter, launch method, input, and display environment consistent when comparing behavior. Record unavoidable differences rather than silently treating runs as equivalent.
