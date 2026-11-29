@@ -33,3 +33,7 @@ Confirm that the standard-library modules and Tk-based turtle graphics support a
 ## 8. Record the launch command
 
 Save the exact command and working directory used to start the script. This helps distinguish application behavior from path or interpreter selection errors.
+
+## 9. Separate static and runtime evidence
+
+Label source inspection, command output, screenshots, and observed interactions as different evidence types. A source trace is not proof that a GUI session ran successfully.
