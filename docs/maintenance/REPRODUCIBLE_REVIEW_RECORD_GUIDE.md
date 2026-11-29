@@ -145,3 +145,7 @@ List missing GUI access, unavailable logs, incomplete reproduction, or any other
 ## 36. Link evidence to the revision
 
 Attach the full commit SHA to each evidence set. If source changes during review, restart or clearly split the record by revision.
+
+## 37. Write a reproducible conclusion
+
+Summarize the confirmed behavior, reproduction steps, evidence references, and remaining uncertainty. Keep proposed fixes separate from factual findings.
