@@ -125,3 +125,7 @@ If a second run is needed, state what uncertainty it addresses. Random movement 
 ## 31. Compare runs on equivalent conditions
 
 Keep interpreter, launch method, input, and display environment consistent when comparing behavior. Record unavoidable differences rather than silently treating runs as equivalent.
+
+## 32. Classify the observed symptom
+
+Choose a provisional category: source logic, input interpretation, random progression, GUI/display setup, terminal visibility, or shutdown interaction.
