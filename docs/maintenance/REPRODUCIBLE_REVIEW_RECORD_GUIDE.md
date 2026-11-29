@@ -45,3 +45,7 @@ Record the exact dialog value, including capitalization, leading or trailing spa
 ## 11. Capture startup ordering
 
 Note that screen setup and the input dialog occur before turtle creation. A report about startup should identify which stage was reached before the symptom appeared.
+
+## 12. Verify the configured participant set
+
+Compare the six configured colors with the six vertical lane positions. Record order as well as membership because traversal follows the constructed list.
