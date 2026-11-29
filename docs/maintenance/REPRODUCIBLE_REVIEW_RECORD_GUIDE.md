@@ -65,3 +65,7 @@ Do not promise an exact winner or duration from an ordinary run. The source does
 ## 16. Trace one participant turn
 
 For a selected participant, record the order of threshold check, possible result handling, and movement. This order explains delayed recognition at the finish boundary.
+
+## 17. Check the finish comparison
+
+The condition is strictly greater than 370. Equality is not sufficient; record the observed x coordinate and the comparison being evaluated.
