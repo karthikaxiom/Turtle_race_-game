@@ -53,3 +53,7 @@ Compare the six configured colors with the six vertical lane positions. Record o
 ## 13. Record initial placement
 
 The participants begin at x = -370 and use the configured y coordinates. Record observed placement separately from values read in source.
+
+## 14. Describe movement evidence
+
+The movement call uses a random integer from zero through ten on each participant visit. A single run does not establish a fixed movement sequence.
