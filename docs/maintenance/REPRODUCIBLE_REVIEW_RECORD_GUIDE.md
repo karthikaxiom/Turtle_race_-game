@@ -117,3 +117,7 @@ A screenshot can document visible layout or a dialog, but it cannot prove hidden
 ## 29. Preserve terminal evidence
 
 Copy exact output lines and retain their order. Include the command prompt context where useful, while removing unrelated personal or machine-specific details.
+
+## 30. Repeat only with a stated purpose
+
+If a second run is needed, state what uncertainty it addresses. Random movement means differences between runs are not automatically regressions.
