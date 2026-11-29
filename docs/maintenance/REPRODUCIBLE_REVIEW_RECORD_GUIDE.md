@@ -41,3 +41,7 @@ Label source inspection, command output, screenshots, and observed interactions 
 ## 10. Describe the input precisely
 
 Record the exact dialog value, including capitalization, leading or trailing spaces, and whether the dialog was cancelled. These distinctions matter to the current input handling.
+
+## 11. Capture startup ordering
+
+Note that screen setup and the input dialog occur before turtle creation. A report about startup should identify which stage was reached before the symptom appeared.
