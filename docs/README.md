@@ -52,3 +52,5 @@ This directory explains the behavior of the current implementation in `main.py`.
 - [Operational diagnostics guide](maintenance/OPERATIONAL_DIAGNOSTICS_GUIDE.md) — a source-led guide to investigating startup, GUI, input, movement, output, and shutdown symptoms.
 
 When pages overlap, prefer the maintained overview linked above and check `main.py` before treating any statement as current. Reference notes are supplementary, and dated maintenance records are historical rather than behavioral specifications.
+
+- [Reproducible review record guide](maintenance/REPRODUCIBLE_REVIEW_RECORD_GUIDE.md) — a practical method for recording revision identity, environment, observations, evidence, limitations, and reproducible conclusions.
