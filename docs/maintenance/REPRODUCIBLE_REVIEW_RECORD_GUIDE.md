@@ -5,3 +5,7 @@ This guide defines a consistent way to capture and share evidence about the Turt
 ## 1. Purpose and scope
 
 Use this guide to produce a review record that another maintainer can reproduce without relying on undocumented assumptions. It covers evidence capture and traceability; it does not change or redefine program behavior.
+
+## 2. Identify the reviewed revision
+
+Record the full commit SHA and branch before inspecting behavior. A branch name alone is not a stable identifier because its target can move.
