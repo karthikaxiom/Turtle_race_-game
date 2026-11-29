@@ -137,3 +137,7 @@ Write what happened first, then the proposed explanation. Mark an explanation as
 ## 34. Record negative results precisely
 
 If a behavior was not observed, state how many attempts were made and under what conditions. Do not generalize a small sample into proof of impossibility.
+
+## 35. Document limitations
+
+List missing GUI access, unavailable logs, incomplete reproduction, or any other constraint that limits confidence. A transparent limitation is better than an unsupported pass claim.
