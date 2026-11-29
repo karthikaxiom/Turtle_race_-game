@@ -89,3 +89,7 @@ If more than one participant meets the condition during one pass, multiple messa
 ## 22. Verify winner identity
 
 The result branch reads the participant's pen color. Do not infer the winner solely from lane position, screen appearance, or the user's guess.
+
+## 23. Check guess comparison behavior
+
+The guess is lowercased for comparison, but the source does not trim whitespace or validate against the configured colors. Record the exact value used.
