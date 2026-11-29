@@ -153,3 +153,7 @@ Summarize the confirmed behavior, reproduction steps, evidence references, and r
 ## 38. Review record completeness
 
 Before sharing, check that another maintainer can identify the revision, recreate the environment, follow the steps, and understand which claims are observed versus inferred.
+
+## 39. Close with ownership and follow-up
+
+Name the next review action or explicitly state that none is required. If follow-up work is opened, link it and avoid implying it is already complete.
