@@ -101,3 +101,7 @@ An empty or cancelled value makes the race flag false. A nonempty unsupported va
 ## 25. Locate result output
 
 The win/loss message is sent to standard output through `print`. Capture the launching terminal, not just the graphics window.
+
+## 26. Record the terminal state
+
+Note whether the process is still running, has returned to the shell, or is waiting in the screen click handler. These states can look similar from the window alone.
