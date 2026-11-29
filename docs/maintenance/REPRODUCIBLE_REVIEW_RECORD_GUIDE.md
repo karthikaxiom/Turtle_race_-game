@@ -149,3 +149,7 @@ Attach the full commit SHA to each evidence set. If source changes during review
 ## 37. Write a reproducible conclusion
 
 Summarize the confirmed behavior, reproduction steps, evidence references, and remaining uncertainty. Keep proposed fixes separate from factual findings.
+
+## 38. Review record completeness
+
+Before sharing, check that another maintainer can identify the revision, recreate the environment, follow the steps, and understand which claims are observed versus inferred.
