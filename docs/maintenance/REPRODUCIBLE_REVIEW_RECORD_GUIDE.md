@@ -93,3 +93,7 @@ The result branch reads the participant's pen color. Do not infer the winner sol
 ## 23. Check guess comparison behavior
 
 The guess is lowercased for comparison, but the source does not trim whitespace or validate against the configured colors. Record the exact value used.
+
+## 24. Distinguish empty and unsupported input
+
+An empty or cancelled value makes the race flag false. A nonempty unsupported value still starts the race and will not match a configured winner color.
