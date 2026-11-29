@@ -21,3 +21,7 @@ Write one testable question for the review, such as whether an empty input skips
 ## 5. Define the review boundary
 
 List the files, functions, runtime stages, and observable outputs included. Explicitly note areas that were not examined.
+
+## 6. Record the environment
+
+Capture the operating system, Python version, launch method, and availability of a graphical desktop. Include only details that can affect reproduction.
