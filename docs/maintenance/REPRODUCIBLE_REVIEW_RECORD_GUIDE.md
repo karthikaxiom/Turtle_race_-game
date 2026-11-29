@@ -81,3 +81,7 @@ When a finish is detected, the race flag is set false. Record that assignment, b
 ## 20. Inspect same-pass continuation
 
 The participant loop has no break after the finish branch. Remaining participants can still be processed and moved before the outer loop condition is checked again.
+
+## 21. Account for multiple result lines
+
+If more than one participant meets the condition during one pass, multiple messages can be emitted. Preserve their order in the evidence record.
