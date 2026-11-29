@@ -113,3 +113,7 @@ After the race loop ends or is skipped, the script calls `screen.exitonclick()`.
 ## 28. Use screenshots carefully
 
 A screenshot can document visible layout or a dialog, but it cannot prove hidden control flow, random values, or terminal output that is outside the captured frame.
+
+## 29. Preserve terminal evidence
+
+Copy exact output lines and retain their order. Include the command prompt context where useful, while removing unrelated personal or machine-specific details.
