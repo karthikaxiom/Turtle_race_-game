@@ -57,3 +57,7 @@ The participants begin at x = -370 and use the configured y coordinates. Record 
 ## 14. Describe movement evidence
 
 The movement call uses a random integer from zero through ten on each participant visit. A single run does not establish a fixed movement sequence.
+
+## 15. Avoid false determinism claims
+
+Do not promise an exact winner or duration from an ordinary run. The source does not seed the random generator or persist a replay trace.
