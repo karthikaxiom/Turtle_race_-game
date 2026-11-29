@@ -37,3 +37,7 @@ Save the exact command and working directory used to start the script. This help
 ## 9. Separate static and runtime evidence
 
 Label source inspection, command output, screenshots, and observed interactions as different evidence types. A source trace is not proof that a GUI session ran successfully.
+
+## 10. Describe the input precisely
+
+Record the exact dialog value, including capitalization, leading or trailing spaces, and whether the dialog was cancelled. These distinctions matter to the current input handling.
