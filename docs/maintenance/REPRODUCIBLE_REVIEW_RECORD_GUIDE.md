@@ -9,3 +9,7 @@ Use this guide to produce a review record that another maintainer can reproduce 
 ## 2. Identify the reviewed revision
 
 Record the full commit SHA and branch before inspecting behavior. A branch name alone is not a stable identifier because its target can move.
+
+## 3. Confirm the source of truth
+
+Inspect `main.py` at the recorded revision. Treat explanatory documentation as navigation and context, not as a substitute for the executable source.
