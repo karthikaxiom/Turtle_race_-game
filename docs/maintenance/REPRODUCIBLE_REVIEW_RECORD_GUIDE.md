@@ -25,3 +25,7 @@ List the files, functions, runtime stages, and observable outputs included. Expl
 ## 6. Record the environment
 
 Capture the operating system, Python version, launch method, and availability of a graphical desktop. Include only details that can affect reproduction.
+
+## 7. Check runtime prerequisites
+
+Confirm that the standard-library modules and Tk-based turtle graphics support are available in the chosen Python installation. Do not infer GUI availability from Python installation alone.
