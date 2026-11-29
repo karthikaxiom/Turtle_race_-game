@@ -77,3 +77,7 @@ A move can carry a turtle beyond the threshold after its check has already occur
 ## 19. Trace the outer loop flag
 
 When a finish is detected, the race flag is set false. Record that assignment, but do not assume it interrupts the current inner loop.
+
+## 20. Inspect same-pass continuation
+
+The participant loop has no break after the finish branch. Remaining participants can still be processed and moved before the outer loop condition is checked again.
