@@ -129,3 +129,7 @@ Keep interpreter, launch method, input, and display environment consistent when 
 ## 32. Classify the observed symptom
 
 Choose a provisional category: source logic, input interpretation, random progression, GUI/display setup, terminal visibility, or shutdown interaction.
+
+## 33. Separate observation from interpretation
+
+Write what happened first, then the proposed explanation. Mark an explanation as unconfirmed until evidence supports it.
