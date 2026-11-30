@@ -53,3 +53,7 @@ When input handling changes, state what values are accepted and how cancellation
 ## 13. Explain participant changes
 
 If the number, color, or order of turtles changes, describe the visible participant impact and verify that configuration and placement remain consistent.
+
+## 14. Explain movement changes
+
+If movement logic changes, describe the range or rule that users can observe. Distinguish a changed random range from a claim that a particular turtle will win.
