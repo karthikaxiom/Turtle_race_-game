@@ -105,3 +105,7 @@ Include reproducible unresolved issues that materially affect use. Link each iss
 ## 26. Avoid overstating fixes
 
 For a fix, describe the symptom addressed and the evidence that confirms it. Do not claim all related failures are eliminated unless the scope was tested.
+
+## 27. Link authoritative references
+
+Link the release tag, comparison, relevant documentation, and issue records. Prefer stable repository URLs over copied fragments that can become stale.
