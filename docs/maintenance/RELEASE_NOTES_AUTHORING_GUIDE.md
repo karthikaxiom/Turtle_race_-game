@@ -121,3 +121,7 @@ Replace vague terms such as 'improved', 'optimized', or 'fully fixed' with speci
 ## 30. Use a repeatable note structure
 
 A practical structure is: summary, user-visible changes, maintenance, verification, known limitations, and setup or compatibility notes. Omit empty headings rather than filling them with generic text.
+
+## 31. Perform a final source-to-note check
+
+For every factual sentence, identify the source change or evidence that supports it. Remove claims that cannot be traced to the release target.
