@@ -45,3 +45,7 @@ Do not claim the race is faster, fairer, more reliable, or more accessible unles
 ## 11. State unchanged behavior when relevant
 
 If a release is documentation-only, say that runtime behavior is unchanged. This is clearer than allowing readers to infer that the program has new features.
+
+## 12. Describe input behavior accurately
+
+When input handling changes, state what values are accepted and how cancellation or empty input behaves. Do not promise validation or normalization that the source does not implement.
