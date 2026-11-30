@@ -113,3 +113,7 @@ Link the release tag, comparison, relevant documentation, and issue records. Pre
 ## 28. Keep version metadata consistent
 
 Check that the release title, tag, date, and commit reference agree. If the repository has no formal version tag, identify the exact commit instead of inventing a version number.
+
+## 29. Review wording for ambiguity
+
+Replace vague terms such as 'improved', 'optimized', or 'fully fixed' with specific behavior. Define technical terms that a non-maintainer reader may not know.
