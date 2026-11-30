@@ -77,3 +77,7 @@ Mention the Python runtime and graphical support requirements when a release cha
 ## 19. Describe platform limitations
 
 State known display or GUI constraints only when they are confirmed and relevant. Separate a platform limitation from a defect in the program logic.
+
+## 20. Summarize verification honestly
+
+List the checks actually performed, such as source inspection, automated checks, or a manual GUI run. Do not turn an intended test plan into a passed result.
