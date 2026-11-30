@@ -125,3 +125,7 @@ A practical structure is: summary, user-visible changes, maintenance, verificati
 ## 31. Perform a final source-to-note check
 
 For every factual sentence, identify the source change or evidence that supports it. Remove claims that cannot be traced to the release target.
+
+## 32. Preserve release-note history
+
+Keep published notes associated with the release they describe. When correcting a note, make the correction visible rather than silently rewriting historical claims.
