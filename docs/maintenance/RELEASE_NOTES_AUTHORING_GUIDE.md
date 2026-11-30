@@ -29,3 +29,7 @@ Decide whether the note is aimed at a player, a person running the script, or a 
 ## 7. Lead with the practical outcome
 
 Begin with the most useful user-visible result. Avoid leading with internal commit counts, file names, or implementation trivia unless the audience is maintainers.
+
+## 8. Describe changes in plain language
+
+Translate code-level edits into observable effects. If a change has no user-visible effect, label it as maintenance or documentation rather than implying a gameplay improvement.
