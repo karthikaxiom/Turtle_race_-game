@@ -54,3 +54,5 @@ This directory explains the behavior of the current implementation in `main.py`.
 When pages overlap, prefer the maintained overview linked above and check `main.py` before treating any statement as current. Reference notes are supplementary, and dated maintenance records are historical rather than behavioral specifications.
 
 - [Reproducible review record guide](maintenance/REPRODUCIBLE_REVIEW_RECORD_GUIDE.md) — a practical method for recording revision identity, environment, observations, evidence, limitations, and reproducible conclusions.
+
+- [Release notes authoring guide](maintenance/RELEASE_NOTES_AUTHORING_GUIDE.md) — a source-led method for writing accurate, audience-focused release notes with clear verification and limitation statements.
