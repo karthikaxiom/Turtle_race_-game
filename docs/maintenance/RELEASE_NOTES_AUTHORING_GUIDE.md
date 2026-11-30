@@ -9,3 +9,7 @@ Use this guide to prepare concise release notes that explain what changed for us
 ## 2. Choose the release boundary
 
 Identify the exact commit or tag being described and the previous release used for comparison. Do not describe an open-ended branch as though it were a finalized release.
+
+## 3. Verify the comparison range
+
+Inspect the commits and changed files between the two release references. Confirm that the range is complete and that merge commits or reverted work are interpreted correctly.
