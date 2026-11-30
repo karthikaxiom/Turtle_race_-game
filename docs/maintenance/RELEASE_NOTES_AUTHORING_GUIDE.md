@@ -21,3 +21,7 @@ Review the implementation at the release target, not only intermediate commits. 
 ## 5. Separate shipped work from proposals
 
 Include only changes present in the target revision. Keep planned improvements, unmerged pull requests, and ideas in a separate roadmap or issue.
+
+## 6. Write for the intended reader
+
+Decide whether the note is aimed at a player, a person running the script, or a maintainer. Explain technical details only to the extent that they help that reader act.
