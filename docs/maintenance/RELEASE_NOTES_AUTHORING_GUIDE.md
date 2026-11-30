@@ -93,3 +93,7 @@ If movement remains random, avoid fixed race-duration or winner guarantees. If r
 ## 23. Call out compatibility impact
 
 State whether existing launch commands, Python versions, input expectations, or file layouts need to change. If there is no known migration, say so only after checking.
+
+## 24. Provide upgrade or setup steps
+
+Give the minimum actions needed to use the release, such as obtaining the updated source or installing a required runtime component. Do not invent package installation steps.
