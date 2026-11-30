@@ -37,3 +37,7 @@ Translate code-level edits into observable effects. If a change has no user-visi
 ## 9. Distinguish features from maintenance
 
 Use separate headings for new behavior, behavior changes, fixes, maintenance, and documentation. This prevents a documentation addition from being mistaken for a runtime feature.
+
+## 10. Avoid unsupported benefit claims
+
+Do not claim the race is faster, fairer, more reliable, or more accessible unless the implementation and evidence support that statement.
