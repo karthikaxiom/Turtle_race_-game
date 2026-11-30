@@ -33,3 +33,7 @@ Begin with the most useful user-visible result. Avoid leading with internal comm
 ## 8. Describe changes in plain language
 
 Translate code-level edits into observable effects. If a change has no user-visible effect, label it as maintenance or documentation rather than implying a gameplay improvement.
+
+## 9. Distinguish features from maintenance
+
+Use separate headings for new behavior, behavior changes, fixes, maintenance, and documentation. This prevents a documentation addition from being mistaken for a runtime feature.
