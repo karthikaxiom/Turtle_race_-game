@@ -13,3 +13,7 @@ Identify the exact commit or tag being described and the previous release used f
 ## 3. Verify the comparison range
 
 Inspect the commits and changed files between the two release references. Confirm that the range is complete and that merge commits or reverted work are interpreted correctly.
+
+## 4. Read the final source state
+
+Review the implementation at the release target, not only intermediate commits. A later change in the same range may alter or remove an earlier behavior.
