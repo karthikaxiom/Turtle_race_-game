@@ -57,3 +57,7 @@ If the number, color, or order of turtles changes, describe the visible particip
 ## 14. Explain movement changes
 
 If movement logic changes, describe the range or rule that users can observe. Distinguish a changed random range from a claim that a particular turtle will win.
+
+## 15. Describe finish-line changes
+
+State the actual threshold and comparison semantics when they matter to the release. Avoid ambiguous phrases such as 'crosses the line immediately' if detection occurs on a later loop visit.
