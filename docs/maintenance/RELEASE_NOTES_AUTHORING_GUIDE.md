@@ -49,3 +49,7 @@ If a release is documentation-only, say that runtime behavior is unchanged. This
 ## 12. Describe input behavior accurately
 
 When input handling changes, state what values are accepted and how cancellation or empty input behaves. Do not promise validation or normalization that the source does not implement.
+
+## 13. Explain participant changes
+
+If the number, color, or order of turtles changes, describe the visible participant impact and verify that configuration and placement remain consistent.
