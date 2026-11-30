@@ -65,3 +65,7 @@ State the actual threshold and comparison semantics when they matter to the rele
 ## 16. Explain result-output changes
 
 Identify whether result messages appear in the terminal, graphics window, or another surface. Do not imply an on-screen announcement when output is printed to the console.
+
+## 17. Document shutdown changes
+
+If close behavior changes, explain the user interaction required and the circumstances in which the window exits. Do not conflate race completion with window closure.
