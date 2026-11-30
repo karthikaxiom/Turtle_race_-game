@@ -81,3 +81,7 @@ State known display or GUI constraints only when they are confirmed and relevant
 ## 20. Summarize verification honestly
 
 List the checks actually performed, such as source inspection, automated checks, or a manual GUI run. Do not turn an intended test plan into a passed result.
+
+## 21. Record untested areas
+
+Mention meaningful areas that were not exercised, especially where GUI availability or nondeterministic movement limits confidence. Keep this section factual and proportionate.
