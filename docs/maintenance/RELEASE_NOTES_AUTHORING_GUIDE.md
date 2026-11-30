@@ -89,3 +89,7 @@ Mention meaningful areas that were not exercised, especially where GUI availabil
 ## 22. Explain randomness to readers
 
 If movement remains random, avoid fixed race-duration or winner guarantees. If randomness changes, describe the new mechanism without promising deterministic outcomes unless a seed or replay feature exists.
+
+## 23. Call out compatibility impact
+
+State whether existing launch commands, Python versions, input expectations, or file layouts need to change. If there is no known migration, say so only after checking.
