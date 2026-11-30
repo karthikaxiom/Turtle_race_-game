@@ -61,3 +61,7 @@ If movement logic changes, describe the range or rule that users can observe. Di
 ## 15. Describe finish-line changes
 
 State the actual threshold and comparison semantics when they matter to the release. Avoid ambiguous phrases such as 'crosses the line immediately' if detection occurs on a later loop visit.
+
+## 16. Explain result-output changes
+
+Identify whether result messages appear in the terminal, graphics window, or another surface. Do not imply an on-screen announcement when output is printed to the console.
