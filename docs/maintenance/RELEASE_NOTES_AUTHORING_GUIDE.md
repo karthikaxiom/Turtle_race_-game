@@ -41,3 +41,7 @@ Use separate headings for new behavior, behavior changes, fixes, maintenance, an
 ## 10. Avoid unsupported benefit claims
 
 Do not claim the race is faster, fairer, more reliable, or more accessible unless the implementation and evidence support that statement.
+
+## 11. State unchanged behavior when relevant
+
+If a release is documentation-only, say that runtime behavior is unchanged. This is clearer than allowing readers to infer that the program has new features.
