@@ -97,3 +97,7 @@ State whether existing launch commands, Python versions, input expectations, or 
 ## 24. Provide upgrade or setup steps
 
 Give the minimum actions needed to use the release, such as obtaining the updated source or installing a required runtime component. Do not invent package installation steps.
+
+## 25. Identify known issues
+
+Include reproducible unresolved issues that materially affect use. Link each issue to its tracker entry when available rather than presenting speculation as a defect.
