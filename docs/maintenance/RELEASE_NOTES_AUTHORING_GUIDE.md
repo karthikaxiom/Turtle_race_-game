@@ -17,3 +17,7 @@ Inspect the commits and changed files between the two release references. Confir
 ## 4. Read the final source state
 
 Review the implementation at the release target, not only intermediate commits. A later change in the same range may alter or remove an earlier behavior.
+
+## 5. Separate shipped work from proposals
+
+Include only changes present in the target revision. Keep planned improvements, unmerged pull requests, and ideas in a separate roadmap or issue.
