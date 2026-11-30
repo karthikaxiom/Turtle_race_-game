@@ -85,3 +85,7 @@ List the checks actually performed, such as source inspection, automated checks,
 ## 21. Record untested areas
 
 Mention meaningful areas that were not exercised, especially where GUI availability or nondeterministic movement limits confidence. Keep this section factual and proportionate.
+
+## 22. Explain randomness to readers
+
+If movement remains random, avoid fixed race-duration or winner guarantees. If randomness changes, describe the new mechanism without promising deterministic outcomes unless a seed or replay feature exists.
