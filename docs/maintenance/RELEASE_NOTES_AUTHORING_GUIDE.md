@@ -25,3 +25,7 @@ Include only changes present in the target revision. Keep planned improvements, 
 ## 6. Write for the intended reader
 
 Decide whether the note is aimed at a player, a person running the script, or a maintainer. Explain technical details only to the extent that they help that reader act.
+
+## 7. Lead with the practical outcome
+
+Begin with the most useful user-visible result. Avoid leading with internal commit counts, file names, or implementation trivia unless the audience is maintainers.
