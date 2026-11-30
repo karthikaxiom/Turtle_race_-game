@@ -109,3 +109,7 @@ For a fix, describe the symptom addressed and the evidence that confirms it. Do 
 ## 27. Link authoritative references
 
 Link the release tag, comparison, relevant documentation, and issue records. Prefer stable repository URLs over copied fragments that can become stale.
+
+## 28. Keep version metadata consistent
+
+Check that the release title, tag, date, and commit reference agree. If the repository has no formal version tag, identify the exact commit instead of inventing a version number.
