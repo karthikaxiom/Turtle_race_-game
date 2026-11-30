@@ -69,3 +69,7 @@ Identify whether result messages appear in the terminal, graphics window, or ano
 ## 17. Document shutdown changes
 
 If close behavior changes, explain the user interaction required and the circumstances in which the window exits. Do not conflate race completion with window closure.
+
+## 18. List runtime prerequisites
+
+Mention the Python runtime and graphical support requirements when a release changes setup expectations. Avoid listing optional tools as mandatory dependencies.
