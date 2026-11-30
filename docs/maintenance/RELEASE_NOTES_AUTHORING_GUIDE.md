@@ -117,3 +117,7 @@ Check that the release title, tag, date, and commit reference agree. If the repo
 ## 29. Review wording for ambiguity
 
 Replace vague terms such as 'improved', 'optimized', or 'fully fixed' with specific behavior. Define technical terms that a non-maintainer reader may not know.
+
+## 30. Use a repeatable note structure
+
+A practical structure is: summary, user-visible changes, maintenance, verification, known limitations, and setup or compatibility notes. Omit empty headings rather than filling them with generic text.
