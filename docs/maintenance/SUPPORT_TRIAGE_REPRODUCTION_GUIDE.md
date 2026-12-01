@@ -237,3 +237,7 @@ The source lowercases the guess for comparison, but lowercasing does not correct
 ## 59. Check result wording verbatim
 
 Compare the full printed win/loss sentence, including the reported color, with the source branch. Record terminal encoding or truncation if the displayed text differs.
+
+## 60. Avoid relying on visual lane order alone
+
+Use the configured color list and y-position list as the source of participant identity. Screenshots, themes, or display rendering can make color perception ambiguous.
