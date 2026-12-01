@@ -249,3 +249,7 @@ A turtle that appears stationary for one moment may have received a zero movemen
 ## 62. Distinguish slow rendering from no movement
 
 Allow the interface a reasonable observation interval and note whether the window is responsive. Do not infer that the loop has stopped solely because movement is not immediately visible.
+
+## 63. Check the event-loop context
+
+The turtle graphics window relies on its GUI event handling. Record whether the window becomes responsive after the expected interaction, and avoid assuming that terminal output alone describes GUI responsiveness.
