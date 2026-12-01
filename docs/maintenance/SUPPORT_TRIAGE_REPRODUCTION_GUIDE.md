@@ -273,3 +273,7 @@ If a local runtime adjustment is needed, record the original setting and the exa
 ## 68. Keep logs privacy-conscious
 
 Include only information needed to investigate the behavior. Remove unrelated personal data, credentials, and private paths before sharing logs or screenshots.
+
+## 69. Avoid collecting secrets
+
+Never request passwords, access tokens, or account credentials as part of application triage. A local reproduction should not require disclosure of secrets.
