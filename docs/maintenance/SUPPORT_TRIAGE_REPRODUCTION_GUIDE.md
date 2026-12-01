@@ -253,3 +253,7 @@ Allow the interface a reasonable observation interval and note whether the windo
 ## 63. Check the event-loop context
 
 The turtle graphics window relies on its GUI event handling. Record whether the window becomes responsive after the expected interaction, and avoid assuming that terminal output alone describes GUI responsiveness.
+
+## 64. Record resource constraints
+
+If the application is run on a constrained or remote machine, note CPU load and session conditions. Treat resource pressure as a possible environmental factor, not a confirmed cause without supporting evidence.
