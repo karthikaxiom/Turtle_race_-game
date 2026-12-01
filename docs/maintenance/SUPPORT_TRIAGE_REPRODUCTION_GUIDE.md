@@ -205,3 +205,7 @@ Confirm that an earlier application instance is not being mistaken for the curre
 ## 51. Verify the active interpreter
 
 When behavior differs between machines or launch methods, record the executable path and Python version used by the actual process rather than relying on the version installed most recently.
+
+## 52. Confirm module availability
+
+Check that the active Python environment can import the standard-library modules used by the script. Record the exact import error if an import fails.
