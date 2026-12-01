@@ -305,3 +305,7 @@ A potentially serious symptom can still have an uncertain cause. Record impact a
 ## 76. Identify a safe workaround
 
 If a workaround is known, state its exact conditions and limitations. Do not recommend bypassing runtime safeguards or making unreviewed code changes merely to close a support case.
+
+## 77. Record workaround side effects
+
+Note whether a workaround changes launch steps, input behavior, window handling, or the evidence available for later diagnosis. A workaround is not equivalent to a verified fix.
