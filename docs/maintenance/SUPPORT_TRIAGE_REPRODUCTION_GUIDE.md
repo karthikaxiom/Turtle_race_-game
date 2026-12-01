@@ -297,3 +297,7 @@ A request for faster movement, different colors, or another result presentation 
 ## 74. Prioritize by user impact
 
 Describe who is blocked and which part of the application is affected. Prioritization should reflect the demonstrated impact and scope, not only the intensity of the wording in a report.
+
+## 75. Separate severity from confidence
+
+A potentially serious symptom can still have an uncertain cause. Record impact and confidence independently so urgency does not become mistaken certainty.
