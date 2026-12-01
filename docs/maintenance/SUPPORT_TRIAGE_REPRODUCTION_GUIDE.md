@@ -265,3 +265,7 @@ When practical, repeat the same revision and steps in a separate environment kno
 ## 66. Do not modify dependencies without evidence
 
 The script imports only `turtle` and `random`. Before adding packages or changing dependency files, identify a concrete requirement or failure that justifies the change.
+
+## 67. Keep environment repair reversible
+
+If a local runtime adjustment is needed, record the original setting and the exact change. Prefer a reversible environment-level correction over an unrelated source edit.
