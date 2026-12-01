@@ -261,3 +261,7 @@ If the application is run on a constrained or remote machine, note CPU load and 
 ## 65. Compare a known-good environment
 
 When practical, repeat the same revision and steps in a separate environment known to support Tk. Keep the comparison controlled and record any differences in interpreter or display setup.
+
+## 66. Do not modify dependencies without evidence
+
+The script imports only `turtle` and `random`. Before adding packages or changing dependency files, identify a concrete requirement or failure that justifies the change.
