@@ -241,3 +241,7 @@ Compare the full printed win/loss sentence, including the reported color, with t
 ## 60. Avoid relying on visual lane order alone
 
 Use the configured color list and y-position list as the source of participant identity. Screenshots, themes, or display rendering can make color perception ambiguous.
+
+## 61. Note movement observations carefully
+
+A turtle that appears stationary for one moment may have received a zero movement step. Observe multiple turns before treating a single pause as a failure.
