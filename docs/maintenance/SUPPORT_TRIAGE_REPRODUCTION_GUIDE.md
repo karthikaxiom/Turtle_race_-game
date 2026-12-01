@@ -213,3 +213,7 @@ Check that the active Python environment can import the standard-library modules
 ## 53. Separate installation from configuration
 
 A missing GUI toolkit, an unavailable display, and an application configuration issue are distinct categories. Gather evidence for the specific category before proposing remediation.
+
+## 54. Record display conditions
+
+Note display resolution, scaling, remote-desktop use, and whether the session is local or remote when window sizing or visibility is part of the report.
