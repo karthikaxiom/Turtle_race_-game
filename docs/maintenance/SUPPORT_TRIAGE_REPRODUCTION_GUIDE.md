@@ -337,3 +337,7 @@ Use direct language such as 'not yet reproduced' or 'consistent with the current
 ## 84. Close the reporter feedback loop
 
 Share the disposition, the revision tested, and any remaining limitation with the reporter. If more information is required, ask for a specific missing observation rather than a broad request to investigate further.
+
+## 85. Retain only useful case evidence
+
+Keep the minimal steps, relevant output, environment details, and source references needed for future review. Remove duplicate or unrelated material while preserving the original record where retention is required.
