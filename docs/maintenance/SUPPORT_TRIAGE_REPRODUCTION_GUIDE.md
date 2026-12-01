@@ -269,3 +269,7 @@ The script imports only `turtle` and `random`. Before adding packages or changin
 ## 67. Keep environment repair reversible
 
 If a local runtime adjustment is needed, record the original setting and the exact change. Prefer a reversible environment-level correction over an unrelated source edit.
+
+## 68. Keep logs privacy-conscious
+
+Include only information needed to investigate the behavior. Remove unrelated personal data, credentials, and private paths before sharing logs or screenshots.
