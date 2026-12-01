@@ -225,3 +225,7 @@ If the application appears not to respond, verify whether its window is behind a
 ## 56. Observe input dialog focus
 
 Record whether the input dialog receives keyboard focus and whether the user can submit it. Keep focus problems separate from the value returned after submission.
+
+## 57. Record exact input characters
+
+For comparison failures, preserve capitalization, spaces, punctuation, and the complete entered string. Avoid replacing the input with a normalized example in the evidence record.
