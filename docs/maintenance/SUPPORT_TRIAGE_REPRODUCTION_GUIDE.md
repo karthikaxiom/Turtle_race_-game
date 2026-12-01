@@ -325,3 +325,7 @@ Record the exact commit containing the proposed fix and confirm that the reprodu
 ## 81. Review adjacent execution paths
 
 If a change touches input handling, check both non-empty and empty input paths. If it touches race-loop behavior, consider finish detection, same-pass continuation, and result output as related review areas.
+
+## 82. Preserve the original issue record
+
+Do not replace the initial report with a later interpretation. Append reproduction findings, clarifications, and disposition so the history of the investigation remains understandable.
