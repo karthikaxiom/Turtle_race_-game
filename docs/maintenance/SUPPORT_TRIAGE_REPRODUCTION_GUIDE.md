@@ -329,3 +329,7 @@ If a change touches input handling, check both non-empty and empty input paths. 
 ## 82. Preserve the original issue record
 
 Do not replace the initial report with a later interpretation. Append reproduction findings, clarifications, and disposition so the history of the investigation remains understandable.
+
+## 83. Communicate uncertainty plainly
+
+Use direct language such as 'not yet reproduced' or 'consistent with the current source' when evidence is incomplete. Avoid definitive root-cause statements until the cause is demonstrated.
