@@ -281,3 +281,7 @@ Never request passwords, access tokens, or account credentials as part of applic
 ## 70. Label attachments consistently
 
 Use filenames that identify the issue, revision, and evidence type without embedding personal information. Keep original files unchanged when creating redacted copies.
+
+## 71. Maintain an evidence chronology
+
+Order observations by time: launch, dialog interaction, first visible movement, finish detection, printed result, and shutdown. This helps reviewers understand the sequence without inferring missing events.
