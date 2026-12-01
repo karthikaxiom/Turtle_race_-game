@@ -193,3 +193,7 @@ A screenshot should include enough of the application window to identify the sta
 ## 48. Preserve exception tracebacks
 
 Copy the complete traceback, including exception type and call locations. The final line alone may not identify the original failure point.
+
+## 49. Distinguish warnings from exceptions
+
+Record whether a message is a warning, informational output, or an exception that stops execution. Do not describe every terminal message as a crash.
