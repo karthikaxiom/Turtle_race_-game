@@ -177,3 +177,7 @@ Classify the report as reproduced, not reproduced, environment-blocked, or requi
 ## 44. Create a minimal reproduction
 
 Reduce the steps to the smallest sequence that still produces the symptom. Keep the original longer sequence in the case record so the reduction remains traceable.
+
+## 45. Distinguish intermittent from random behavior
+
+State whether the symptom occurs on every attempt or only some attempts. Random movement can change race timing, but it does not by itself explain unrelated startup or GUI errors.
