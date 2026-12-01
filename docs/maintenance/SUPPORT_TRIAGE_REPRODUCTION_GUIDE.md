@@ -301,3 +301,7 @@ Describe who is blocked and which part of the application is affected. Prioritiz
 ## 75. Separate severity from confidence
 
 A potentially serious symptom can still have an uncertain cause. Record impact and confidence independently so urgency does not become mistaken certainty.
+
+## 76. Identify a safe workaround
+
+If a workaround is known, state its exact conditions and limitations. Do not recommend bypassing runtime safeguards or making unreviewed code changes merely to close a support case.
