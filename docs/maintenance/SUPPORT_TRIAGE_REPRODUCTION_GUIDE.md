@@ -257,3 +257,7 @@ The turtle graphics window relies on its GUI event handling. Record whether the 
 ## 64. Record resource constraints
 
 If the application is run on a constrained or remote machine, note CPU load and session conditions. Treat resource pressure as a possible environmental factor, not a confirmed cause without supporting evidence.
+
+## 65. Compare a known-good environment
+
+When practical, repeat the same revision and steps in a separate environment known to support Tk. Keep the comparison controlled and record any differences in interpreter or display setup.
