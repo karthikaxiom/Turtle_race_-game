@@ -321,3 +321,7 @@ Repeat the original reproduction steps against the candidate revision and compar
 ## 80. Confirm the fix is in the tested revision
 
 Record the exact commit containing the proposed fix and confirm that the reproduction environment is running that revision. Avoid validating an uncommitted local edit while reporting the result as a repository fix.
+
+## 81. Review adjacent execution paths
+
+If a change touches input handling, check both non-empty and empty input paths. If it touches race-loop behavior, consider finish detection, same-pass continuation, and result output as related review areas.
