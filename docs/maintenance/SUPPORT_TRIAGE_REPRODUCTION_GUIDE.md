@@ -201,3 +201,7 @@ Record whether a message is a warning, informational output, or an exception tha
 ## 50. Check for stale processes
 
 Confirm that an earlier application instance is not being mistaken for the current attempt. Record how the prior window or process was closed before starting a fresh reproduction.
+
+## 51. Verify the active interpreter
+
+When behavior differs between machines or launch methods, record the executable path and Python version used by the actual process rather than relying on the version installed most recently.
