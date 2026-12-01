@@ -181,3 +181,7 @@ Reduce the steps to the smallest sequence that still produces the symptom. Keep 
 ## 45. Distinguish intermittent from random behavior
 
 State whether the symptom occurs on every attempt or only some attempts. Random movement can change race timing, but it does not by itself explain unrelated startup or GUI errors.
+
+## 46. Record timing as approximate
+
+If timing matters, note when the dialog appears, when movement begins, and when output is printed. Use approximate observations unless a reliable timestamping method was used.
