@@ -229,3 +229,7 @@ Record whether the input dialog receives keyboard focus and whether the user can
 ## 57. Record exact input characters
 
 For comparison failures, preserve capitalization, spaces, punctuation, and the complete entered string. Avoid replacing the input with a normalized example in the evidence record.
+
+## 58. Distinguish case from spelling
+
+The source lowercases the guess for comparison, but lowercasing does not correct misspellings or map aliases to configured colors. Record these as separate input conditions.
