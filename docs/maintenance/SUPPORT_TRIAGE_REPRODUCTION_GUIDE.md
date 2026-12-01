@@ -309,3 +309,7 @@ If a workaround is known, state its exact conditions and limitations. Do not rec
 ## 77. Record workaround side effects
 
 Note whether a workaround changes launch steps, input behavior, window handling, or the evidence available for later diagnosis. A workaround is not equivalent to a verified fix.
+
+## 78. Define a retest trigger
+
+State which change or new evidence should cause the issue to be retested, such as a source revision, interpreter change, GUI installation, or clarified reproduction step.
