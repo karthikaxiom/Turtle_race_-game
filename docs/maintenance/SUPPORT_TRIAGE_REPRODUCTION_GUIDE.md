@@ -245,3 +245,7 @@ Use the configured color list and y-position list as the source of participant i
 ## 61. Note movement observations carefully
 
 A turtle that appears stationary for one moment may have received a zero movement step. Observe multiple turns before treating a single pause as a failure.
+
+## 62. Distinguish slow rendering from no movement
+
+Allow the interface a reasonable observation interval and note whether the window is responsive. Do not infer that the loop has stopped solely because movement is not immediately visible.
