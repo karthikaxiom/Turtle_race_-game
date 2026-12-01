@@ -56,3 +56,4 @@ When pages overlap, prefer the maintained overview linked above and check `main.
 - [Reproducible review record guide](maintenance/REPRODUCIBLE_REVIEW_RECORD_GUIDE.md) — a practical method for recording revision identity, environment, observations, evidence, limitations, and reproducible conclusions.
 
 - [Release notes authoring guide](maintenance/RELEASE_NOTES_AUTHORING_GUIDE.md) — a source-led method for writing accurate, audience-focused release notes with clear verification and limitation statements.
+- [Support triage and reproduction guide](maintenance/SUPPORT_TRIAGE_REPRODUCTION_GUIDE.md) — an evidence-led workflow for classifying reports, reproducing symptoms, recording environment details, and communicating dispositions.
