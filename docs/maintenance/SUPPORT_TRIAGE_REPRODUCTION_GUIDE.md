@@ -221,3 +221,7 @@ Note display resolution, scaling, remote-desktop use, and whether the session is
 ## 55. Check window focus and visibility
 
 If the application appears not to respond, verify whether its window is behind another window, minimized, or outside the visible desktop before concluding that the program is frozen.
+
+## 56. Observe input dialog focus
+
+Record whether the input dialog receives keyboard focus and whether the user can submit it. Keep focus problems separate from the value returned after submission.
