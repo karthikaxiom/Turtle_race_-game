@@ -185,3 +185,7 @@ State whether the symptom occurs on every attempt or only some attempts. Random 
 ## 46. Record timing as approximate
 
 If timing matters, note when the dialog appears, when movement begins, and when output is printed. Use approximate observations unless a reliable timestamping method was used.
+
+## 47. Capture screenshots with context
+
+A screenshot should include enough of the application window to identify the state being reported. Pair it with the input, revision, and terminal output because an image alone may omit important execution details.
