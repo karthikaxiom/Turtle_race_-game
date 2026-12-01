@@ -289,3 +289,7 @@ Order observations by time: launch, dialog interaction, first visible movement, 
 ## 72. Record expected and actual separately
 
 Write the expected outcome and the actual outcome in separate fields. If expected behavior is not specified by the source or product owner, label it as an expectation supplied by the reporter.
+
+## 73. Avoid converting preference into defect
+
+A request for faster movement, different colors, or another result presentation may be a feature suggestion rather than a defect. Classify it separately unless current documented behavior is violated.
