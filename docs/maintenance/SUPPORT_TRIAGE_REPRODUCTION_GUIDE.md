@@ -333,3 +333,7 @@ Do not replace the initial report with a later interpretation. Append reproducti
 ## 83. Communicate uncertainty plainly
 
 Use direct language such as 'not yet reproduced' or 'consistent with the current source' when evidence is incomplete. Avoid definitive root-cause statements until the cause is demonstrated.
+
+## 84. Close the reporter feedback loop
+
+Share the disposition, the revision tested, and any remaining limitation with the reporter. If more information is required, ask for a specific missing observation rather than a broad request to investigate further.
