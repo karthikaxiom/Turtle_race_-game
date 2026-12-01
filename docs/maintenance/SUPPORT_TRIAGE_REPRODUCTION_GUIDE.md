@@ -285,3 +285,7 @@ Use filenames that identify the issue, revision, and evidence type without embed
 ## 71. Maintain an evidence chronology
 
 Order observations by time: launch, dialog interaction, first visible movement, finish detection, printed result, and shutdown. This helps reviewers understand the sequence without inferring missing events.
+
+## 72. Record expected and actual separately
+
+Write the expected outcome and the actual outcome in separate fields. If expected behavior is not specified by the source or product owner, label it as an expectation supplied by the reporter.
