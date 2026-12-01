@@ -217,3 +217,7 @@ A missing GUI toolkit, an unavailable display, and an application configuration 
 ## 54. Record display conditions
 
 Note display resolution, scaling, remote-desktop use, and whether the session is local or remote when window sizing or visibility is part of the report.
+
+## 55. Check window focus and visibility
+
+If the application appears not to respond, verify whether its window is behind another window, minimized, or outside the visible desktop before concluding that the program is frozen.
