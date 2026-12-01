@@ -209,3 +209,7 @@ When behavior differs between machines or launch methods, record the executable 
 ## 52. Confirm module availability
 
 Check that the active Python environment can import the standard-library modules used by the script. Record the exact import error if an import fails.
+
+## 53. Separate installation from configuration
+
+A missing GUI toolkit, an unavailable display, and an application configuration issue are distinct categories. Gather evidence for the specific category before proposing remediation.
