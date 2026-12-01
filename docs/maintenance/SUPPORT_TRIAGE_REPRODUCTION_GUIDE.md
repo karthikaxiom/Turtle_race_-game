@@ -293,3 +293,7 @@ Write the expected outcome and the actual outcome in separate fields. If expecte
 ## 73. Avoid converting preference into defect
 
 A request for faster movement, different colors, or another result presentation may be a feature suggestion rather than a defect. Classify it separately unless current documented behavior is violated.
+
+## 74. Prioritize by user impact
+
+Describe who is blocked and which part of the application is affected. Prioritization should reflect the demonstrated impact and scope, not only the intensity of the wording in a report.
