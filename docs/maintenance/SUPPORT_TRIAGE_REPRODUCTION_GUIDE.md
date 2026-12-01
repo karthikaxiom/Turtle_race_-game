@@ -317,3 +317,7 @@ State which change or new evidence should cause the issue to be retested, such a
 ## 79. Recheck after a proposed fix
 
 Repeat the original reproduction steps against the candidate revision and compare the outcome with the baseline. Also check adjacent paths that the change could affect.
+
+## 80. Confirm the fix is in the tested revision
+
+Record the exact commit containing the proposed fix and confirm that the reproduction environment is running that revision. Avoid validating an uncommitted local edit while reporting the result as a repository fix.
