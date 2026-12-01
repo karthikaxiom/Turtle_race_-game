@@ -233,3 +233,7 @@ For comparison failures, preserve capitalization, spaces, punctuation, and the c
 ## 58. Distinguish case from spelling
 
 The source lowercases the guess for comparison, but lowercasing does not correct misspellings or map aliases to configured colors. Record these as separate input conditions.
+
+## 59. Check result wording verbatim
+
+Compare the full printed win/loss sentence, including the reported color, with the source branch. Record terminal encoding or truncation if the displayed text differs.
