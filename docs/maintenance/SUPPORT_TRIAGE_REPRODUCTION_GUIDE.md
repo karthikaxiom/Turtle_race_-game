@@ -313,3 +313,7 @@ Note whether a workaround changes launch steps, input behavior, window handling,
 ## 78. Define a retest trigger
 
 State which change or new evidence should cause the issue to be retested, such as a source revision, interpreter change, GUI installation, or clarified reproduction step.
+
+## 79. Recheck after a proposed fix
+
+Repeat the original reproduction steps against the candidate revision and compare the outcome with the baseline. Also check adjacent paths that the change could affect.
