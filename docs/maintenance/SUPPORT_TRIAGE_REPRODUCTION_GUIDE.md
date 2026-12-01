@@ -197,3 +197,7 @@ Copy the complete traceback, including exception type and call locations. The fi
 ## 49. Distinguish warnings from exceptions
 
 Record whether a message is a warning, informational output, or an exception that stops execution. Do not describe every terminal message as a crash.
+
+## 50. Check for stale processes
+
+Confirm that an earlier application instance is not being mistaken for the current attempt. Record how the prior window or process was closed before starting a fresh reproduction.
