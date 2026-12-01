@@ -173,3 +173,7 @@ Before publishing a triage conclusion, re-check the current source for the relev
 ## 43. Close with an evidence-based disposition
 
 Classify the report as reproduced, not reproduced, environment-blocked, or requiring more information. State the evidence supporting the disposition and the next concrete action without overstating certainty.
+
+## 44. Create a minimal reproduction
+
+Reduce the steps to the smallest sequence that still produces the symptom. Keep the original longer sequence in the case record so the reduction remains traceable.
