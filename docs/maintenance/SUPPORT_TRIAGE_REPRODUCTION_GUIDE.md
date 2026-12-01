@@ -189,3 +189,7 @@ If timing matters, note when the dialog appears, when movement begins, and when 
 ## 47. Capture screenshots with context
 
 A screenshot should include enough of the application window to identify the state being reported. Pair it with the input, revision, and terminal output because an image alone may omit important execution details.
+
+## 48. Preserve exception tracebacks
+
+Copy the complete traceback, including exception type and call locations. The final line alone may not identify the original failure point.
