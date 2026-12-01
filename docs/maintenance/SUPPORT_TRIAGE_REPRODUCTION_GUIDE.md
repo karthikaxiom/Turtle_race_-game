@@ -277,3 +277,7 @@ Include only information needed to investigate the behavior. Remove unrelated pe
 ## 69. Avoid collecting secrets
 
 Never request passwords, access tokens, or account credentials as part of application triage. A local reproduction should not require disclosure of secrets.
+
+## 70. Label attachments consistently
+
+Use filenames that identify the issue, revision, and evidence type without embedding personal information. Keep original files unchanged when creating redacted copies.
