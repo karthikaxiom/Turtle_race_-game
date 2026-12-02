@@ -33,3 +33,7 @@ Use specific titles that contain the topic a reader is likely to search for. Avo
 ## 8. Start with the reader's question
 
 Organize a page around the questions a reader needs answered. Put essential scope and prerequisites near the beginning, then provide detail in the order it is needed.
+
+## 9. State scope and exclusions
+
+Explain what a page covers and, where confusion is likely, what it does not cover. Clear boundaries prevent readers from treating a focused guide as a complete specification.
