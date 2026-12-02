@@ -73,3 +73,7 @@ Examples should demonstrate a specific rule and state important assumptions. Mak
 ## 18. Keep commands copyable
 
 Place commands in fenced code blocks, preserve required punctuation, and explain placeholders. Never include secrets or machine-specific values that readers should not reuse.
+
+## 19. Explain placeholders explicitly
+
+Mark values readers must replace and describe their expected format. Avoid examples that look like literal project settings when they are only illustrative.
