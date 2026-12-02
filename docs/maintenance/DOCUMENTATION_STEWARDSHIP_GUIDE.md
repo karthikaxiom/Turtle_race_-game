@@ -49,3 +49,7 @@ Choose one term for each important concept and use it consistently across relate
 ## 12. Explain unfamiliar terms once
 
 Define project-specific or potentially ambiguous terms at first meaningful use. Prefer a short definition and a link to a deeper reference over repeated lengthy explanations.
+
+## 13. Prefer concrete headings
+
+Use headings that describe the content beneath them, such as 'Update the index' rather than 'Other things'. This improves scanning and makes section links meaningful.
