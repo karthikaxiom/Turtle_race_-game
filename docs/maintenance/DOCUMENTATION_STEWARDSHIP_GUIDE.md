@@ -81,3 +81,7 @@ Mark values readers must replace and describe their expected format. Avoid examp
 ## 20. Link instead of duplicating
 
 When another page already owns a detailed explanation, link to it and provide only the context needed here. Duplication increases the chance that one copy becomes stale.
+
+## 21. Verify relative links
+
+Check that relative links resolve from the location of the page containing them. Moving a document may require updating links even when the destination file itself is unchanged.
