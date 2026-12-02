@@ -89,3 +89,7 @@ Check that relative links resolve from the location of the page containing them.
 ## 22. Use descriptive link text
 
 Write link labels that explain the destination's subject or purpose. Avoid repeated labels such as 'here' that are difficult to interpret out of context.
+
+## 23. Keep images purposeful
+
+Include an image only when it conveys information that prose cannot communicate as efficiently. Give it a useful caption or surrounding explanation and keep it current with the interface or artifact.
