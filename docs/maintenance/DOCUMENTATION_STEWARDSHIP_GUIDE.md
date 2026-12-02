@@ -113,3 +113,7 @@ Use clear language to separate mandatory project rules from optional suggestions
 ## 28. Mark assumptions visibly
 
 Identify assumptions that affect whether guidance applies, such as a particular branch, operating system, or runtime. Revisit them when the project or supported environment changes.
+
+## 29. Date volatile information
+
+If a page includes information likely to change, record when it was checked and identify the authoritative place to confirm it. Do not add dates to stable facts merely for appearance.
