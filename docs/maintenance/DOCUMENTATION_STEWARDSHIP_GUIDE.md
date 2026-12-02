@@ -129,3 +129,7 @@ When implementation changes, identify affected pages and update them in the same
 ## 32. Audit orphaned pages
 
 Periodically look for pages with no incoming links, unclear purpose, or outdated references. Decide whether to link, consolidate, revise, or remove them through normal review.
+
+## 33. Consolidate repeated material carefully
+
+Before merging pages, compare their scope, audience, and unique details. Preserve useful information and redirect or update incoming links rather than deleting content blindly.
