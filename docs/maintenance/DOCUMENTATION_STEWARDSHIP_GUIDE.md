@@ -53,3 +53,7 @@ Define project-specific or potentially ambiguous terms at first meaningful use. 
 ## 13. Prefer concrete headings
 
 Use headings that describe the content beneath them, such as 'Update the index' rather than 'Other things'. This improves scanning and makes section links meaningful.
+
+## 14. Keep paragraphs focused
+
+Give each paragraph one main idea. Split paragraphs when a sentence changes from a rule to an example, limitation, or exception.
