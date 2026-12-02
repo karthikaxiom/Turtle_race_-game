@@ -17,3 +17,7 @@ Give each stable topic one canonical page. Other pages may link to it or summari
 ## 4. Separate reference from procedure
 
 Reference material describes facts, interfaces, or configuration. Procedures describe ordered actions. Make the distinction visible so readers know whether they are consulting a specification or following a workflow.
+
+## 5. Separate current guidance from history
+
+Keep current instructions in maintained pages. Put dated decisions and historical context in clearly labeled records so old details are not mistaken for present-day requirements.
