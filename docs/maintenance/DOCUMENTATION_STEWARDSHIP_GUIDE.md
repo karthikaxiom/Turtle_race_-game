@@ -21,3 +21,7 @@ Reference material describes facts, interfaces, or configuration. Procedures des
 ## 5. Separate current guidance from history
 
 Keep current instructions in maintained pages. Put dated decisions and historical context in clearly labeled records so old details are not mistaken for present-day requirements.
+
+## 6. Use the index as a navigation map
+
+The documentation index should group links by reader task or subject. Keep descriptions short and useful, and avoid turning the index into a second copy of each page.
