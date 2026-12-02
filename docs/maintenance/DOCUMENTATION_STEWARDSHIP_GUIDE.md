@@ -45,3 +45,7 @@ List required tools, permissions, environment assumptions, and starting conditio
 ## 11. Use consistent terminology
 
 Choose one term for each important concept and use it consistently across related pages. If the source uses a precise identifier, preserve it where that precision matters.
+
+## 12. Explain unfamiliar terms once
+
+Define project-specific or potentially ambiguous terms at first meaningful use. Prefer a short definition and a link to a deeper reference over repeated lengthy explanations.
