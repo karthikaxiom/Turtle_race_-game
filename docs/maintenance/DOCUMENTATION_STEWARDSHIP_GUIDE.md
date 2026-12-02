@@ -41,3 +41,7 @@ Explain what a page covers and, where confusion is likely, what it does not cove
 ## 10. Put prerequisites before actions
 
 List required tools, permissions, environment assumptions, and starting conditions before procedural steps. Readers should discover blockers before investing effort in a workflow.
+
+## 11. Use consistent terminology
+
+Choose one term for each important concept and use it consistently across related pages. If the source uses a precise identifier, preserve it where that precision matters.
