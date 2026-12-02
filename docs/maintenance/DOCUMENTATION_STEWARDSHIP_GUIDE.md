@@ -105,3 +105,7 @@ Use formatting to clarify hierarchy and emphasis, not to decorate every paragrap
 ## 26. Make warnings actionable
 
 A warning should identify the risk, the condition under which it applies, and the action that avoids or mitigates it. Avoid vague alarm language without a practical instruction.
+
+## 27. Distinguish requirements from recommendations
+
+Use clear language to separate mandatory project rules from optional suggestions. Explain the reason for a recommendation when it materially affects a maintainer's choice.
