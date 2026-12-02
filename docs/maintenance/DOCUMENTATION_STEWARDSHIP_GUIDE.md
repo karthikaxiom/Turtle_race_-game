@@ -61,3 +61,7 @@ Give each paragraph one main idea. Split paragraphs when a sentence changes from
 ## 15. Use lists for parallel items
 
 Use bullets for unordered collections and numbered steps when order matters. Avoid numbering a list merely for visual decoration if sequence has no meaning.
+
+## 16. Use tables selectively
+
+Use a table when readers need to compare the same attributes across several items. For narrative explanation or long procedures, use headings and prose instead.
