@@ -13,3 +13,7 @@ Name the primary audience, such as a first-time user, contributor, reviewer, or 
 ## 3. Choose one canonical home
 
 Give each stable topic one canonical page. Other pages may link to it or summarize only what their audience needs, but should not independently maintain competing full explanations.
+
+## 4. Separate reference from procedure
+
+Reference material describes facts, interfaces, or configuration. Procedures describe ordered actions. Make the distinction visible so readers know whether they are consulting a specification or following a workflow.
