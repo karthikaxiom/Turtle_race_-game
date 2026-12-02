@@ -37,3 +37,7 @@ Organize a page around the questions a reader needs answered. Put essential scop
 ## 9. State scope and exclusions
 
 Explain what a page covers and, where confusion is likely, what it does not cover. Clear boundaries prevent readers from treating a focused guide as a complete specification.
+
+## 10. Put prerequisites before actions
+
+List required tools, permissions, environment assumptions, and starting conditions before procedural steps. Readers should discover blockers before investing effort in a workflow.
