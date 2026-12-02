@@ -29,3 +29,7 @@ The documentation index should group links by reader task or subject. Keep descr
 ## 7. Make page titles searchable
 
 Use specific titles that contain the topic a reader is likely to search for. Avoid vague names such as 'Notes', 'Miscellaneous', or 'Details' when a precise subject is available.
+
+## 8. Start with the reader's question
+
+Organize a page around the questions a reader needs answered. Put essential scope and prerequisites near the beginning, then provide detail in the order it is needed.
