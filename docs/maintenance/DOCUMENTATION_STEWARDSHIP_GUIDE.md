@@ -133,3 +133,7 @@ Periodically look for pages with no incoming links, unclear purpose, or outdated
 ## 33. Consolidate repeated material carefully
 
 Before merging pages, compare their scope, audience, and unique details. Preserve useful information and redirect or update incoming links rather than deleting content blindly.
+
+## 34. Validate the finished documentation change
+
+Review spelling, heading order, code formatting, relative links, index placement, and factual consistency. Read the rendered page if formatting could change its meaning.
