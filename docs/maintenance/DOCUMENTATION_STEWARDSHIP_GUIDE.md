@@ -117,3 +117,7 @@ Identify assumptions that affect whether guidance applies, such as a particular 
 ## 29. Date volatile information
 
 If a page includes information likely to change, record when it was checked and identify the authoritative place to confirm it. Do not add dates to stable facts merely for appearance.
+
+## 30. Assign page ownership
+
+For important or frequently changing pages, identify the responsible role or maintenance process. Ownership should clarify who reviews changes without making routine contributions unnecessarily difficult.
