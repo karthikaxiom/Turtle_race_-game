@@ -109,3 +109,7 @@ A warning should identify the risk, the condition under which it applies, and th
 ## 27. Distinguish requirements from recommendations
 
 Use clear language to separate mandatory project rules from optional suggestions. Explain the reason for a recommendation when it materially affects a maintainer's choice.
+
+## 28. Mark assumptions visibly
+
+Identify assumptions that affect whether guidance applies, such as a particular branch, operating system, or runtime. Revisit them when the project or supported environment changes.
