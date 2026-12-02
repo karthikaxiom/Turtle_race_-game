@@ -77,3 +77,7 @@ Place commands in fenced code blocks, preserve required punctuation, and explain
 ## 19. Explain placeholders explicitly
 
 Mark values readers must replace and describe their expected format. Avoid examples that look like literal project settings when they are only illustrative.
+
+## 20. Link instead of duplicating
+
+When another page already owns a detailed explanation, link to it and provide only the context needed here. Duplication increases the chance that one copy becomes stale.
