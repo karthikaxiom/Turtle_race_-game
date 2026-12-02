@@ -121,3 +121,7 @@ If a page includes information likely to change, record when it was checked and 
 ## 30. Assign page ownership
 
 For important or frequently changing pages, identify the responsible role or maintenance process. Ownership should clarify who reviews changes without making routine contributions unnecessarily difficult.
+
+## 31. Review documentation with code changes
+
+When implementation changes, identify affected pages and update them in the same change where practical. If documentation is intentionally unchanged, make sure that decision is deliberate.
