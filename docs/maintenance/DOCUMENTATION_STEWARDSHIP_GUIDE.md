@@ -5,3 +5,7 @@ This guide describes how maintainers can keep the repository's documentation nav
 ## 1. Define the documentation purpose
 
 Every page should help a reader answer a recognizable question about the project, its behavior, contribution process, or maintenance. Before creating a page, state its intended reader and the decision or task it supports. If that purpose cannot be expressed clearly, the material may belong in an existing page or may not need to be documented.
+
+## 2. Identify the primary audience
+
+Name the primary audience, such as a first-time user, contributor, reviewer, or maintainer. Write for that reader's likely knowledge level and avoid mixing onboarding instructions with internal maintenance procedures without a clear reason.
