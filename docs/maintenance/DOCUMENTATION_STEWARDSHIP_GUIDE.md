@@ -93,3 +93,7 @@ Write link labels that explain the destination's subject or purpose. Avoid repea
 ## 23. Keep images purposeful
 
 Include an image only when it conveys information that prose cannot communicate as efficiently. Give it a useful caption or surrounding explanation and keep it current with the interface or artifact.
+
+## 24. Provide text alternatives
+
+Describe the relevant content of informative images in nearby text or alternative text where supported. Do not make essential instructions available only through an image.
