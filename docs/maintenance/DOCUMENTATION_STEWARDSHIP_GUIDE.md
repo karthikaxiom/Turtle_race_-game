@@ -85,3 +85,7 @@ When another page already owns a detailed explanation, link to it and provide on
 ## 21. Verify relative links
 
 Check that relative links resolve from the location of the page containing them. Moving a document may require updating links even when the destination file itself is unchanged.
+
+## 22. Use descriptive link text
+
+Write link labels that explain the destination's subject or purpose. Avoid repeated labels such as 'here' that are difficult to interpret out of context.
