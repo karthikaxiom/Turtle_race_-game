@@ -57,3 +57,7 @@ Use headings that describe the content beneath them, such as 'Update the index' 
 ## 14. Keep paragraphs focused
 
 Give each paragraph one main idea. Split paragraphs when a sentence changes from a rule to an example, limitation, or exception.
+
+## 15. Use lists for parallel items
+
+Use bullets for unordered collections and numbered steps when order matters. Avoid numbering a list merely for visual decoration if sequence has no meaning.
