@@ -25,3 +25,7 @@ Keep current instructions in maintained pages. Put dated decisions and historica
 ## 6. Use the index as a navigation map
 
 The documentation index should group links by reader task or subject. Keep descriptions short and useful, and avoid turning the index into a second copy of each page.
+
+## 7. Make page titles searchable
+
+Use specific titles that contain the topic a reader is likely to search for. Avoid vague names such as 'Notes', 'Miscellaneous', or 'Details' when a precise subject is available.
