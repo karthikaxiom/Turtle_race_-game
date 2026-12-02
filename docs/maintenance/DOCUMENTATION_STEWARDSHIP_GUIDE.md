@@ -137,3 +137,7 @@ Before merging pages, compare their scope, audience, and unique details. Preserv
 ## 34. Validate the finished documentation change
 
 Review spelling, heading order, code formatting, relative links, index placement, and factual consistency. Read the rendered page if formatting could change its meaning.
+
+## 35. Keep the structure proportionate
+
+Add a new page when a topic has a durable purpose and enough substance to justify independent navigation. Otherwise, extend a canonical page with a focused section and a clear heading.
