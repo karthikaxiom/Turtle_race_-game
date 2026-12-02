@@ -101,3 +101,7 @@ Describe the relevant content of informative images in nearby text or alternativ
 ## 25. Avoid decorative complexity
 
 Use formatting to clarify hierarchy and emphasis, not to decorate every paragraph. A restrained, consistent layout makes important warnings and steps easier to recognize.
+
+## 26. Make warnings actionable
+
+A warning should identify the risk, the condition under which it applies, and the action that avoids or mitigates it. Avoid vague alarm language without a practical instruction.
