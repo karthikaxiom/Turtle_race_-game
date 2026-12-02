@@ -97,3 +97,7 @@ Include an image only when it conveys information that prose cannot communicate 
 ## 24. Provide text alternatives
 
 Describe the relevant content of informative images in nearby text or alternative text where supported. Do not make essential instructions available only through an image.
+
+## 25. Avoid decorative complexity
+
+Use formatting to clarify hierarchy and emphasis, not to decorate every paragraph. A restrained, consistent layout makes important warnings and steps easier to recognize.
