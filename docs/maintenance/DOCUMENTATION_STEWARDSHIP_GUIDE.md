@@ -9,3 +9,7 @@ Every page should help a reader answer a recognizable question about the project
 ## 2. Identify the primary audience
 
 Name the primary audience, such as a first-time user, contributor, reviewer, or maintainer. Write for that reader's likely knowledge level and avoid mixing onboarding instructions with internal maintenance procedures without a clear reason.
+
+## 3. Choose one canonical home
+
+Give each stable topic one canonical page. Other pages may link to it or summarize only what their audience needs, but should not independently maintain competing full explanations.
