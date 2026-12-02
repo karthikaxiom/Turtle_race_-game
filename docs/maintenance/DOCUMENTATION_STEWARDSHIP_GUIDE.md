@@ -125,3 +125,7 @@ For important or frequently changing pages, identify the responsible role or mai
 ## 31. Review documentation with code changes
 
 When implementation changes, identify affected pages and update them in the same change where practical. If documentation is intentionally unchanged, make sure that decision is deliberate.
+
+## 32. Audit orphaned pages
+
+Periodically look for pages with no incoming links, unclear purpose, or outdated references. Decide whether to link, consolidate, revise, or remove them through normal review.
