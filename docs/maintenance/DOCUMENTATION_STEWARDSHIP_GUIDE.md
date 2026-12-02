@@ -69,3 +69,7 @@ Use a table when readers need to compare the same attributes across several item
 ## 17. Provide examples with boundaries
 
 Examples should demonstrate a specific rule and state important assumptions. Make clear whether an example is illustrative or directly executable.
+
+## 18. Keep commands copyable
+
+Place commands in fenced code blocks, preserve required punctuation, and explain placeholders. Never include secrets or machine-specific values that readers should not reuse.
