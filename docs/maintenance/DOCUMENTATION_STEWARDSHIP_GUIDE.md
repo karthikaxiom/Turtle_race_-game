@@ -65,3 +65,7 @@ Use bullets for unordered collections and numbered steps when order matters. Avo
 ## 16. Use tables selectively
 
 Use a table when readers need to compare the same attributes across several items. For narrative explanation or long procedures, use headings and prose instead.
+
+## 17. Provide examples with boundaries
+
+Examples should demonstrate a specific rule and state important assumptions. Make clear whether an example is illustrative or directly executable.
