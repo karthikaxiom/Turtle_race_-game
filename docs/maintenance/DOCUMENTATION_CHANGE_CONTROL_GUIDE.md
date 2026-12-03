@@ -105,3 +105,7 @@ Before deleting a page or section, confirm that its unique information is preser
 ## 26. Verify code examples safely
 
 Check that code snippets are syntactically plausible and match the stated context. Do not execute commands that could alter user data or external systems merely to validate a documentation example.
+
+## 27. Check commands in their intended context
+
+Verify the working directory, shell assumptions, and required tools for each command. Explain platform-specific differences rather than implying a command is universal.
