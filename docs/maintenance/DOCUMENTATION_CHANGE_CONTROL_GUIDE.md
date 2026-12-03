@@ -125,3 +125,7 @@ Use plain language where it preserves technical accuracy. Define specialized ter
 ## 31. Keep warnings proportionate
 
 Reserve strong warning language for meaningful risks. Place the warning near the affected action and explain the consequence and prevention step.
+
+## 32. Verify claims about support
+
+Do not promise compatibility, availability, performance, or reliability beyond the evidence. State tested environments and known limitations precisely.
