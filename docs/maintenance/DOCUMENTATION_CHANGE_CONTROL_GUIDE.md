@@ -69,3 +69,7 @@ When shortening or reorganizing a section, retain prerequisites, warnings, excep
 ## 17. Use stable section structure
 
 Organize longer pages with a clear introduction, descriptive headings, and a logical progression. Avoid deep heading nesting when a flatter structure is easier to scan.
+
+## 18. Use links with clear destinations
+
+Make link text describe the target page and verify the destination exists. Update links when a page is moved or renamed, and avoid leaving references to removed paths.
