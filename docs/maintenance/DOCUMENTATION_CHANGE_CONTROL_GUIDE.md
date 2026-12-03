@@ -133,3 +133,7 @@ Do not promise compatibility, availability, performance, or reliability beyond t
 ## 33. Request review from the right owner
 
 Route implementation-specific statements to someone able to verify the source, policy changes to the appropriate decision-maker, and editorial changes to a reviewer familiar with the intended audience.
+
+## 34. Provide reviewers with a focused summary
+
+Describe what changed, why it changed, which pages are affected, and what evidence was used. A focused summary reduces review effort and makes omissions easier to spot.
