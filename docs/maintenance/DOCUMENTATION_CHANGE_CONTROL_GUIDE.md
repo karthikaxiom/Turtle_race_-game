@@ -117,3 +117,7 @@ Inspect headings, lists, tables, code fences, and links after editing. Raw Markd
 ## 29. Check accessibility of structure
 
 Use headings in a logical order, descriptive link text, and meaningful text alternatives for informative visuals. Do not rely on color, position, or visual styling as the only carrier of meaning.
+
+## 30. Avoid unnecessary jargon
+
+Use plain language where it preserves technical accuracy. Define specialized terms when the intended audience may not know them.
