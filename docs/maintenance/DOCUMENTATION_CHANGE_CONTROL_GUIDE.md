@@ -61,3 +61,7 @@ Document relevant exceptions and boundary conditions near the rule they qualify.
 ## 15. Avoid accidental policy changes
 
 A wording improvement should not silently create a new requirement, remove an existing constraint, or alter contributor expectations. Flag policy changes for explicit review.
+
+## 16. Preserve useful context during edits
+
+When shortening or reorganizing a section, retain prerequisites, warnings, exceptions, and rationale that readers need. Concision should not erase important conditions.
