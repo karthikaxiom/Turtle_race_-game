@@ -45,3 +45,7 @@ Write the page so readers can complete the task or answer the question that moti
 ## 11. Preserve accurate terminology
 
 Use the names and identifiers found in the source or established project vocabulary. If terminology changes, explain the transition where existing readers may encounter both forms.
+
+## 12. Make each statement testable
+
+Prefer concrete statements that can be checked against source, policy, or an observed procedure. Replace broad claims such as 'always works' with the actual supported condition.
