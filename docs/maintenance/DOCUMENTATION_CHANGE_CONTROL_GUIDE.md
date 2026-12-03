@@ -109,3 +109,7 @@ Check that code snippets are syntactically plausible and match the stated contex
 ## 27. Check commands in their intended context
 
 Verify the working directory, shell assumptions, and required tools for each command. Explain platform-specific differences rather than implying a command is universal.
+
+## 28. Review formatting in rendered form
+
+Inspect headings, lists, tables, code fences, and links after editing. Raw Markdown can look correct while rendering into a confusing or broken structure.
