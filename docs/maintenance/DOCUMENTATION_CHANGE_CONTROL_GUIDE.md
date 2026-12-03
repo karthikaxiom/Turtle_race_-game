@@ -9,3 +9,7 @@ Before editing, describe the reader problem or maintenance need the change addre
 ## 2. Identify the change category
 
 Classify the work as correction, clarification, addition, restructuring, deprecation, or removal. The category helps reviewers understand the expected risk and the kind of evidence needed.
+
+## 3. Define the intended scope
+
+List the pages and sections expected to change. Keep unrelated cleanup separate unless it is necessary to make the requested change coherent.
