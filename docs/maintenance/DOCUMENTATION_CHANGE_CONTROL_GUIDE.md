@@ -41,3 +41,7 @@ When a new page is justified, state why the topic needs independent navigation, 
 ## 10. Draft against the reader task
 
 Write the page so readers can complete the task or answer the question that motivated the change. Put prerequisites and critical constraints before detailed steps.
+
+## 11. Preserve accurate terminology
+
+Use the names and identifiers found in the source or established project vocabulary. If terminology changes, explain the transition where existing readers may encounter both forms.
