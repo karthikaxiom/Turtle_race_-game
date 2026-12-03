@@ -145,3 +145,7 @@ List any statement that could not be verified, any missing product decision, and
 ## 36. Respond to review comments explicitly
 
 For each substantive comment, either make the requested correction or explain why the current wording is retained. Resolve the underlying concern rather than merely changing words to close a thread.
+
+## 37. Recheck after review edits
+
+Review the final diff after incorporating feedback. A small follow-up edit can introduce a broken link, duplicate heading, inconsistent term, or accidental scope change.
