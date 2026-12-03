@@ -73,3 +73,7 @@ Organize longer pages with a clear introduction, descriptive headings, and a log
 ## 18. Use links with clear destinations
 
 Make link text describe the target page and verify the destination exists. Update links when a page is moved or renamed, and avoid leaving references to removed paths.
+
+## 19. Review incoming links before moving a page
+
+Before relocating or renaming a document, search for references to its current path. Update every maintained incoming link as part of the same change where practical.
