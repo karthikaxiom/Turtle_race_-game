@@ -1,0 +1,7 @@
+# Documentation Change Control Guide
+
+This guide defines a repeatable process for proposing, reviewing, approving, and maintaining documentation changes in this repository. It complements the topic-specific guides by focusing on the change lifecycle itself. The current implementation in `main.py` remains the authority for behavior.
+
+## 1. Open a change with a clear purpose
+
+Before editing, describe the reader problem or maintenance need the change addresses. State the intended outcome in one or two sentences and identify the audience affected. A change without a clear purpose is difficult to review and easy to expand beyond its useful scope.
