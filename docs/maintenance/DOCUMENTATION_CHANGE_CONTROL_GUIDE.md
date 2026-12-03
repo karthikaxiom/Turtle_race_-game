@@ -57,3 +57,7 @@ Choose examples that reflect the current project and do not imply capabilities t
 ## 14. Explain exceptions
 
 Document relevant exceptions and boundary conditions near the rule they qualify. A reader should not need to discover an important exception in an unrelated page.
+
+## 15. Avoid accidental policy changes
+
+A wording improvement should not silently create a new requirement, remove an existing constraint, or alter contributor expectations. Flag policy changes for explicit review.
