@@ -93,3 +93,7 @@ Review closely related pages for terminology or statements that the change may m
 ## 23. Preserve historical records
 
 Do not rewrite a dated record to make it appear that a later decision was made earlier. Add a correction or follow-up note with its own date when historical accuracy matters.
+
+## 24. Mark deprecated guidance
+
+When instructions are superseded, state that they are deprecated and link to the replacement. Remove the warning only when the old material is no longer discoverable or relevant.
