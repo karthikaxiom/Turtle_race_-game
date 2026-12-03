@@ -97,3 +97,7 @@ Do not rewrite a dated record to make it appear that a later decision was made e
 ## 24. Mark deprecated guidance
 
 When instructions are superseded, state that they are deprecated and link to the replacement. Remove the warning only when the old material is no longer discoverable or relevant.
+
+## 25. Handle removals with care
+
+Before deleting a page or section, confirm that its unique information is preserved or intentionally retired and that no active workflow depends on it.
