@@ -149,3 +149,7 @@ For each substantive comment, either make the requested correction or explain wh
 ## 37. Recheck after review edits
 
 Review the final diff after incorporating feedback. A small follow-up edit can introduce a broken link, duplicate heading, inconsistent term, or accidental scope change.
+
+## 38. Confirm the final revision
+
+Record the revision that contains the approved documentation. Ensure the reviewed content and the committed content are the same.
