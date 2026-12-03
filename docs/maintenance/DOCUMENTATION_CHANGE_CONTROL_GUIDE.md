@@ -121,3 +121,7 @@ Use headings in a logical order, descriptive link text, and meaningful text alte
 ## 30. Avoid unnecessary jargon
 
 Use plain language where it preserves technical accuracy. Define specialized terms when the intended audience may not know them.
+
+## 31. Keep warnings proportionate
+
+Reserve strong warning language for meaningful risks. Place the warning near the affected action and explain the consequence and prevention step.
