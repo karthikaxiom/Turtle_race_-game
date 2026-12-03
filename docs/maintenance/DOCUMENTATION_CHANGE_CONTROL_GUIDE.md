@@ -65,3 +65,7 @@ A wording improvement should not silently create a new requirement, remove an ex
 ## 16. Preserve useful context during edits
 
 When shortening or reorganizing a section, retain prerequisites, warnings, exceptions, and rationale that readers need. Concision should not erase important conditions.
+
+## 17. Use stable section structure
+
+Organize longer pages with a clear introduction, descriptive headings, and a logical progression. Avoid deep heading nesting when a flatter structure is easier to scan.
