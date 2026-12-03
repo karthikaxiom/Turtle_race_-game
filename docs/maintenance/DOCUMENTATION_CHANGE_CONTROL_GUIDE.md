@@ -53,3 +53,7 @@ Prefer concrete statements that can be checked against source, policy, or an obs
 ## 13. Keep examples representative
 
 Choose examples that reflect the current project and do not imply capabilities that are absent. Label hypothetical examples clearly and avoid fabricated output presented as real.
+
+## 14. Explain exceptions
+
+Document relevant exceptions and boundary conditions near the rule they qualify. A reader should not need to discover an important exception in an unrelated page.
