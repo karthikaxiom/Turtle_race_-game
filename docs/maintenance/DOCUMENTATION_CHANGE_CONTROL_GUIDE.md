@@ -21,3 +21,7 @@ Determine which readers may rely on the existing wording. Consider first-time us
 ## 5. Establish the source of truth
 
 For implementation behavior, inspect the current source revision before drafting. For contribution policy, use the repository's maintained contribution guidance. Do not treat an older document as authoritative merely because it is detailed.
+
+## 6. Record the source revision
+
+Note the branch and commit used to verify source-dependent statements. This makes later review possible when the implementation changes.
