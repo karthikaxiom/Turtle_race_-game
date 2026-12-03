@@ -49,3 +49,7 @@ Use the names and identifiers found in the source or established project vocabul
 ## 12. Make each statement testable
 
 Prefer concrete statements that can be checked against source, policy, or an observed procedure. Replace broad claims such as 'always works' with the actual supported condition.
+
+## 13. Keep examples representative
+
+Choose examples that reflect the current project and do not imply capabilities that are absent. Label hypothetical examples clearly and avoid fabricated output presented as real.
