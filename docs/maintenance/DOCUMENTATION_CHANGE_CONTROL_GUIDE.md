@@ -129,3 +129,7 @@ Reserve strong warning language for meaningful risks. Place the warning near the
 ## 32. Verify claims about support
 
 Do not promise compatibility, availability, performance, or reliability beyond the evidence. State tested environments and known limitations precisely.
+
+## 33. Request review from the right owner
+
+Route implementation-specific statements to someone able to verify the source, policy changes to the appropriate decision-maker, and editorial changes to a reviewer familiar with the intended audience.
