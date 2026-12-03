@@ -137,3 +137,7 @@ Route implementation-specific statements to someone able to verify the source, p
 ## 34. Provide reviewers with a focused summary
 
 Describe what changed, why it changed, which pages are affected, and what evidence was used. A focused summary reduces review effort and makes omissions easier to spot.
+
+## 35. Identify unresolved questions
+
+List any statement that could not be verified, any missing product decision, and any assumption awaiting confirmation. Do not bury uncertainty in otherwise definitive prose.
