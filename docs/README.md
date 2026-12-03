@@ -58,3 +58,4 @@ When pages overlap, prefer the maintained overview linked above and check `main.
 - [Release notes authoring guide](maintenance/RELEASE_NOTES_AUTHORING_GUIDE.md) — a source-led method for writing accurate, audience-focused release notes with clear verification and limitation statements.
 - [Support triage and reproduction guide](maintenance/SUPPORT_TRIAGE_REPRODUCTION_GUIDE.md) — an evidence-led workflow for classifying reports, reproducing symptoms, recording environment details, and communicating dispositions.
 - [Documentation stewardship guide](maintenance/DOCUMENTATION_STEWARDSHIP_GUIDE.md) — practices for page purpose, canonical ownership, navigation, accessibility, link quality, and long-term documentation maintenance.
+- [Documentation change control guide](maintenance/DOCUMENTATION_CHANGE_CONTROL_GUIDE.md) — a review lifecycle for scoping, drafting, verifying, approving, indexing, and maintaining documentation changes.
