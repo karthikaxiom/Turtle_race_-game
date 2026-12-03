@@ -29,3 +29,7 @@ Note the branch and commit used to verify source-dependent statements. This make
 ## 7. Separate facts from proposals
 
 Mark current behavior as fact and proposed future behavior as a proposal. Avoid wording that makes an unimplemented idea sound available today.
+
+## 8. Check existing coverage first
+
+Search the documentation index and relevant pages for existing explanations. Extend or correct the canonical page where possible instead of creating a parallel description.
