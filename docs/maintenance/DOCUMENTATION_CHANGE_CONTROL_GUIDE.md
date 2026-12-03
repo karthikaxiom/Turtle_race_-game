@@ -157,3 +157,7 @@ Record the revision that contains the approved documentation. Ensure the reviewe
 ## 39. Communicate material changes
 
 When a documentation change affects a reader workflow, policy, prerequisite, or known limitation, summarize that impact in the appropriate change communication channel.
+
+## 40. Close the change with a maintenance check
+
+Before completion, verify the page purpose, source accuracy, links, index entry, formatting, and any related canonical pages. Record remaining limitations rather than implying every adjacent topic was audited.
