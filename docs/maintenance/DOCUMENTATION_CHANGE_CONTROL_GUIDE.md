@@ -17,3 +17,7 @@ List the pages and sections expected to change. Keep unrelated cleanup separate 
 ## 4. Identify affected readers
 
 Determine which readers may rely on the existing wording. Consider first-time users, contributors, reviewers, and maintainers rather than assuming every page serves the same audience.
+
+## 5. Establish the source of truth
+
+For implementation behavior, inspect the current source revision before drafting. For contribution policy, use the repository's maintained contribution guidance. Do not treat an older document as authoritative merely because it is detailed.
