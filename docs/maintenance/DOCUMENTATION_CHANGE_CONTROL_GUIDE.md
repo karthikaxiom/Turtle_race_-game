@@ -37,3 +37,7 @@ Search the documentation index and relevant pages for existing explanations. Ext
 ## 9. Explain why a new page is needed
 
 When a new page is justified, state why the topic needs independent navigation, a distinct audience, or a durable workflow. Otherwise prefer a focused addition to an existing page.
+
+## 10. Draft against the reader task
+
+Write the page so readers can complete the task or answer the question that motivated the change. Put prerequisites and critical constraints before detailed steps.
