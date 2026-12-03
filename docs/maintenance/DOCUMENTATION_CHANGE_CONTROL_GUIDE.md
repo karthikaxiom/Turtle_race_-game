@@ -85,3 +85,7 @@ Add new canonical pages to the appropriate index section with a concise descript
 ## 21. Avoid duplicate index entries
 
 A page should normally have one primary index entry. If it belongs in more than one navigation context, use a cross-link from the secondary page or section rather than repeating the same entry without explanation.
+
+## 22. Check neighboring documents
+
+Review closely related pages for terminology or statements that the change may make inconsistent. Update them only when needed to preserve a coherent set of guidance.
