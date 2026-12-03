@@ -13,3 +13,7 @@ Classify the work as correction, clarification, addition, restructuring, depreca
 ## 3. Define the intended scope
 
 List the pages and sections expected to change. Keep unrelated cleanup separate unless it is necessary to make the requested change coherent.
+
+## 4. Identify affected readers
+
+Determine which readers may rely on the existing wording. Consider first-time users, contributors, reviewers, and maintainers rather than assuming every page serves the same audience.
