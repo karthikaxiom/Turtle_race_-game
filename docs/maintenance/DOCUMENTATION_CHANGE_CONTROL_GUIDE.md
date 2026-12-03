@@ -101,3 +101,7 @@ When instructions are superseded, state that they are deprecated and link to the
 ## 25. Handle removals with care
 
 Before deleting a page or section, confirm that its unique information is preserved or intentionally retired and that no active workflow depends on it.
+
+## 26. Verify code examples safely
+
+Check that code snippets are syntactically plausible and match the stated context. Do not execute commands that could alter user data or external systems merely to validate a documentation example.
