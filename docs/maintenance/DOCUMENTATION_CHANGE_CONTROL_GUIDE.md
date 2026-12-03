@@ -77,3 +77,7 @@ Make link text describe the target page and verify the destination exists. Updat
 ## 19. Review incoming links before moving a page
 
 Before relocating or renaming a document, search for references to its current path. Update every maintained incoming link as part of the same change where practical.
+
+## 20. Update the navigation index deliberately
+
+Add new canonical pages to the appropriate index section with a concise description. Remove obsolete entries and correct stale descriptions when a page's purpose changes.
