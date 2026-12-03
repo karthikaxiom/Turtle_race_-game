@@ -33,3 +33,7 @@ Mark current behavior as fact and proposed future behavior as a proposal. Avoid 
 ## 8. Check existing coverage first
 
 Search the documentation index and relevant pages for existing explanations. Extend or correct the canonical page where possible instead of creating a parallel description.
+
+## 9. Explain why a new page is needed
+
+When a new page is justified, state why the topic needs independent navigation, a distinct audience, or a durable workflow. Otherwise prefer a focused addition to an existing page.
