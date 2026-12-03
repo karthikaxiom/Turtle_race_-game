@@ -81,3 +81,7 @@ Before relocating or renaming a document, search for references to its current p
 ## 20. Update the navigation index deliberately
 
 Add new canonical pages to the appropriate index section with a concise description. Remove obsolete entries and correct stale descriptions when a page's purpose changes.
+
+## 21. Avoid duplicate index entries
+
+A page should normally have one primary index entry. If it belongs in more than one navigation context, use a cross-link from the secondary page or section rather than repeating the same entry without explanation.
