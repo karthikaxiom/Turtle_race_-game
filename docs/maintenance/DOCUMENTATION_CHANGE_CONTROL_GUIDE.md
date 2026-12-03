@@ -113,3 +113,7 @@ Verify the working directory, shell assumptions, and required tools for each com
 ## 28. Review formatting in rendered form
 
 Inspect headings, lists, tables, code fences, and links after editing. Raw Markdown can look correct while rendering into a confusing or broken structure.
+
+## 29. Check accessibility of structure
+
+Use headings in a logical order, descriptive link text, and meaningful text alternatives for informative visuals. Do not rely on color, position, or visual styling as the only carrier of meaning.
