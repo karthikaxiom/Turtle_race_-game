@@ -5,3 +5,7 @@ This guide defines a repeatable process for proposing, reviewing, approving, and
 ## 1. Open a change with a clear purpose
 
 Before editing, describe the reader problem or maintenance need the change addresses. State the intended outcome in one or two sentences and identify the audience affected. A change without a clear purpose is difficult to review and easy to expand beyond its useful scope.
+
+## 2. Identify the change category
+
+Classify the work as correction, clarification, addition, restructuring, deprecation, or removal. The category helps reviewers understand the expected risk and the kind of evidence needed.
