@@ -25,3 +25,7 @@ For implementation behavior, inspect the current source revision before drafting
 ## 6. Record the source revision
 
 Note the branch and commit used to verify source-dependent statements. This makes later review possible when the implementation changes.
+
+## 7. Separate facts from proposals
+
+Mark current behavior as fact and proposed future behavior as a proposal. Avoid wording that makes an unimplemented idea sound available today.
