@@ -153,3 +153,7 @@ Review the final diff after incorporating feedback. A small follow-up edit can i
 ## 38. Confirm the final revision
 
 Record the revision that contains the approved documentation. Ensure the reviewed content and the committed content are the same.
+
+## 39. Communicate material changes
+
+When a documentation change affects a reader workflow, policy, prerequisite, or known limitation, summarize that impact in the appropriate change communication channel.
