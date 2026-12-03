@@ -141,3 +141,7 @@ Describe what changed, why it changed, which pages are affected, and what eviden
 ## 35. Identify unresolved questions
 
 List any statement that could not be verified, any missing product decision, and any assumption awaiting confirmation. Do not bury uncertainty in otherwise definitive prose.
+
+## 36. Respond to review comments explicitly
+
+For each substantive comment, either make the requested correction or explain why the current wording is retained. Resolve the underlying concern rather than merely changing words to close a thread.
