@@ -89,3 +89,7 @@ A page should normally have one primary index entry. If it belongs in more than 
 ## 22. Check neighboring documents
 
 Review closely related pages for terminology or statements that the change may make inconsistent. Update them only when needed to preserve a coherent set of guidance.
+
+## 23. Preserve historical records
+
+Do not rewrite a dated record to make it appear that a later decision was made earlier. Add a correction or follow-up note with its own date when historical accuracy matters.
