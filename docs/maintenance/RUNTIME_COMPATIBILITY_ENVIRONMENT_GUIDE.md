@@ -106,3 +106,8 @@ The race asks for the user's bet through `screen.textinput`. A runtime that can 
 ## 20. Keyboard and pointer interaction
 
 The current application depends on text entry and a later mouse click to close the screen. Confirm that the desktop session accepts both forms of input; a display that is visible but not interactive may still leave the user unable to complete the workflow.
+
+
+## 21. Window focus and modal dialogs
+
+Window managers and desktop environments can handle focus and modal dialogs differently. If the input prompt appears behind another window, check focus and window placement before concluding that the program did not request input.
