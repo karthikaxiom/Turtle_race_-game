@@ -96,3 +96,8 @@ A minimal import check can help isolate missing standard-library or GUI bindings
 ## 18. Screen creation check
 
 The program creates its screen before requesting input. A failure at this stage points toward the display or graphics stack and occurs before participant creation. Capture the full exception and environment details rather than guessing at a source-level cause.
+
+
+## 19. Input-dialog availability
+
+The race asks for the user's bet through `screen.textinput`. A runtime that can create a drawing window but cannot display or interact with this dialog is not fully compatible with the expected workflow. Verify both window creation and dialog interaction.
