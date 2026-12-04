@@ -51,3 +51,8 @@ On Windows, record the Python installation source and interpreter path, then con
 ## 9. macOS environment checks
 
 On macOS, record whether Python came from the system, python.org, a package manager, or another distribution. Verify that the selected distribution can create Tk windows in the active desktop session; do not assume all distributions package GUI support identically.
+
+
+## 10. Linux distribution checks
+
+On Linux, note the distribution and release, the Python package source, and the desktop environment. GUI bindings may be packaged separately from the interpreter, so a missing Tk module can be a packaging issue rather than a defect in the race logic.
