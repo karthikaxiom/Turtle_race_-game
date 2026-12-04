@@ -81,3 +81,8 @@ State whether the issue happens every time, intermittently, or only once, and de
 ## 15. Identify workarounds
 
 Record any workaround the reporter used and whether it consistently helped. A workaround is useful diagnostic evidence, but it does not prove the underlying cause or replace a proper resolution.
+
+
+## 16. Avoid premature root-cause claims
+
+Use neutral language such as “observed symptom” until evidence supports a cause. A missing window may relate to the display environment; it should not immediately be attributed to race logic or a particular dependency.
