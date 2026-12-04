@@ -56,3 +56,8 @@ On macOS, record whether Python came from the system, python.org, a package mana
 ## 10. Linux distribution checks
 
 On Linux, note the distribution and release, the Python package source, and the desktop environment. GUI bindings may be packaged separately from the interpreter, so a missing Tk module can be a packaging issue rather than a defect in the race logic.
+
+
+## 11. Virtual environments
+
+A virtual environment selects an interpreter and installed packages but does not guarantee that system-level GUI libraries exist. Confirm the environment's Python executable and test Tk support using that same executable.
