@@ -81,3 +81,8 @@ The script must be readable by the selected interpreter. Check file permissions 
 ## 15. Network independence
 
 The current source has no network calls or remote service dependency. A network outage should not, by itself, prevent the local race from running. Reassess this statement if future revisions add online assets, telemetry, or remote configuration.
+
+
+## 16. Dependency inventory
+
+The current imports are limited to `turtle` and `random`. Record that inventory against the reviewed revision; do not add third-party installation instructions unless the source or a verified packaging workflow actually requires them.
