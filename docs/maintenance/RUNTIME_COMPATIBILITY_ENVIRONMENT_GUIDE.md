@@ -196,3 +196,8 @@ Verify that screen creation succeeded and inspect window focus or modal-dialog p
 ## 38. Window does not close
 
 The source calls `screen.exitonclick()` after the race loop. The window is expected to remain until a click is received; this is intentional behavior, not necessarily a hang. Confirm that pointer input reaches the window.
+
+
+## 39. Evidence collection checklist
+
+For a useful compatibility report, capture the repository revision, operating system and release, Python version and executable path, launch method, desktop or remote-session context, exact action taken, full error text, and whether a basic Tk window can open. Redact usernames or paths if sharing them would expose private information.
