@@ -86,3 +86,8 @@ The current source has no network calls or remote service dependency. A network 
 ## 16. Dependency inventory
 
 The current imports are limited to `turtle` and `random`. Record that inventory against the reviewed revision; do not add third-party installation instructions unless the source or a verified packaging workflow actually requires them.
+
+
+## 17. Import smoke check
+
+A minimal import check can help isolate missing standard-library or GUI bindings, but it does not exercise screen creation, the input dialog, turtle movement, or shutdown. Report it as a narrow diagnostic rather than an end-to-end test.
