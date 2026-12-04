@@ -59,3 +59,4 @@ When pages overlap, prefer the maintained overview linked above and check `main.
 - [Support triage and reproduction guide](maintenance/SUPPORT_TRIAGE_REPRODUCTION_GUIDE.md) — an evidence-led workflow for classifying reports, reproducing symptoms, recording environment details, and communicating dispositions.
 - [Documentation stewardship guide](maintenance/DOCUMENTATION_STEWARDSHIP_GUIDE.md) — practices for page purpose, canonical ownership, navigation, accessibility, link quality, and long-term documentation maintenance.
 - [Documentation change control guide](maintenance/DOCUMENTATION_CHANGE_CONTROL_GUIDE.md) — a review lifecycle for scoping, drafting, verifying, approving, indexing, and maintaining documentation changes.
+- [Runtime compatibility and environment support guide](maintenance/RUNTIME_COMPATIBILITY_ENVIRONMENT_GUIDE.md) — an evidence-led guide to Python, Tk, desktop-session, platform, GUI interaction, diagnostics, and compatibility verification.
