@@ -186,3 +186,8 @@ If the screen cannot open, confirm that the process has access to an active grap
 ## 36. Blank or unresponsive window
 
 If a window opens but appears blank or unresponsive, check whether the input dialog is waiting for attention, whether the process is still running, and whether the window has focus. Record the observed state before terminating the process.
+
+
+## 37. Input dialog does not appear
+
+Verify that screen creation succeeded and inspect window focus or modal-dialog placement. The input prompt occurs before turtle creation, so a missing prompt should be investigated at the GUI interaction stage first.
