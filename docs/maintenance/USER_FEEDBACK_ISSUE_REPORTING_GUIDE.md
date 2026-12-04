@@ -121,3 +121,8 @@ Use clear states such as received, needs information, reproducible, under invest
 ## 23. Ask for missing information
 
 When details are insufficient, ask focused questions tied to the reproduction gap. Request only necessary environment or input information, and explain why it is needed rather than asking the reporter to share broad system dumps.
+
+
+## 24. Protect private information
+
+Do not request passwords, access tokens, private keys, or unrelated personal records. Review logs and screenshots for secrets before sharing them. If sensitive material is posted, follow the repository's established process for removing or rotating it.
