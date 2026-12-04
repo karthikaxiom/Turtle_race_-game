@@ -21,3 +21,8 @@ Ask what the user was trying to accomplish when the observation occurred. The sa
 ## 3. Capture expected behavior
 
 Record the expected result in concrete terms, including the action that should lead to it. Avoid vague statements such as “it should work”; describe the screen, dialog, movement, message, or shutdown outcome the reporter anticipated.
+
+
+## 4. Capture observed behavior
+
+Write down what actually happened, in sequence. Include visible messages, whether a window appeared, whether input was accepted, and whether the process remained open. Keep observations separate from explanations or suspected causes.
