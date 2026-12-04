@@ -211,3 +211,8 @@ Label checks precisely: source inspection, interpreter/import check, GUI initial
 ## 41. Support decision and retest triggers
 
 Classify an environment as verified only when the relevant workflow has been exercised on the stated configuration. Retest after changes to Python distribution, Tk version, operating system, desktop session, or the application's GUI code. Keep unsupported and unverified environments distinct.
+
+
+## 42. Compatibility review record
+
+A review record should include date, source commit, environment identifiers, test level, observed result, known limitations, and reviewer. Link the evidence to the exact revision so a later maintainer can reproduce the assessment instead of relying on an informal platform claim.
