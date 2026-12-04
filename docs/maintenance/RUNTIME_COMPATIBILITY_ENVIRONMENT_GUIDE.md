@@ -146,3 +146,8 @@ A browser-hosted Python environment may not expose a native Tk desktop. Unless i
 ## 28. Mobile and tablet environments
 
 The source expects a desktop-style Turtle/Tk interface. Mobile Python applications may provide different graphics APIs or input models; do not claim mobile compatibility without a tested implementation of the required window, dialog, and click behavior.
+
+
+## 29. Randomness and repeatability
+
+Race progression uses `random.randint(0, 10)` for each movement step. Identical runs are not expected to produce identical winners or durations. A varying outcome is normal and should not be reported as an environment incompatibility.
