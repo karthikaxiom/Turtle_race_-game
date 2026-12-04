@@ -71,3 +71,8 @@ Copy the complete traceback or terminal output when available. Preserve the firs
 ## 13. Capture screenshots carefully
 
 A screenshot can clarify a visual issue, but it should show only the relevant application state. Avoid including private notifications, unrelated windows, personal information, or credentials. Add a short caption explaining what the image demonstrates.
+
+
+## 14. Record frequency and impact
+
+State whether the issue happens every time, intermittently, or only once, and describe its practical impact. Distinguish a cosmetic concern from a blocker that prevents the user from starting or completing the race.
