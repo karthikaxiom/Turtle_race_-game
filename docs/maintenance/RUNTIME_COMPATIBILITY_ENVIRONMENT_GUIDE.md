@@ -181,3 +181,8 @@ If `import turtle` fails, record the exact traceback and interpreter path, then 
 ## 35. Common display failure
 
 If the screen cannot open, confirm that the process has access to an active graphical session and that Tk can initialize. Capture relevant display-session details while avoiding disclosure of unrelated credentials or private environment values.
+
+
+## 36. Blank or unresponsive window
+
+If a window opens but appears blank or unresponsive, check whether the input dialog is waiting for attention, whether the process is still running, and whether the window has focus. Record the observed state before terminating the process.
