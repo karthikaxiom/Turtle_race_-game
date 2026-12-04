@@ -26,3 +26,8 @@ Record the expected result in concrete terms, including the action that should l
 ## 4. Capture observed behavior
 
 Write down what actually happened, in sequence. Include visible messages, whether a window appeared, whether input was accepted, and whether the process remained open. Keep observations separate from explanations or suspected causes.
+
+
+## 5. Record the source revision
+
+Include the exact commit SHA or release identifier used during the report. Behavior can change between revisions, so a branch name alone may not identify the code that produced the observation.
