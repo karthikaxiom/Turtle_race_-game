@@ -41,3 +41,8 @@ State whether the script was launched from a terminal, IDE, file manager, virtua
 ## 7. Record environment details
 
 Capture operating system and release, Python version, interpreter path, and relevant desktop or remote-session context. Include only details needed to reproduce the report and redact personal paths or account names when sharing publicly.
+
+
+## 8. Provide minimal reproduction steps
+
+List the smallest sequence of actions that consistently produces the observation. Number steps in the order performed, avoid combining multiple actions in one step, and note any prerequisite state.
