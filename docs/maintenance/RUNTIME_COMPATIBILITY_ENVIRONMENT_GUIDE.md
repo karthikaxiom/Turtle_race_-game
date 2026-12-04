@@ -161,3 +161,8 @@ The source advances turtles in a loop and does not define a cross-platform timin
 ## 31. Locale and text rendering
 
 The input prompt and result messages are English text. Font rendering and character presentation can vary by platform. Record any rendering issue precisely and distinguish it from input comparison or race control flow.
+
+
+## 32. Color rendering
+
+The program uses the named colors red, orange, yellow, green, blue, and purple. Their appearance can vary with display calibration, color profiles, and accessibility settings; the configured color names remain the source-level values.
