@@ -171,3 +171,8 @@ The program uses the named colors red, orange, yellow, green, blue, and purple. 
 ## 33. Accessibility considerations
 
 The current interaction is visual and mouse-oriented, with a text dialog and colored turtle shapes. Do not claim comprehensive screen-reader, keyboard-only, or color-independent accessibility without separate evaluation and appropriate implementation changes.
+
+
+## 34. Common import failure
+
+If `import turtle` fails, record the exact traceback and interpreter path, then check the Python installation's GUI/Tk components. Avoid resolving this by installing unrelated third-party packages or editing race logic without evidence.
