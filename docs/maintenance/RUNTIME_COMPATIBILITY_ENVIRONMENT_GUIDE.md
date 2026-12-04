@@ -71,3 +71,8 @@ When launching from an IDE, capture the configured interpreter, working director
 ## 13. Working-directory assumptions
 
 The current script does not intentionally load project data files. Even so, record the working directory during diagnosis because launchers and future changes may introduce relative-path dependencies. Do not confuse a path-related launcher issue with a Turtle graphics failure.
+
+
+## 14. File permissions
+
+The script must be readable by the selected interpreter. Check file permissions and whether the repository directory is accessible to the launching account before investigating GUI behavior.
