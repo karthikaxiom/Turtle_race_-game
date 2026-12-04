@@ -1,0 +1,13 @@
+# User Feedback and Issue Reporting Guide
+
+## Purpose
+
+This guide defines a practical, evidence-led way to collect feedback and report issues for the Turtle Race project. It helps users describe what they expected, what they observed, and how maintainers can reproduce the difference without assuming that every surprising outcome is a defect.
+
+## Scope and source of truth
+
+The current implementation in `main.py` is authoritative for program behavior. This guide covers feedback intake, issue description, reproduction, evidence, triage, communication, and closure. It does not change runtime behavior or establish a support promise for untested environments.
+
+## 1. Separate feedback from defects
+
+A suggestion, usability concern, question, and reproducible defect are different report types. Label the report according to the user's intent and available evidence. A feature request can be valuable without indicating that the current program is malfunctioning.
