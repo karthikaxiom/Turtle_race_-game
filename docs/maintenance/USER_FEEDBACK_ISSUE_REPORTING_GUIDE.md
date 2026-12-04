@@ -76,3 +76,8 @@ A screenshot can clarify a visual issue, but it should show only the relevant ap
 ## 14. Record frequency and impact
 
 State whether the issue happens every time, intermittently, or only once, and describe its practical impact. Distinguish a cosmetic concern from a blocker that prevents the user from starting or completing the race.
+
+
+## 15. Identify workarounds
+
+Record any workaround the reporter used and whether it consistently helped. A workaround is useful diagnostic evidence, but it does not prove the underlying cause or replace a proper resolution.
