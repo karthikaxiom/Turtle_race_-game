@@ -91,3 +91,8 @@ The current imports are limited to `turtle` and `random`. Record that inventory 
 ## 17. Import smoke check
 
 A minimal import check can help isolate missing standard-library or GUI bindings, but it does not exercise screen creation, the input dialog, turtle movement, or shutdown. Report it as a narrow diagnostic rather than an end-to-end test.
+
+
+## 18. Screen creation check
+
+The program creates its screen before requesting input. A failure at this stage points toward the display or graphics stack and occurs before participant creation. Capture the full exception and environment details rather than guessing at a source-level cause.
