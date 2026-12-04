@@ -131,3 +131,8 @@ Remote desktop tools can introduce display forwarding, focus, latency, or input-
 ## 25. SSH and display forwarding
 
 Launching over SSH does not automatically provide a graphical display. If forwarding is configured, verify that the remote process can open a basic Tk window in that session before treating the race application as the source of the failure.
+
+
+## 26. Containers and virtual machines
+
+Containers and virtual machines may lack access to the host display or input devices by default. Document any explicit display forwarding and security configuration; do not imply that installing Python alone makes a GUI container ready.
