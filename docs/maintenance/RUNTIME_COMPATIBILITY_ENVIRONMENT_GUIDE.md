@@ -151,3 +151,8 @@ The source expects a desktop-style Turtle/Tk interface. Mobile Python applicatio
 ## 29. Randomness and repeatability
 
 Race progression uses `random.randint(0, 10)` for each movement step. Identical runs are not expected to produce identical winners or durations. A varying outcome is normal and should not be reported as an environment incompatibility.
+
+
+## 30. Timing and responsiveness
+
+The source advances turtles in a loop and does not define a cross-platform timing guarantee. Apparent speed can vary with interpreter performance, graphics event processing, and display conditions. Avoid promising a fixed race duration or frame rate.
