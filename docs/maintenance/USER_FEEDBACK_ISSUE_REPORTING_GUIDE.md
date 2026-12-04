@@ -116,3 +116,8 @@ Assess severity by user impact and reproducibility, not by emotional wording. A 
 ## 22. Define report status
 
 Use clear states such as received, needs information, reproducible, under investigation, planned, resolved, or closed. Explain what each status means in the project's chosen tracker and avoid implying that a status guarantees a delivery date.
+
+
+## 23. Ask for missing information
+
+When details are insufficient, ask focused questions tied to the reproduction gap. Request only necessary environment or input information, and explain why it is needed rather than asking the reporter to share broad system dumps.
