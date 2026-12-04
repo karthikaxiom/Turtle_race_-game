@@ -66,3 +66,8 @@ The movement amount is randomly selected on each turn. A single run cannot estab
 ## 12. Capture error output
 
 Copy the complete traceback or terminal output when available. Preserve the first exception line and the stack context; paraphrasing an error can remove details needed to identify whether failure occurred during import, screen creation, input, or execution.
+
+
+## 13. Capture screenshots carefully
+
+A screenshot can clarify a visual issue, but it should show only the relevant application state. Avoid including private notifications, unrelated windows, personal information, or credentials. Add a short caption explaining what the image demonstrates.
