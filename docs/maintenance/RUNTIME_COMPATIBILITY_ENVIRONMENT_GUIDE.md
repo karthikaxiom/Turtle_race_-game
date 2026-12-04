@@ -41,3 +41,8 @@ A headless server or container generally cannot satisfy the interactive window a
 ## 7. Tk support check
 
 Python's `turtle` module depends on Tk support. If importing `turtle` or creating its screen fails, inspect whether the selected Python installation includes a working Tkinter/Tk runtime before changing application logic.
+
+
+## 8. Windows environment checks
+
+On Windows, record the Python installation source and interpreter path, then confirm that its Tcl/Tk components are available. If multiple Python installations exist, launch the script with the intended executable explicitly to avoid testing a different runtime.
