@@ -16,3 +16,8 @@ A compatibility statement should identify the exact source revision, Python runt
 ## 2. Python standard-library availability
 
 The program relies on `turtle` and `random`, both distributed with standard Python installations in typical configurations. Their presence should still be checked in the exact interpreter used to launch the game; a minimal or customized runtime may omit optional GUI components even when core Python is present.
+
+
+## 3. Python version recording
+
+Record the complete interpreter version, implementation, and executable path when diagnosing a launch issue. A command such as `python --version` is useful but may refer to a different interpreter from the one selected by an IDE, virtual environment, or desktop launcher.
