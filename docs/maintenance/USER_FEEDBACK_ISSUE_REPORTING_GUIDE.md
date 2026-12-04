@@ -11,3 +11,8 @@ The current implementation in `main.py` is authoritative for program behavior. T
 ## 1. Separate feedback from defects
 
 A suggestion, usability concern, question, and reproducible defect are different report types. Label the report according to the user's intent and available evidence. A feature request can be valuable without indicating that the current program is malfunctioning.
+
+
+## 2. Start with the user's goal
+
+Ask what the user was trying to accomplish when the observation occurred. The same visible result may be expected behavior in one workflow and a usability problem in another. Preserve the user's description before translating it into technical terminology.
