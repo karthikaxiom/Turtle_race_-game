@@ -141,3 +141,8 @@ Re-run the original reproduction steps against the candidate revision and record
 ## 27. Close with a traceable outcome
 
 A closure note should state whether the report was fixed, explained as expected behavior, declined, or could not be reproduced. Link the relevant change or documentation and preserve any remaining limitation.
+
+
+## 28. Maintain feedback quality over time
+
+Periodically review open reports for stale requests, missing owners, duplicate discussions, and outdated reproduction details. Update links and status notes so future contributors can understand the history without reconstructing it from scattered comments.
