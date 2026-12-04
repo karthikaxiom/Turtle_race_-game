@@ -191,3 +191,8 @@ If a window opens but appears blank or unresponsive, check whether the input dia
 ## 37. Input dialog does not appear
 
 Verify that screen creation succeeded and inspect window focus or modal-dialog placement. The input prompt occurs before turtle creation, so a missing prompt should be investigated at the GUI interaction stage first.
+
+
+## 38. Window does not close
+
+The source calls `screen.exitonclick()` after the race loop. The window is expected to remain until a click is received; this is intentional behavior, not necessarily a hang. Confirm that pointer input reaches the window.
