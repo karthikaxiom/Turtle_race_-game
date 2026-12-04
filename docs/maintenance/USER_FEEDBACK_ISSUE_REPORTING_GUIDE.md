@@ -56,3 +56,8 @@ For input-related reports, record the exact value entered, including capitalizat
 ## 10. Describe race conditions observed
 
 For movement or winner reports, note the observed turtle color, whether multiple result messages appeared, and whether the outcome repeated across runs. Random movement means different winners across separate runs are not, by themselves, evidence of a defect.
+
+
+## 11. Distinguish expected random variation
+
+The movement amount is randomly selected on each turn. A single run cannot establish a deterministic winner or fixed duration. Report a suspected movement defect with repeated observations and a clear description of what appears inconsistent with the source.
