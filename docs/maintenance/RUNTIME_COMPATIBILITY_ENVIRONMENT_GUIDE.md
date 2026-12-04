@@ -61,3 +61,8 @@ On Linux, note the distribution and release, the Python package source, and the 
 ## 11. Virtual environments
 
 A virtual environment selects an interpreter and installed packages but does not guarantee that system-level GUI libraries exist. Confirm the environment's Python executable and test Tk support using that same executable.
+
+
+## 12. IDE launch configuration
+
+When launching from an IDE, capture the configured interpreter, working directory, and run configuration. A terminal run and an IDE run can differ because they may select different interpreters or inherit different display-session variables.
