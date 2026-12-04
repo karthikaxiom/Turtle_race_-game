@@ -91,3 +91,8 @@ Use neutral language such as “observed symptom” until evidence supports a ca
 ## 17. Check existing documentation
 
 Before filing a new report, review the relevant lifecycle, input, movement, output, and environment documentation. If the behavior is already documented, link the specific explanation and report any remaining confusion or mismatch.
+
+
+## 18. Search for duplicate reports
+
+Look for reports describing the same symptom, revision, and reproduction steps. If a likely duplicate exists, add new evidence to the existing discussion rather than fragmenting investigation across multiple reports.
