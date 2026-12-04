@@ -201,3 +201,8 @@ The source calls `screen.exitonclick()` after the race loop. The window is expec
 ## 39. Evidence collection checklist
 
 For a useful compatibility report, capture the repository revision, operating system and release, Python version and executable path, launch method, desktop or remote-session context, exact action taken, full error text, and whether a basic Tk window can open. Redact usernames or paths if sharing them would expose private information.
+
+
+## 40. Verification levels
+
+Label checks precisely: source inspection, interpreter/import check, GUI initialization check, manual interaction check, and complete race run are different levels of evidence. State which level passed and which remains untested; do not collapse them into a single “tested” label.
