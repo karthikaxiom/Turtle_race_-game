@@ -156,3 +156,8 @@ Race progression uses `random.randint(0, 10)` for each movement step. Identical 
 ## 30. Timing and responsiveness
 
 The source advances turtles in a loop and does not define a cross-platform timing guarantee. Apparent speed can vary with interpreter performance, graphics event processing, and display conditions. Avoid promising a fixed race duration or frame rate.
+
+
+## 31. Locale and text rendering
+
+The input prompt and result messages are English text. Font rendering and character presentation can vary by platform. Record any rendering issue precisely and distinguish it from input comparison or race control flow.
