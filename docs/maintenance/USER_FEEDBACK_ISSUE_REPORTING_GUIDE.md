@@ -111,3 +111,8 @@ When unrelated symptoms occur together, create separate reports or clearly separ
 ## 21. Triage severity consistently
 
 Assess severity by user impact and reproducibility, not by emotional wording. A launch blocker affecting the intended workflow deserves different priority from a minor wording or layout suggestion.
+
+
+## 22. Define report status
+
+Use clear states such as received, needs information, reproducible, under investigation, planned, resolved, or closed. Explain what each status means in the project's chosen tracker and avoid implying that a status guarantees a delivery date.
