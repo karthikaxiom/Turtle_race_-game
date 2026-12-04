@@ -86,3 +86,8 @@ Record any workaround the reporter used and whether it consistently helped. A wo
 ## 16. Avoid premature root-cause claims
 
 Use neutral language such as “observed symptom” until evidence supports a cause. A missing window may relate to the display environment; it should not immediately be attributed to race logic or a particular dependency.
+
+
+## 17. Check existing documentation
+
+Before filing a new report, review the relevant lifecycle, input, movement, output, and environment documentation. If the behavior is already documented, link the specific explanation and report any remaining confusion or mismatch.
