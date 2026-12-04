@@ -76,3 +76,8 @@ The current script does not intentionally load project data files. Even so, reco
 ## 14. File permissions
 
 The script must be readable by the selected interpreter. Check file permissions and whether the repository directory is accessible to the launching account before investigating GUI behavior.
+
+
+## 15. Network independence
+
+The current source has no network calls or remote service dependency. A network outage should not, by itself, prevent the local race from running. Reassess this statement if future revisions add online assets, telemetry, or remote configuration.
