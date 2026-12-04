@@ -126,3 +126,8 @@ When details are insufficient, ask focused questions tied to the reproduction ga
 ## 24. Protect private information
 
 Do not request passwords, access tokens, private keys, or unrelated personal records. Review logs and screenshots for secrets before sharing them. If sensitive material is posted, follow the repository's established process for removing or rotating it.
+
+
+## 25. Communicate investigation findings
+
+Summarize the evidence checked, the source revision reviewed, and what remains uncertain. Distinguish a source-level explanation from a behavior reproduced in a live environment.
