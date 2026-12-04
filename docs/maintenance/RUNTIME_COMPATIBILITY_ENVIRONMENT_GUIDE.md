@@ -46,3 +46,8 @@ Python's `turtle` module depends on Tk support. If importing `turtle` or creatin
 ## 8. Windows environment checks
 
 On Windows, record the Python installation source and interpreter path, then confirm that its Tcl/Tk components are available. If multiple Python installations exist, launch the script with the intended executable explicitly to avoid testing a different runtime.
+
+
+## 9. macOS environment checks
+
+On macOS, record whether Python came from the system, python.org, a package manager, or another distribution. Verify that the selected distribution can create Tk windows in the active desktop session; do not assume all distributions package GUI support identically.
