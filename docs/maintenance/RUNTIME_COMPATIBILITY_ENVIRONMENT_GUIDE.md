@@ -66,3 +66,8 @@ A virtual environment selects an interpreter and installed packages but does not
 ## 12. IDE launch configuration
 
 When launching from an IDE, capture the configured interpreter, working directory, and run configuration. A terminal run and an IDE run can differ because they may select different interpreters or inherit different display-session variables.
+
+
+## 13. Working-directory assumptions
+
+The current script does not intentionally load project data files. Even so, record the working directory during diagnosis because launchers and future changes may introduce relative-path dependencies. Do not confuse a path-related launcher issue with a Turtle graphics failure.
