@@ -141,3 +141,8 @@ Containers and virtual machines may lack access to the host display or input dev
 ## 27. Browser-based Python runtimes
 
 A browser-hosted Python environment may not expose a native Tk desktop. Unless its provider documents compatible Turtle GUI support and the workflow has been tested there, classify it as unverified rather than supported.
+
+
+## 28. Mobile and tablet environments
+
+The source expects a desktop-style Turtle/Tk interface. Mobile Python applications may provide different graphics APIs or input models; do not claim mobile compatibility without a tested implementation of the required window, dialog, and click behavior.
