@@ -146,3 +146,8 @@ A closure note should state whether the report was fixed, explained as expected 
 ## 28. Maintain feedback quality over time
 
 Periodically review open reports for stale requests, missing owners, duplicate discussions, and outdated reproduction details. Update links and status notes so future contributors can understand the history without reconstructing it from scattered comments.
+
+
+## 29. Reusable report template
+
+A concise report can use this structure: **Summary:** one-sentence symptom. **Revision:** exact commit. **Environment:** operating system and Python version. **Steps:** numbered reproduction. **Expected:** intended result. **Observed:** actual result. **Frequency and impact:** how often and how seriously it occurs. **Evidence:** sanitized traceback or screenshot. **Workaround:** any temporary path. Leave unknown fields explicitly marked as unknown rather than guessing.
