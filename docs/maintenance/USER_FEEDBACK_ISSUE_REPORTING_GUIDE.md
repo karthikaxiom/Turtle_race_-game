@@ -16,3 +16,8 @@ A suggestion, usability concern, question, and reproducible defect are different
 ## 2. Start with the user's goal
 
 Ask what the user was trying to accomplish when the observation occurred. The same visible result may be expected behavior in one workflow and a usability problem in another. Preserve the user's description before translating it into technical terminology.
+
+
+## 3. Capture expected behavior
+
+Record the expected result in concrete terms, including the action that should lead to it. Avoid vague statements such as “it should work”; describe the screen, dialog, movement, message, or shutdown outcome the reporter anticipated.
