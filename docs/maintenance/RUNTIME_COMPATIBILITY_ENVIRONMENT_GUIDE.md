@@ -31,3 +31,8 @@ The source does not contain operating-system-specific branches. That does not es
 ## 5. Desktop-session requirement
 
 Turtle graphics requires a usable graphical display. A normal interactive desktop session is the expected execution context; a shell, service, or remote process without display access may fail before the race becomes visible.
+
+
+## 6. Headless environments
+
+A headless server or container generally cannot satisfy the interactive window and dialog requirements without a separately configured display service. Do not describe a successful import or syntax check as proof that the complete GUI application works headlessly.
