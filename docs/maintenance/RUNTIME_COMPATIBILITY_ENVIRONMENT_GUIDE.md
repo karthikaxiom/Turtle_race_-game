@@ -26,3 +26,8 @@ Record the complete interpreter version, implementation, and executable path whe
 ## 4. Operating-system scope
 
 The source does not contain operating-system-specific branches. That does not establish identical behavior across Windows, macOS, and Linux: each platform's Python distribution, windowing system, and Tk integration can differ. Validate each claimed platform independently.
+
+
+## 5. Desktop-session requirement
+
+Turtle graphics requires a usable graphical display. A normal interactive desktop session is the expected execution context; a shell, service, or remote process without display access may fail before the race becomes visible.
