@@ -136,3 +136,8 @@ Summarize the evidence checked, the source revision reviewed, and what remains u
 ## 26. Verify a proposed resolution
 
 Re-run the original reproduction steps against the candidate revision and record the result. Add a regression check when practical, and verify that the change did not alter unrelated documented behavior.
+
+
+## 27. Close with a traceable outcome
+
+A closure note should state whether the report was fixed, explained as expected behavior, declined, or could not be reproduced. Link the relevant change or documentation and preserve any remaining limitation.
