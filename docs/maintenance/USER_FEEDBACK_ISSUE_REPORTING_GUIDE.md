@@ -51,3 +51,8 @@ List the smallest sequence of actions that consistently produces the observation
 ## 9. Include input values
 
 For input-related reports, record the exact value entered, including capitalization, leading or trailing spaces, and whether the dialog was cancelled or left empty. These details matter because the current program compares the lowercased input without trimming whitespace.
+
+
+## 10. Describe race conditions observed
+
+For movement or winner reports, note the observed turtle color, whether multiple result messages appeared, and whether the outcome repeated across runs. Random movement means different winners across separate runs are not, by themselves, evidence of a defect.
