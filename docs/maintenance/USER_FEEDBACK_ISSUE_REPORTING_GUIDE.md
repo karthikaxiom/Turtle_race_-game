@@ -61,3 +61,8 @@ For movement or winner reports, note the observed turtle color, whether multiple
 ## 11. Distinguish expected random variation
 
 The movement amount is randomly selected on each turn. A single run cannot establish a deterministic winner or fixed duration. Report a suspected movement defect with repeated observations and a clear description of what appears inconsistent with the source.
+
+
+## 12. Capture error output
+
+Copy the complete traceback or terminal output when available. Preserve the first exception line and the stack context; paraphrasing an error can remove details needed to identify whether failure occurred during import, screen creation, input, or execution.
