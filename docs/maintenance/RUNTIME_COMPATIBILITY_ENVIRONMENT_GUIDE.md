@@ -111,3 +111,8 @@ The current application depends on text entry and a later mouse click to close t
 ## 21. Window focus and modal dialogs
 
 Window managers and desktop environments can handle focus and modal dialogs differently. If the input prompt appears behind another window, check focus and window placement before concluding that the program did not request input.
+
+
+## 22. Display scaling
+
+High-DPI scaling can change the physical size and perceived placement of a graphics window. The source requests an 800 × 400 logical window; do not infer a fixed physical pixel size on every display.
