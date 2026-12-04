@@ -96,3 +96,8 @@ Before filing a new report, review the relevant lifecycle, input, movement, outp
 ## 18. Search for duplicate reports
 
 Look for reports describing the same symptom, revision, and reproduction steps. If a likely duplicate exists, add new evidence to the existing discussion rather than fragmenting investigation across multiple reports.
+
+
+## 19. Use a focused title
+
+Write a concise title that names the symptom and, where useful, the affected environment or stage. Avoid conclusions in the title unless the cause has been established.
