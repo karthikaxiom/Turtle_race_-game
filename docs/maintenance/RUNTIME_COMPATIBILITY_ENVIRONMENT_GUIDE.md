@@ -206,3 +206,8 @@ For a useful compatibility report, capture the repository revision, operating sy
 ## 40. Verification levels
 
 Label checks precisely: source inspection, interpreter/import check, GUI initialization check, manual interaction check, and complete race run are different levels of evidence. State which level passed and which remains untested; do not collapse them into a single “tested” label.
+
+
+## 41. Support decision and retest triggers
+
+Classify an environment as verified only when the relevant workflow has been exercised on the stated configuration. Retest after changes to Python distribution, Tk version, operating system, desktop session, or the application's GUI code. Keep unsupported and unverified environments distinct.
