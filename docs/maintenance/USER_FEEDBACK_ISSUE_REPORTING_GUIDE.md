@@ -106,3 +106,8 @@ Write a concise title that names the symptom and, where useful, the affected env
 ## 20. Keep one issue per report
 
 When unrelated symptoms occur together, create separate reports or clearly separated sections with independent reproduction steps. This allows each issue to be triaged, assigned, verified, and closed on its own evidence.
+
+
+## 21. Triage severity consistently
+
+Assess severity by user impact and reproducibility, not by emotional wording. A launch blocker affecting the intended workflow deserves different priority from a minor wording or layout suggestion.
