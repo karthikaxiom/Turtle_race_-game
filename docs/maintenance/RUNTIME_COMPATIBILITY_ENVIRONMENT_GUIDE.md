@@ -121,3 +121,8 @@ High-DPI scaling can change the physical size and perceived placement of a graph
 ## 23. Screen resolution
 
 A screen smaller than or constrained around the requested window may cause clipping or awkward placement. Record display resolution and scaling when reporting a layout issue, and distinguish presentation problems from race-state behavior.
+
+
+## 24. Remote desktop sessions
+
+Remote desktop tools can introduce display forwarding, focus, latency, or input-capture differences. Record the remote-session product and whether the application is running on the local or remote host when diagnosing these symptoms.
