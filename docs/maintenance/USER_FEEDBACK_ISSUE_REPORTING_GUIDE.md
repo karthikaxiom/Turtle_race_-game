@@ -36,3 +36,8 @@ Include the exact commit SHA or release identifier used during the report. Behav
 ## 6. Record the launch method
 
 State whether the script was launched from a terminal, IDE, file manager, virtual environment, or remote session. The launch method can affect interpreter selection, working directory, and graphical-session access.
+
+
+## 7. Record environment details
+
+Capture operating system and release, Python version, interpreter path, and relevant desktop or remote-session context. Include only details needed to reproduce the report and redact personal paths or account names when sharing publicly.
