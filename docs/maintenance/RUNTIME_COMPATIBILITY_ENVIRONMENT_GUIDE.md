@@ -11,3 +11,8 @@ The current implementation in `main.py` is authoritative. At present it imports 
 ## 1. Compatibility claim discipline
 
 A compatibility statement should identify the exact source revision, Python runtime, operating system, graphical session, and verification method. Distinguish a platform that appears technically suitable from one on which the application has actually been executed. Avoid broad claims such as “works everywhere” when only one local configuration has been observed.
+
+
+## 2. Python standard-library availability
+
+The program relies on `turtle` and `random`, both distributed with standard Python installations in typical configurations. Their presence should still be checked in the exact interpreter used to launch the game; a minimal or customized runtime may omit optional GUI components even when core Python is present.
