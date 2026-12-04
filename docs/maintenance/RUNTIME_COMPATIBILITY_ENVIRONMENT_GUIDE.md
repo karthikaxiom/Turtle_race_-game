@@ -166,3 +166,8 @@ The input prompt and result messages are English text. Font rendering and charac
 ## 32. Color rendering
 
 The program uses the named colors red, orange, yellow, green, blue, and purple. Their appearance can vary with display calibration, color profiles, and accessibility settings; the configured color names remain the source-level values.
+
+
+## 33. Accessibility considerations
+
+The current interaction is visual and mouse-oriented, with a text dialog and colored turtle shapes. Do not claim comprehensive screen-reader, keyboard-only, or color-independent accessibility without separate evaluation and appropriate implementation changes.
