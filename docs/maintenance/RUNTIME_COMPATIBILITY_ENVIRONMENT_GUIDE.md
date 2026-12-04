@@ -21,3 +21,8 @@ The program relies on `turtle` and `random`, both distributed with standard Pyth
 ## 3. Python version recording
 
 Record the complete interpreter version, implementation, and executable path when diagnosing a launch issue. A command such as `python --version` is useful but may refer to a different interpreter from the one selected by an IDE, virtual environment, or desktop launcher.
+
+
+## 4. Operating-system scope
+
+The source does not contain operating-system-specific branches. That does not establish identical behavior across Windows, macOS, and Linux: each platform's Python distribution, windowing system, and Tk integration can differ. Validate each claimed platform independently.
