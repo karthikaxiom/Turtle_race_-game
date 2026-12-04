@@ -126,3 +126,8 @@ A screen smaller than or constrained around the requested window may cause clipp
 ## 24. Remote desktop sessions
 
 Remote desktop tools can introduce display forwarding, focus, latency, or input-capture differences. Record the remote-session product and whether the application is running on the local or remote host when diagnosing these symptoms.
+
+
+## 25. SSH and display forwarding
+
+Launching over SSH does not automatically provide a graphical display. If forwarding is configured, verify that the remote process can open a basic Tk window in that session before treating the race application as the source of the failure.
