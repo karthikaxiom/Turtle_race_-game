@@ -176,3 +176,8 @@ The current interaction is visual and mouse-oriented, with a text dialog and col
 ## 34. Common import failure
 
 If `import turtle` fails, record the exact traceback and interpreter path, then check the Python installation's GUI/Tk components. Avoid resolving this by installing unrelated third-party packages or editing race logic without evidence.
+
+
+## 35. Common display failure
+
+If the screen cannot open, confirm that the process has access to an active graphical session and that Tk can initialize. Capture relevant display-session details while avoiding disclosure of unrelated credentials or private environment values.
