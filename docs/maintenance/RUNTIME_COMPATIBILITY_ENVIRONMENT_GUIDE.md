@@ -36,3 +36,8 @@ Turtle graphics requires a usable graphical display. A normal interactive deskto
 ## 6. Headless environments
 
 A headless server or container generally cannot satisfy the interactive window and dialog requirements without a separately configured display service. Do not describe a successful import or syntax check as proof that the complete GUI application works headlessly.
+
+
+## 7. Tk support check
+
+Python's `turtle` module depends on Tk support. If importing `turtle` or creating its screen fails, inspect whether the selected Python installation includes a working Tkinter/Tk runtime before changing application logic.
