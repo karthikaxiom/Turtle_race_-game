@@ -101,3 +101,8 @@ Look for reports describing the same symptom, revision, and reproduction steps. 
 ## 19. Use a focused title
 
 Write a concise title that names the symptom and, where useful, the affected environment or stage. Avoid conclusions in the title unless the cause has been established.
+
+
+## 20. Keep one issue per report
+
+When unrelated symptoms occur together, create separate reports or clearly separated sections with independent reproduction steps. This allows each issue to be triaged, assigned, verified, and closed on its own evidence.
