@@ -46,3 +46,8 @@ Capture operating system and release, Python version, interpreter path, and rele
 ## 8. Provide minimal reproduction steps
 
 List the smallest sequence of actions that consistently produces the observation. Number steps in the order performed, avoid combining multiple actions in one step, and note any prerequisite state.
+
+
+## 9. Include input values
+
+For input-related reports, record the exact value entered, including capitalization, leading or trailing spaces, and whether the dialog was cancelled or left empty. These details matter because the current program compares the lowercased input without trimming whitespace.
