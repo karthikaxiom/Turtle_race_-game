@@ -31,3 +31,8 @@ Write down what actually happened, in sequence. Include visible messages, whethe
 ## 5. Record the source revision
 
 Include the exact commit SHA or release identifier used during the report. Behavior can change between revisions, so a branch name alone may not identify the code that produced the observation.
+
+
+## 6. Record the launch method
+
+State whether the script was launched from a terminal, IDE, file manager, virtual environment, or remote session. The launch method can affect interpreter selection, working directory, and graphical-session access.
