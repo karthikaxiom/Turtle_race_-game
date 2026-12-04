@@ -136,3 +136,8 @@ Launching over SSH does not automatically provide a graphical display. If forwar
 ## 26. Containers and virtual machines
 
 Containers and virtual machines may lack access to the host display or input devices by default. Document any explicit display forwarding and security configuration; do not imply that installing Python alone makes a GUI container ready.
+
+
+## 27. Browser-based Python runtimes
+
+A browser-hosted Python environment may not expose a native Tk desktop. Unless its provider documents compatible Turtle GUI support and the workflow has been tested there, classify it as unverified rather than supported.
