@@ -87,3 +87,8 @@ Follow the break or return path after a finish condition is met. Confirm whether
 ## 17. Verify result branching
 
 Trace the condition that selects the win or loss message. Confirm the input value used by that comparison and avoid assuming case-insensitive matching.
+
+
+## 18. Inspect terminal output
+
+Record the exact class of output shown in the terminal and distinguish it from graphics-window content. Capture messages without editing their wording in evidence.
