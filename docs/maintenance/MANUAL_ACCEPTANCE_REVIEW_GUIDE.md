@@ -67,3 +67,8 @@ Separate fixed setup values from random movement outcomes. A different run may p
 ## 13. Review movement ordering
 
 Trace the iteration order and the point at which each participant moves. Record any same-turn ordering effects that influence the visible finish sequence.
+
+
+## 14. Check finish-boundary semantics
+
+Read the exact comparison used for the finish threshold. Record whether equality is sufficient or whether the position must pass the threshold; do not paraphrase the operator loosely.
