@@ -22,3 +22,8 @@ Trace the changed lines to the runtime surface they influence: startup, input di
 ## 4. Separate source facts from expectations
 
 Label statements as source-derived, manually observed, or proposed expectation. A code path can establish intended mechanics, but it cannot prove that a desktop environment rendered or responded as expected.
+
+
+## 5. Prepare a clean execution environment
+
+Record Python version, operating system, graphical-session availability, display configuration, and dependency installation method. Do not treat a missing GUI display as an application behavior failure without recording the environment.
