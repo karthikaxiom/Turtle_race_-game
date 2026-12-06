@@ -102,3 +102,8 @@ If exploring invalid input, describe it as exploratory unless the project define
 ## 24. Repeat stochastic scenarios
 
 Repeat runs when evaluating behavior affected by randomness. Record the number of trials and observed range; do not claim statistical reliability from a small informal sample.
+
+
+## 25. Capture reproducible evidence
+
+For each observation, preserve the revision, command, environment, input, expected result, actual result, and relevant screenshot or log. Keep original evidence unaltered.
