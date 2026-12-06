@@ -92,3 +92,8 @@ Trace the condition that selects the win or loss message. Confirm the input valu
 ## 18. Inspect terminal output
 
 Record the exact class of output shown in the terminal and distinguish it from graphics-window content. Capture messages without editing their wording in evidence.
+
+
+## 19. Inspect graphics output
+
+Observe window title, dimensions, participant visibility, and any rendering anomalies. Screenshots should include enough context to identify the tested revision and environment.
