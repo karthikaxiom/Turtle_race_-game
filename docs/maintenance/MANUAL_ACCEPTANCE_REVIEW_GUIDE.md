@@ -82,3 +82,8 @@ Identify when the finish condition is evaluated relative to movement and loop pr
 ## 16. Review termination behavior
 
 Follow the break or return path after a finish condition is met. Confirm whether the enclosing loop ends immediately or whether the current iteration completes.
+
+
+## 17. Verify result branching
+
+Trace the condition that selects the win or loss message. Confirm the input value used by that comparison and avoid assuming case-insensitive matching.
