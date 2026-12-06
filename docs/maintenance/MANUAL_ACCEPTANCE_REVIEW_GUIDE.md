@@ -102,3 +102,8 @@ Observe window title, dimensions, participant visibility, and any rendering anom
 ## 20. Verify shutdown interaction
 
 Check the final interaction required to close the graphics window. Record whether the application waits, exits, or remains responsive after the race ends.
+
+
+## 21. Test a normal scenario
+
+Choose a supported ordinary input and run the application from a fresh process. Record the starting conditions, visible progression, result, and shutdown outcome.
