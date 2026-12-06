@@ -127,3 +127,8 @@ Compare the changed behavior with neighboring paths that share the same state or
 ## 29. Record limitations explicitly
 
 List untested platforms, unavailable GUI environments, unverified input cases, and any missing evidence. A transparent limitation is more useful than an unsupported pass.
+
+
+## 30. Evaluate accessibility of evidence
+
+Ensure screenshots and written observations identify relevant controls and states in plain language. Do not rely on color alone to communicate participant identity or a pass/fail outcome.
