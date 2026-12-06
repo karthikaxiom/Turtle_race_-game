@@ -88,52 +88,46 @@ Check the final interaction required to close the graphics window. Record whethe
 
 Choose a supported ordinary input and run the application from a fresh process. Record the starting conditions, visible progression, result, and shutdown outcome.
 
-
 ## 22. Test a boundary scenario
 
 Select a boundary case justified by the source, such as an input value at a comparison boundary. State why the case is relevant before interpreting the result.
-
 
 ## 23. Test an unsupported scenario carefully
 
 If exploring invalid input, describe it as exploratory unless the project defines a supported error contract. Do not convert undefined behavior into an acceptance requirement.
 
-
 ## 24. Repeat stochastic scenarios
 
 Repeat runs when evaluating behavior affected by randomness. Record the number of trials and observed range; do not claim statistical reliability from a small informal sample.
-
 
 ## 25. Capture reproducible evidence
 
 For each observation, preserve the revision, command, environment, input, expected result, actual result, and relevant screenshot or log. Keep original evidence unaltered.
 
-
 ## 26. Record a failed observation
 
 Describe the first reproducible divergence, not merely the final symptom. Include the exact steps and distinguish application output from environment or launch errors.
-
 
 ## 27. Avoid overclaiming from screenshots
 
 A screenshot can support a visible-state claim at one moment. It cannot alone establish loop ordering, randomness distribution, internal state, or successful behavior across repeated runs.
 
-
 ## 28. Review regression scope
 
 Compare the changed behavior with neighboring paths that share the same state or control flow. Add checks only where a plausible dependency exists; avoid unrelated expansion.
-
 
 ## 29. Record limitations explicitly
 
 List untested platforms, unavailable GUI environments, unverified input cases, and any missing evidence. A transparent limitation is more useful than an unsupported pass.
 
-
 ## 30. Evaluate accessibility of evidence
 
 Ensure screenshots and written observations identify relevant controls and states in plain language. Do not rely on color alone to communicate participant identity or a pass/fail outcome.
 
-
 ## 31. Review documentation consistency
 
 Check links, headings, terminology, and references against the current documentation index. Remove stale claims and keep historical notes clearly distinguished from current behavior.
+
+## 32. Make an evidence-based acceptance decision
+
+Accept only when the stated criteria are met by evidence tied to the reviewed revision. Otherwise record the unresolved condition, assign a follow-up, and leave the change unaccepted rather than treating missing evidence as success.
