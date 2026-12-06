@@ -1,0 +1,9 @@
+# Manual Acceptance Review Guide
+
+## Purpose and authority
+
+This guide provides a repeatable, source-led method for reviewing the Turtle Race application's observable behavior before a change is accepted. The implementation in `main.py` remains authoritative. This guide describes review practice; it does not claim that a test was run or that a behavior exists unless the current source and actual observation support that conclusion.
+
+## 1. Establish the review baseline
+
+Record the target branch, commit SHA, working-tree state, and the exact revision of `main.py`. Compare every observation against that immutable baseline so that reviewers do not accidentally combine behavior from different revisions.
