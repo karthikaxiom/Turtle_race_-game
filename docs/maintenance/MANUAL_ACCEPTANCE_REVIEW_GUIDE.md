@@ -42,3 +42,8 @@ Inspect how the input dialog is opened, what value it returns, and how the calle
 ## 8. Review input normalization
 
 Check whether case, whitespace, empty values, or unexpected text are normalized or passed through unchanged. Do not assume forgiving input handling unless the source implements it.
+
+
+## 9. Confirm participant configuration
+
+Compare participant names, colors, and object creation with the current source. Record the observed mapping rather than relying on an older screenshot or historical note.
