@@ -117,3 +117,8 @@ Describe the first reproducible divergence, not merely the final symptom. Includ
 ## 27. Avoid overclaiming from screenshots
 
 A screenshot can support a visible-state claim at one moment. It cannot alone establish loop ordering, randomness distribution, internal state, or successful behavior across repeated runs.
+
+
+## 28. Review regression scope
+
+Compare the changed behavior with neighboring paths that share the same state or control flow. Add checks only where a plausible dependency exists; avoid unrelated expansion.
