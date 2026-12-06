@@ -37,3 +37,8 @@ Check that the required interpreter and imported modules are available before la
 ## 7. Review the input path
 
 Inspect how the input dialog is opened, what value it returns, and how the caller handles that value. Test only input cases supported by the implementation and record unsupported cases as such.
+
+
+## 8. Review input normalization
+
+Check whether case, whitespace, empty values, or unexpected text are normalized or passed through unchanged. Do not assume forgiving input handling unless the source implements it.
