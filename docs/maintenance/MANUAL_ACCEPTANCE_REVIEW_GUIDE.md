@@ -27,3 +27,8 @@ Label statements as source-derived, manually observed, or proposed expectation. 
 ## 5. Prepare a clean execution environment
 
 Record Python version, operating system, graphical-session availability, display configuration, and dependency installation method. Do not treat a missing GUI display as an application behavior failure without recording the environment.
+
+
+## 6. Verify launch prerequisites
+
+Check that the required interpreter and imported modules are available before launching. Record the exact command and whether startup reached the expected application window.
