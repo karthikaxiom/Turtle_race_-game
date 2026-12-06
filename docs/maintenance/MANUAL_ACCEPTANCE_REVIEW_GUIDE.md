@@ -17,3 +17,8 @@ Turn the proposed change into one observable question. Avoid broad goals such as
 ## 3. Identify the affected surface
 
 Trace the changed lines to the runtime surface they influence: startup, input dialog, turtle setup, movement, finish detection, result output, or shutdown. Keep the review proportional to the actual dependency path.
+
+
+## 4. Separate source facts from expectations
+
+Label statements as source-derived, manually observed, or proposed expectation. A code path can establish intended mechanics, but it cannot prove that a desktop environment rendered or responded as expected.
