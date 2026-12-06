@@ -92,3 +92,8 @@ Choose a supported ordinary input and run the application from a fresh process. 
 ## 22. Test a boundary scenario
 
 Select a boundary case justified by the source, such as an input value at a comparison boundary. State why the case is relevant before interpreting the result.
+
+
+## 23. Test an unsupported scenario carefully
+
+If exploring invalid input, describe it as exploratory unless the project defines a supported error contract. Do not convert undefined behavior into an acceptance requirement.
