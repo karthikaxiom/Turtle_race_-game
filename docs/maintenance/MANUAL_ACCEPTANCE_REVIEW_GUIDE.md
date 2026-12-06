@@ -77,3 +77,8 @@ Read the exact comparison used for the finish threshold. Record whether equality
 ## 15. Check evaluation timing
 
 Identify when the finish condition is evaluated relative to movement and loop progression. This determines whether other participants can move during the same pass.
+
+
+## 16. Review termination behavior
+
+Follow the break or return path after a finish condition is met. Confirm whether the enclosing loop ends immediately or whether the current iteration completes.
