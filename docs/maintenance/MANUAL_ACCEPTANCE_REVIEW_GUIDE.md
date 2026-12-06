@@ -62,3 +62,8 @@ Watch enough turns to establish that movement occurs and that the visible partic
 ## 12. Distinguish randomness from determinism
 
 Separate fixed setup values from random movement outcomes. A different run may produce a different winner without indicating a regression.
+
+
+## 13. Review movement ordering
+
+Trace the iteration order and the point at which each participant moves. Record any same-turn ordering effects that influence the visible finish sequence.
