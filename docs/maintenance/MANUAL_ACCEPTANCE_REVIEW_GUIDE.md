@@ -107,3 +107,8 @@ Repeat runs when evaluating behavior affected by randomness. Record the number o
 ## 25. Capture reproducible evidence
 
 For each observation, preserve the revision, command, environment, input, expected result, actual result, and relevant screenshot or log. Keep original evidence unaltered.
+
+
+## 26. Record a failed observation
+
+Describe the first reproducible divergence, not merely the final symptom. Include the exact steps and distinguish application output from environment or launch errors.
