@@ -52,3 +52,8 @@ Compare participant names, colors, and object creation with the current source. 
 ## 10. Inspect initial placement
 
 Verify the configured starting positions and lane arrangement against the source. Note window dimensions and scaling because they can affect visual interpretation.
+
+
+## 11. Observe movement at a safe pace
+
+Watch enough turns to establish that movement occurs and that the visible participants correspond to the configured objects. Avoid inferring randomness quality from a single short run.
