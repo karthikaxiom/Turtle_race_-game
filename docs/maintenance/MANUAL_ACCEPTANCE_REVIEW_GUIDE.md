@@ -122,3 +122,8 @@ A screenshot can support a visible-state claim at one moment. It cannot alone es
 ## 28. Review regression scope
 
 Compare the changed behavior with neighboring paths that share the same state or control flow. Add checks only where a plausible dependency exists; avoid unrelated expansion.
+
+
+## 29. Record limitations explicitly
+
+List untested platforms, unavailable GUI environments, unverified input cases, and any missing evidence. A transparent limitation is more useful than an unsupported pass.
