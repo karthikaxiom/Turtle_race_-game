@@ -47,3 +47,8 @@ Check whether case, whitespace, empty values, or unexpected text are normalized 
 ## 9. Confirm participant configuration
 
 Compare participant names, colors, and object creation with the current source. Record the observed mapping rather than relying on an older screenshot or historical note.
+
+
+## 10. Inspect initial placement
+
+Verify the configured starting positions and lane arrangement against the source. Note window dimensions and scaling because they can affect visual interpretation.
