@@ -97,3 +97,8 @@ Select a boundary case justified by the source, such as an input value at a comp
 ## 23. Test an unsupported scenario carefully
 
 If exploring invalid input, describe it as exploratory unless the project defines a supported error contract. Do not convert undefined behavior into an acceptance requirement.
+
+
+## 24. Repeat stochastic scenarios
+
+Repeat runs when evaluating behavior affected by randomness. Record the number of trials and observed range; do not claim statistical reliability from a small informal sample.
