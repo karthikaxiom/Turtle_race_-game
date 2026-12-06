@@ -12,3 +12,8 @@ Record the target branch, commit SHA, working-tree state, and the exact revision
 ## 2. Define the acceptance question
 
 Turn the proposed change into one observable question. Avoid broad goals such as “works correctly”; specify the input, action, expected visible result, and relevant boundary condition.
+
+
+## 3. Identify the affected surface
+
+Trace the changed lines to the runtime surface they influence: startup, input dialog, turtle setup, movement, finish detection, result output, or shutdown. Keep the review proportional to the actual dependency path.
