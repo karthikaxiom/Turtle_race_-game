@@ -32,3 +32,8 @@ Record Python version, operating system, graphical-session availability, display
 ## 6. Verify launch prerequisites
 
 Check that the required interpreter and imported modules are available before launching. Record the exact command and whether startup reached the expected application window.
+
+
+## 7. Review the input path
+
+Inspect how the input dialog is opened, what value it returns, and how the caller handles that value. Test only input cases supported by the implementation and record unsupported cases as such.
