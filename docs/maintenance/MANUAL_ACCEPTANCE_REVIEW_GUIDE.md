@@ -7,3 +7,8 @@ This guide provides a repeatable, source-led method for reviewing the Turtle Rac
 ## 1. Establish the review baseline
 
 Record the target branch, commit SHA, working-tree state, and the exact revision of `main.py`. Compare every observation against that immutable baseline so that reviewers do not accidentally combine behavior from different revisions.
+
+
+## 2. Define the acceptance question
+
+Turn the proposed change into one observable question. Avoid broad goals such as “works correctly”; specify the input, action, expected visible result, and relevant boundary condition.
