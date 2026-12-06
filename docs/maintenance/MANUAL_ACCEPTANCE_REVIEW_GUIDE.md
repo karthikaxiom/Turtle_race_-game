@@ -72,3 +72,8 @@ Trace the iteration order and the point at which each participant moves. Record 
 ## 14. Check finish-boundary semantics
 
 Read the exact comparison used for the finish threshold. Record whether equality is sufficient or whether the position must pass the threshold; do not paraphrase the operator loosely.
+
+
+## 15. Check evaluation timing
+
+Identify when the finish condition is evaluated relative to movement and loop progression. This determines whether other participants can move during the same pass.
