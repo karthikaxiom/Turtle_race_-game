@@ -57,3 +57,8 @@ Verify the configured starting positions and lane arrangement against the source
 ## 11. Observe movement at a safe pace
 
 Watch enough turns to establish that movement occurs and that the visible participants correspond to the configured objects. Avoid inferring randomness quality from a single short run.
+
+
+## 12. Distinguish randomness from determinism
+
+Separate fixed setup values from random movement outcomes. A different run may produce a different winner without indicating a regression.
