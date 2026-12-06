@@ -132,3 +132,8 @@ List untested platforms, unavailable GUI environments, unverified input cases, a
 ## 30. Evaluate accessibility of evidence
 
 Ensure screenshots and written observations identify relevant controls and states in plain language. Do not rely on color alone to communicate participant identity or a pass/fail outcome.
+
+
+## 31. Review documentation consistency
+
+Check links, headings, terminology, and references against the current documentation index. Remove stale claims and keep historical notes clearly distinguished from current behavior.
