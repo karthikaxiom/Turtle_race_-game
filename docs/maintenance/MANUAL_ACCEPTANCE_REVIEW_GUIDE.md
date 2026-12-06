@@ -97,3 +97,8 @@ Record the exact class of output shown in the terminal and distinguish it from g
 ## 19. Inspect graphics output
 
 Observe window title, dimensions, participant visibility, and any rendering anomalies. Screenshots should include enough context to identify the tested revision and environment.
+
+
+## 20. Verify shutdown interaction
+
+Check the final interaction required to close the graphics window. Record whether the application waits, exits, or remains responsive after the race ends.
