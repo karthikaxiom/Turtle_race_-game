@@ -61,3 +61,5 @@ When pages overlap, prefer the maintained overview linked above and check `main.
 - [Documentation change control guide](maintenance/DOCUMENTATION_CHANGE_CONTROL_GUIDE.md) — a review lifecycle for scoping, drafting, verifying, approving, indexing, and maintaining documentation changes.
 - [Runtime compatibility and environment support guide](maintenance/RUNTIME_COMPATIBILITY_ENVIRONMENT_GUIDE.md) — an evidence-led guide to Python, Tk, desktop-session, platform, GUI interaction, diagnostics, and compatibility verification.
 - [User feedback and issue reporting guide](maintenance/USER_FEEDBACK_ISSUE_REPORTING_GUIDE.md) — an evidence-led process for describing symptoms, reproducing reports, protecting private information, triaging, verifying fixes, and closing feedback.
+
+- [Manual acceptance review guide](maintenance/MANUAL_ACCEPTANCE_REVIEW_GUIDE.md) — a source-led workflow for defining acceptance criteria, exercising normal and boundary scenarios, capturing reproducible evidence, reviewing regressions, and making evidence-based decisions.
