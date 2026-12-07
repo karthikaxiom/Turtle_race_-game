@@ -42,3 +42,8 @@ Check that the prompt communicates what value is expected and what the user shou
 ## 7. Review input constraints
 
 Trace accepted values and comparisons in the source. Document case handling, whitespace handling, and unsupported entries separately rather than describing them collectively as validation.
+
+
+## 8. Check cancellation behavior
+
+Exercise cancellation only if the input mechanism exposes that action. Record the actual returned value and subsequent program behavior without assuming cancellation is handled specially.
