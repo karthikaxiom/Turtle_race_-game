@@ -12,3 +12,8 @@ This guide provides a source-led method for reviewing the accessibility and usab
 ## 1. Define the review scope
 
 Identify the exact revision, files, runtime environment, and user journey being reviewed. State whether the review covers only the startup input dialog, the race window, terminal output, or the complete lifecycle. Exclude unrelated platform or assistive-technology claims unless they were actually tested.
+
+
+## 2. Record the tested environment
+
+Record the operating system, Python version, display scaling, window manager or desktop session, and relevant GUI toolkit availability. Include only details that affect the observed interaction; avoid assuming all environments behave identically.
