@@ -147,3 +147,8 @@ Compare the wording and terminology used across startup, result, and shutdown me
 ## 28. Check visual hierarchy
 
 Observe whether the primary prompt, race area, and final result are distinguishable at a glance. Record any competing elements that reduce clarity.
+
+
+## 29. Review information density
+
+Check whether important instructions are separated from incidental decoration or status text. Recommendations should preserve the current program's scope.
