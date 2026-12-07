@@ -162,3 +162,8 @@ Repeat key visual checks at a second supported display scaling level when availa
 ## 31. Review small-screen constraints
 
 If a smaller display is in scope, verify whether the window remains visible and usable without assuming responsive layout behavior.
+
+
+## 32. Check multi-monitor behavior
+
+If multi-monitor use is relevant, record which display hosts the window and whether placement or scaling causes an observed usability issue.
