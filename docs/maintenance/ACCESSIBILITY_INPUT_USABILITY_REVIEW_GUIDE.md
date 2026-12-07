@@ -172,3 +172,8 @@ If multi-monitor use is relevant, record which display hosts the window and whet
 ## 33. Review window title clarity
 
 Check whether the window title identifies the application clearly enough to distinguish it from other open windows. Record the exact title from the tested revision.
+
+
+## 34. Assess interruption recovery
+
+If the application loses focus or is covered, observe whether the user can return to the same state. Do not infer persistence or recovery behavior.
