@@ -192,3 +192,8 @@ Identify any instructions or outcomes that appear in the terminal rather than th
 ## 37. Check error visibility
 
 If a failure occurs, record where the message appears and whether it is understandable to the intended audience. Do not suppress or reinterpret raw error output.
+
+
+## 38. Review visual distinction of participants
+
+Check whether each participant can be identified consistently during movement and in the final outcome. Record the cues actually present.
