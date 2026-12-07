@@ -17,3 +17,8 @@ Identify the exact revision, files, runtime environment, and user journey being 
 ## 2. Record the tested environment
 
 Record the operating system, Python version, display scaling, window manager or desktop session, and relevant GUI toolkit availability. Include only details that affect the observed interaction; avoid assuming all environments behave identically.
+
+
+## 3. Map the user journey
+
+Describe the sequence from launch through input, race execution, result presentation, and shutdown. Mark optional or conditional paths only when the source or a runtime observation confirms them.
