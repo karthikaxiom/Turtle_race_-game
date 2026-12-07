@@ -37,3 +37,8 @@ Observe whether the active control is visually distinguishable during keyboard n
 ## 6. Review input prompt wording
 
 Check that the prompt communicates what value is expected and what the user should do next. Quote only the minimum text needed to identify ambiguity.
+
+
+## 7. Review input constraints
+
+Trace accepted values and comparisons in the source. Document case handling, whitespace handling, and unsupported entries separately rather than describing them collectively as validation.
