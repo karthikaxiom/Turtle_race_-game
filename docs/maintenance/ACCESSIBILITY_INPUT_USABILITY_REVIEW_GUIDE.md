@@ -167,3 +167,8 @@ If a smaller display is in scope, verify whether the window remains visible and 
 ## 32. Check multi-monitor behavior
 
 If multi-monitor use is relevant, record which display hosts the window and whether placement or scaling causes an observed usability issue.
+
+
+## 33. Review window title clarity
+
+Check whether the window title identifies the application clearly enough to distinguish it from other open windows. Record the exact title from the tested revision.
