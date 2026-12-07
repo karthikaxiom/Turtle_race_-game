@@ -72,3 +72,8 @@ Summarize the highest-impact verified barriers, their reproduction steps, and re
 ## 13. Complete review sign-off
 
 Record reviewer, date, revision, environment, outstanding issues, and the evidence supporting the conclusion. Sign-off means the stated scope was reviewed, not that every accessibility standard was certified.
+
+
+## 14. Check dialog discoverability
+
+Confirm that the initial prompt appears at the expected point in the startup flow and is identifiable as the next required action. Record any delay or ambiguity observed.
