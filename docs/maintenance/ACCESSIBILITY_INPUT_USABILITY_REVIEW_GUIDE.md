@@ -52,3 +52,8 @@ Exercise cancellation only if the input mechanism exposes that action. Record th
 ## 9. Review error recovery
 
 Determine whether invalid or unexpected input is rejected, retried, normalized, or allowed to continue. State the observed behavior precisely and do not promise recovery where none exists.
+
+
+## 10. Review regression coverage
+
+After a change, repeat the original reproduction path and check adjacent lifecycle steps that may be affected by the same control or state.
