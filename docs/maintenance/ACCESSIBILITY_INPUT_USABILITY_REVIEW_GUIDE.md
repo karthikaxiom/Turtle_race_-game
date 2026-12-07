@@ -137,3 +137,8 @@ Where text entry is supported, observe how blank and whitespace-only values are 
 ## 26. Review capitalization behavior
 
 Trace whether comparisons are case-sensitive or normalized. Include only examples that reflect the actual accepted input rules.
+
+
+## 27. Assess prompt consistency
+
+Compare the wording and terminology used across startup, result, and shutdown messages. Note inconsistent labels that could confuse the next action.
