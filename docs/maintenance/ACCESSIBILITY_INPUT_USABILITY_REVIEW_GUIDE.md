@@ -127,3 +127,8 @@ If a control has a default value, verify what it selects and whether that defaul
 ## 24. Review unexpected input types
 
 Test representative unexpected entries only in a safe local run. Record whether the program rejects, converts, or fails on them; avoid destructive or repeated stress input.
+
+
+## 25. Check whitespace-only entries
+
+Where text entry is supported, observe how blank and whitespace-only values are handled. Distinguish an empty string from spaces if the source treats them differently.
