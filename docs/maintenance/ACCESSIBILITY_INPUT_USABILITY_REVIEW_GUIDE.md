@@ -152,3 +152,8 @@ Observe whether the primary prompt, race area, and final result are distinguisha
 ## 29. Review information density
 
 Check whether important instructions are separated from incidental decoration or status text. Recommendations should preserve the current program's scope.
+
+
+## 30. Check display scaling
+
+Repeat key visual checks at a second supported display scaling level when available. Record the actual setting rather than describing it as high or low.
