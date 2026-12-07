@@ -142,3 +142,8 @@ Trace whether comparisons are case-sensitive or normalized. Include only example
 ## 27. Assess prompt consistency
 
 Compare the wording and terminology used across startup, result, and shutdown messages. Note inconsistent labels that could confuse the next action.
+
+
+## 28. Check visual hierarchy
+
+Observe whether the primary prompt, race area, and final result are distinguishable at a glance. Record any competing elements that reduce clarity.
