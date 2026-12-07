@@ -187,3 +187,8 @@ Launch the application more than once only where safe. Record whether dialogs, w
 ## 36. Review terminal dependency
 
 Identify any instructions or outcomes that appear in the terminal rather than the graphical window. Note whether users must monitor both surfaces.
+
+
+## 37. Check error visibility
+
+If a failure occurs, record where the message appears and whether it is understandable to the intended audience. Do not suppress or reinterpret raw error output.
