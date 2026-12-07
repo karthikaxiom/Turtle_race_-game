@@ -77,3 +77,8 @@ Record reviewer, date, revision, environment, outstanding issues, and the eviden
 ## 14. Check dialog discoverability
 
 Confirm that the initial prompt appears at the expected point in the startup flow and is identifiable as the next required action. Record any delay or ambiguity observed.
+
+
+## 15. Inspect default selections
+
+If a control has a default value, verify what it selects and whether that default is visible. Do not assume a default is safe or intentional without evidence.
