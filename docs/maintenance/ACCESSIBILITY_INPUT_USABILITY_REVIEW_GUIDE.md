@@ -82,3 +82,8 @@ Confirm that the initial prompt appears at the expected point in the startup flo
 ## 15. Inspect default selections
 
 If a control has a default value, verify what it selects and whether that default is visible. Do not assume a default is safe or intentional without evidence.
+
+
+## 16. Review unexpected input types
+
+Test representative unexpected entries only in a safe local run. Record whether the program rejects, converts, or fails on them; avoid destructive or repeated stress input.
