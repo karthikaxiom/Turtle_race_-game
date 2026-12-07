@@ -63,3 +63,4 @@ When pages overlap, prefer the maintained overview linked above and check `main.
 - [User feedback and issue reporting guide](maintenance/USER_FEEDBACK_ISSUE_REPORTING_GUIDE.md) — an evidence-led process for describing symptoms, reproducing reports, protecting private information, triaging, verifying fixes, and closing feedback.
 
 - [Manual acceptance review guide](maintenance/MANUAL_ACCEPTANCE_REVIEW_GUIDE.md) — a source-led workflow for defining acceptance criteria, exercising normal and boundary scenarios, capturing reproducible evidence, reviewing regressions, and making evidence-based decisions.
+- [Accessibility and input usability review guide](maintenance/ACCESSIBILITY_INPUT_USABILITY_REVIEW_GUIDE.md) — a source-led review method for keyboard access, prompts, input behavior, visual clarity, assistive-technology evidence, reproducible findings, and verification.
