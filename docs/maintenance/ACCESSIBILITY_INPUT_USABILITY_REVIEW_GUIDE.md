@@ -22,3 +22,8 @@ Record the operating system, Python version, display scaling, window manager or 
 ## 3. Map the user journey
 
 Describe the sequence from launch through input, race execution, result presentation, and shutdown. Mark optional or conditional paths only when the source or a runtime observation confirms them.
+
+
+## 4. Inspect keyboard reachability
+
+Determine which visible controls can receive keyboard focus and which actions can be completed without a pointer. Do not infer keyboard support from the presence of a dialog or window.
