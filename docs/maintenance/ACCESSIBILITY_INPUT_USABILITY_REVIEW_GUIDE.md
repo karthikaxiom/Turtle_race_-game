@@ -57,3 +57,8 @@ Determine whether invalid or unexpected input is rejected, retried, normalized, 
 ## 10. Review regression coverage
 
 After a change, repeat the original reproduction path and check adjacent lifecycle steps that may be affected by the same control or state.
+
+
+## 11. Record untested areas
+
+List checks that were skipped, blocked, or unavailable and explain why. An untested item must not be reported as passed.
