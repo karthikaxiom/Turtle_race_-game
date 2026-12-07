@@ -92,3 +92,8 @@ Test representative unexpected entries only in a safe local run. Record whether 
 ## 17. Check whitespace-only entries
 
 Where text entry is supported, observe how blank and whitespace-only values are handled. Distinguish an empty string from spaces if the source treats them differently.
+
+
+## 18. Review capitalization behavior
+
+Trace whether comparisons are case-sensitive or normalized. Include only examples that reflect the actual accepted input rules.
