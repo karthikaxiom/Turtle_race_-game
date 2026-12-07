@@ -177,3 +177,8 @@ Check whether the window title identifies the application clearly enough to dist
 ## 34. Assess interruption recovery
 
 If the application loses focus or is covered, observe whether the user can return to the same state. Do not infer persistence or recovery behavior.
+
+
+## 35. Check repeated launch behavior
+
+Launch the application more than once only where safe. Record whether dialogs, windows, or prior state behave consistently across runs.
