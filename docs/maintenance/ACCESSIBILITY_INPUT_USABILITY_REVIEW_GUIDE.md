@@ -67,3 +67,8 @@ List checks that were skipped, blocked, or unavailable and explain why. An untes
 ## 12. Prepare a concise findings summary
 
 Summarize the highest-impact verified barriers, their reproduction steps, and recommended next actions. Keep speculative ideas in a separate section.
+
+
+## 13. Complete review sign-off
+
+Record reviewer, date, revision, environment, outstanding issues, and the evidence supporting the conclusion. Sign-off means the stated scope was reviewed, not that every accessibility standard was certified.
