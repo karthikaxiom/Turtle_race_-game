@@ -112,3 +112,8 @@ Observe whether the primary prompt, race area, and final result are distinguisha
 ## 21. Review information density
 
 Check whether important instructions are separated from incidental decoration or status text. Recommendations should preserve the current program's scope.
+
+
+## 22. Check dialog discoverability
+
+Confirm that the initial prompt appears at the expected point in the startup flow and is identifiable as the next required action. Record any delay or ambiguity observed.
