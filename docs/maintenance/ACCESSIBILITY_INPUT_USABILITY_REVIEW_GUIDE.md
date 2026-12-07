@@ -182,3 +182,8 @@ If the application loses focus or is covered, observe whether the user can retur
 ## 35. Check repeated launch behavior
 
 Launch the application more than once only where safe. Record whether dialogs, windows, or prior state behave consistently across runs.
+
+
+## 36. Review terminal dependency
+
+Identify any instructions or outcomes that appear in the terminal rather than the graphical window. Note whether users must monitor both surfaces.
