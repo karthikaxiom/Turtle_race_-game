@@ -47,3 +47,8 @@ Trace accepted values and comparisons in the source. Document case handling, whi
 ## 8. Check cancellation behavior
 
 Exercise cancellation only if the input mechanism exposes that action. Record the actual returned value and subsequent program behavior without assuming cancellation is handled specially.
+
+
+## 9. Review error recovery
+
+Determine whether invalid or unexpected input is rejected, retried, normalized, or allowed to continue. State the observed behavior precisely and do not promise recovery where none exists.
