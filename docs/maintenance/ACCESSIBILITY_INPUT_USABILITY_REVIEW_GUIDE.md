@@ -1,0 +1,14 @@
+# Accessibility and Input Usability Review Guide
+
+This guide provides a source-led method for reviewing the accessibility and usability of the Turtle Race game's visible interface and input flow. It is a review aid, not a claim that unimplemented accessibility features exist. Verify every behavior against the current `main.py` and the actual runtime before recording a finding.
+
+## Review principles
+
+- Separate source facts from observed behavior and recommendations.
+- Do not describe a proposed improvement as an existing feature.
+- Keep the review scoped to the current implementation and the environment in which it was exercised.
+- Record limitations, including checks that could not be performed.
+
+## 1. Define the review scope
+
+Identify the exact revision, files, runtime environment, and user journey being reviewed. State whether the review covers only the startup input dialog, the race window, terminal output, or the complete lifecycle. Exclude unrelated platform or assistive-technology claims unless they were actually tested.
