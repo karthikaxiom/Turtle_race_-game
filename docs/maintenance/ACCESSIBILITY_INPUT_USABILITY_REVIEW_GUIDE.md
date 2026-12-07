@@ -27,3 +27,8 @@ Describe the sequence from launch through input, race execution, result presenta
 ## 4. Inspect keyboard reachability
 
 Determine which visible controls can receive keyboard focus and which actions can be completed without a pointer. Do not infer keyboard support from the presence of a dialog or window.
+
+
+## 5. Check focus visibility
+
+Observe whether the active control is visually distinguishable during keyboard navigation. Record the control, action, environment, and whether focus indication was clear or absent.
