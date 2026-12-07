@@ -32,3 +32,8 @@ Determine which visible controls can receive keyboard focus and which actions ca
 ## 5. Check focus visibility
 
 Observe whether the active control is visually distinguishable during keyboard navigation. Record the control, action, environment, and whether focus indication was clear or absent.
+
+
+## 6. Review input prompt wording
+
+Check that the prompt communicates what value is expected and what the user should do next. Quote only the minimum text needed to identify ambiguity.
