@@ -157,3 +157,8 @@ Check whether important instructions are separated from incidental decoration or
 ## 30. Check display scaling
 
 Repeat key visual checks at a second supported display scaling level when available. Record the actual setting rather than describing it as high or low.
+
+
+## 31. Review small-screen constraints
+
+If a smaller display is in scope, verify whether the window remains visible and usable without assuming responsive layout behavior.
