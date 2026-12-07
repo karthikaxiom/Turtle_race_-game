@@ -62,3 +62,8 @@ After a change, repeat the original reproduction path and check adjacent lifecyc
 ## 11. Record untested areas
 
 List checks that were skipped, blocked, or unavailable and explain why. An untested item must not be reported as passed.
+
+
+## 12. Prepare a concise findings summary
+
+Summarize the highest-impact verified barriers, their reproduction steps, and recommended next actions. Keep speculative ideas in a separate section.
