@@ -139,3 +139,7 @@ List defects, unsupported environments, untested paths, and dependencies on exte
 ## 33. Assess change risk
 
 Identify affected lifecycle stages and likely regression areas. Explain the basis for each risk rating.
+
+## 34. Complete the release handoff
+
+Confirm that the recipient has the exact revision, the required runtime prerequisites, the launch instructions, the verification record, and a clear list of unresolved work. Record the handoff date and acknowledgement in the team's agreed tracking location.
