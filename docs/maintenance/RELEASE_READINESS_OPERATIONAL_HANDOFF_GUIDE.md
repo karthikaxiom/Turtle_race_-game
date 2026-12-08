@@ -22,3 +22,7 @@ Summarize the user-visible and maintenance changes included in the candidate. Li
 ## 4. Check source authority
 
 Treat the current main.py as the behavioral authority. Resolve discrepancies between source, older notes, screenshots, and proposed release descriptions.
+
+## 5. Verify documentation alignment
+
+Review affected documentation pages and confirm they describe the current implementation rather than an earlier revision.
