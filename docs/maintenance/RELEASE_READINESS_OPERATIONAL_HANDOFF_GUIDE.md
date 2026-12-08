@@ -50,3 +50,7 @@ Inspect the working tree and identify unrelated, generated, or untracked files. 
 ## 11. Review the change summary
 
 Summarize the user-visible and maintenance changes included in the candidate. Link each statement to a file, commit, or verified observation.
+
+## 12. Check source authority
+
+Treat the current main.py as the behavioral authority. Resolve discrepancies between source, older notes, screenshots, and proposed release descriptions.
