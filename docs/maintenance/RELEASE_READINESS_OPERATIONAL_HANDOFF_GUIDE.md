@@ -43,3 +43,7 @@ Verify that the required graphical environment is available in the target sessio
 
 Start from a known working directory and a fresh application process. Record the exact launch command and any environment assumptions.
 
+
+## 10. Verify startup behavior
+
+Observe whether the application reaches its first expected interactive state. Capture startup errors rather than silently retrying until it works.
