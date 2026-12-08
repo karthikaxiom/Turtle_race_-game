@@ -123,3 +123,7 @@ Review newly added assets or copied material for appropriate rights and attribut
 ## 29. Review privacy in diagnostics
 
 Remove usernames, local paths, tokens, personal data, and unrelated desktop details from shared logs or screenshots.
+
+## 30. Check repository metadata
+
+Review README instructions, project description, and release references for stale names, commands, or claims.
