@@ -95,3 +95,7 @@ State the operating systems and desktop environments actually tested. Avoid broa
 ## 22. Check display usability
 
 Confirm that the application window and important content remain visible at the target display resolution and scaling.
+
+## 23. Review accessibility observations
+
+Record keyboard, focus, text, contrast, and assistive-technology checks performed. Mark untested categories as unknown.
