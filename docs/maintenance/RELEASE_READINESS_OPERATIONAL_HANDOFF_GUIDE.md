@@ -10,3 +10,7 @@ Use this guide before packaging, demonstrating, or handing off a revision. Recor
 
 Record the branch, commit SHA, and review date. Ensure every reviewer is referring to the same candidate revision rather than a moving branch tip.
 
+
+## 2. Confirm repository cleanliness
+
+Inspect the working tree and identify unrelated, generated, or untracked files. Record any exceptions and ensure the release candidate contains only intended changes.
