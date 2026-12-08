@@ -71,3 +71,7 @@ Check the condition that determines completion and record the observed point at 
 ## 16. Review same-cycle processing
 
 Determine whether additional participants are processed during the same loop pass after a finish condition is encountered. Describe only verified behavior.
+
+## 17. Verify result messaging
+
+Confirm that the displayed or printed outcome matches the actual result branch and does not overstate the winner-selection logic.
