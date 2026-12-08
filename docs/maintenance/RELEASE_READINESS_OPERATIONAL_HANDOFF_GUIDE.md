@@ -66,3 +66,7 @@ Identify the dependencies actually imported or required by the program. Do not a
 ## 15. Confirm Python availability
 
 Record the Python interpreter version used for the check and whether it meets the project's documented requirements.
+
+## 16. Check graphical runtime prerequisites
+
+Verify that the required graphical environment is available in the target session. Record headless or remote-session limitations explicitly.
