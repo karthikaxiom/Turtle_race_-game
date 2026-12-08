@@ -115,3 +115,7 @@ Open documentation links and confirm that internal paths and repository URLs res
 ## 27. Review historical notes
 
 Keep dated maintenance records clearly identified as historical. Do not use them as substitutes for current behavioral documentation.
+
+## 28. Confirm licensing and attribution
+
+Review newly added assets or copied material for appropriate rights and attribution. Record unresolved questions before distribution.
