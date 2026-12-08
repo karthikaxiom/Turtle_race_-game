@@ -38,3 +38,7 @@ Record the Python interpreter version used for the check and whether it meets th
 ## 8. Check graphical runtime prerequisites
 
 Verify that the required graphical environment is available in the target session. Record headless or remote-session limitations explicitly.
+
+## 9. Prepare a clean launch
+
+Start from a known working directory and a fresh application process. Record the exact launch command and any environment assumptions.
