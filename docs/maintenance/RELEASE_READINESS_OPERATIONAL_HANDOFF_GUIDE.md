@@ -63,3 +63,7 @@ Confirm that participant objects, visual attributes, and starting positions matc
 ## 14. Review movement behavior
 
 Observe movement through a complete run and compare the sequence with the source-defined loop and randomization behavior.
+
+## 15. Verify finish detection
+
+Check the condition that determines completion and record the observed point at which the program recognizes the finish.
