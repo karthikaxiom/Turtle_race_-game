@@ -111,3 +111,7 @@ Ensure included screenshots represent the candidate revision and do not expose u
 ## 26. Check links and navigation
 
 Open documentation links and confirm that internal paths and repository URLs resolve to the intended pages.
+
+## 27. Review historical notes
+
+Keep dated maintenance records clearly identified as historical. Do not use them as substitutes for current behavioral documentation.
