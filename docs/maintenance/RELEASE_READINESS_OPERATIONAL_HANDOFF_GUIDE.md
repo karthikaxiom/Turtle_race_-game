@@ -99,3 +99,7 @@ Confirm that the application window and important content remain visible at the 
 ## 23. Review accessibility observations
 
 Record keyboard, focus, text, contrast, and assistive-technology checks performed. Mark untested categories as unknown.
+
+## 24. Inspect user-facing instructions
+
+Check that setup, launch, interaction, and shutdown instructions are concise and consistent with the current program.
