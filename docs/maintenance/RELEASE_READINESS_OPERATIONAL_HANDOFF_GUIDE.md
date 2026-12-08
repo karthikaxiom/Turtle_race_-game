@@ -91,3 +91,7 @@ Run the same safe scenario more than once where appropriate. Account for random 
 ## 21. Review platform scope
 
 State the operating systems and desktop environments actually tested. Avoid broad compatibility claims from a single machine.
+
+## 22. Check display usability
+
+Confirm that the application window and important content remain visible at the target display resolution and scaling.
