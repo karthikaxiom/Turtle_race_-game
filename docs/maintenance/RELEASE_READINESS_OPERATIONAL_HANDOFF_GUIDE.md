@@ -59,3 +59,7 @@ Use safe representative boundary and unsupported inputs. Record exact outcomes a
 ## 13. Verify participant initialization
 
 Confirm that participant objects, visual attributes, and starting positions match the current implementation.
+
+## 14. Review movement behavior
+
+Observe movement through a complete run and compare the sequence with the source-defined loop and randomization behavior.
