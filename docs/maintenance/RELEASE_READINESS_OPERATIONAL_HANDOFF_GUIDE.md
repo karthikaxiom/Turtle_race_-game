@@ -79,3 +79,7 @@ Confirm that the displayed or printed outcome matches the actual result branch a
 ## 18. Check shutdown behavior
 
 Exercise the documented close or final interaction path and record whether the process exits cleanly.
+
+## 19. Inspect error output
+
+Review terminal and graphical errors from the candidate run. Distinguish warnings, expected environment messages, and actionable failures.
