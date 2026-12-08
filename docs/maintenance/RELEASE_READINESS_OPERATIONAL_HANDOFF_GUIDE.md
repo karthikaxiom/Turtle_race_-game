@@ -51,3 +51,7 @@ Observe whether the application reaches its first expected interactive state. Ca
 ## 11. Verify input behavior
 
 Exercise the documented input path and compare actual handling with the current source and user-facing instructions.
+
+## 12. Check boundary inputs
+
+Use safe representative boundary and unsupported inputs. Record exact outcomes and avoid implying broader coverage than was tested.
