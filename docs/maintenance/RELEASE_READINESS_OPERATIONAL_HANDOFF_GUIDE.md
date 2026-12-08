@@ -30,3 +30,7 @@ Review affected documentation pages and confirm they describe the current implem
 ## 6. Inspect dependency declarations
 
 Identify the dependencies actually imported or required by the program. Do not add presumed packages without verifying runtime need.
+
+## 7. Confirm Python availability
+
+Record the Python interpreter version used for the check and whether it meets the project's documented requirements.
