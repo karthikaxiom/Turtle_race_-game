@@ -83,3 +83,7 @@ Exercise the documented close or final interaction path and record whether the p
 ## 19. Inspect error output
 
 Review terminal and graphical errors from the candidate run. Distinguish warnings, expected environment messages, and actionable failures.
+
+## 20. Check repeatability
+
+Run the same safe scenario more than once where appropriate. Account for random movement and do not expect identical outcomes unless determinism is implemented.
