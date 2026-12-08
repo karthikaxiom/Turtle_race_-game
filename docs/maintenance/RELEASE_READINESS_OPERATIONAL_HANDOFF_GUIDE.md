@@ -46,3 +46,7 @@ Start from a known working directory and a fresh application process. Record the
 ## 10. Confirm repository cleanliness
 
 Inspect the working tree and identify unrelated, generated, or untracked files. Record any exceptions and ensure the release candidate contains only intended changes.
+
+## 11. Review the change summary
+
+Summarize the user-visible and maintenance changes included in the candidate. Link each statement to a file, commit, or verified observation.
