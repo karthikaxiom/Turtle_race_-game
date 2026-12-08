@@ -67,3 +67,7 @@ Observe movement through a complete run and compare the sequence with the source
 ## 15. Verify finish detection
 
 Check the condition that determines completion and record the observed point at which the program recognizes the finish.
+
+## 16. Review same-cycle processing
+
+Determine whether additional participants are processed during the same loop pass after a finish condition is encountered. Describe only verified behavior.
