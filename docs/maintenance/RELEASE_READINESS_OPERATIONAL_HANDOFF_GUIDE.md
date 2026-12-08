@@ -75,3 +75,7 @@ Determine whether additional participants are processed during the same loop pas
 ## 17. Verify result messaging
 
 Confirm that the displayed or printed outcome matches the actual result branch and does not overstate the winner-selection logic.
+
+## 18. Check shutdown behavior
+
+Exercise the documented close or final interaction path and record whether the process exits cleanly.
