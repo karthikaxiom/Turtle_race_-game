@@ -58,3 +58,7 @@ Treat the current main.py as the behavioral authority. Resolve discrepancies bet
 ## 13. Verify documentation alignment
 
 Review affected documentation pages and confirm they describe the current implementation rather than an earlier revision.
+
+## 14. Inspect dependency declarations
+
+Identify the dependencies actually imported or required by the program. Do not add presumed packages without verifying runtime need.
