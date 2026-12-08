@@ -107,3 +107,7 @@ Check that setup, launch, interaction, and shutdown instructions are concise and
 ## 25. Review screenshots and media
 
 Ensure included screenshots represent the candidate revision and do not expose unrelated personal or system information.
+
+## 26. Check links and navigation
+
+Open documentation links and confirm that internal paths and repository URLs resolve to the intended pages.
