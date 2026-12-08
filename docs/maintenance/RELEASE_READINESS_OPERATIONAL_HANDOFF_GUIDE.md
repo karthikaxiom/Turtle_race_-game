@@ -1,0 +1,12 @@
+# Release Readiness and Operational Handoff Guide
+
+This guide provides a repeatable, evidence-led process for reviewing a proposed Turtle Race game release and handing it to another maintainer. It is a documentation aid, not proof that a release has passed. Confirm all source-dependent statements against the current `main.py`, repository state, and actual runtime.
+
+## Purpose and use
+
+Use this guide before packaging, demonstrating, or handing off a revision. Record what was inspected, what was executed, what remains uncertain, and who owns the next action. Do not turn an untested checklist item into a pass claim.
+
+## 1. Identify the candidate revision
+
+Record the branch, commit SHA, and review date. Ensure every reviewer is referring to the same candidate revision rather than a moving branch tip.
+
