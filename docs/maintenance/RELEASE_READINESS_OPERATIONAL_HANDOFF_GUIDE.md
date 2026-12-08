@@ -42,3 +42,7 @@ Verify that the required graphical environment is available in the target sessio
 ## 9. Prepare a clean launch
 
 Start from a known working directory and a fresh application process. Record the exact launch command and any environment assumptions.
+
+## 10. Confirm repository cleanliness
+
+Inspect the working tree and identify unrelated, generated, or untracked files. Record any exceptions and ensure the release candidate contains only intended changes.
