@@ -43,34 +43,3 @@ Verify that the required graphical environment is available in the target sessio
 
 Start from a known working directory and a fresh application process. Record the exact launch command and any environment assumptions.
 
-## 10. Confirm repository cleanliness
-
-Inspect the working tree and identify unrelated, generated, or untracked files. Record any exceptions and ensure the release candidate contains only intended changes.
-
-## 11. Review the change summary
-
-Summarize the user-visible and maintenance changes included in the candidate. Link each statement to a file, commit, or verified observation.
-
-## 12. Check source authority
-
-Treat the current main.py as the behavioral authority. Resolve discrepancies between source, older notes, screenshots, and proposed release descriptions.
-
-## 13. Verify documentation alignment
-
-Review affected documentation pages and confirm they describe the current implementation rather than an earlier revision.
-
-## 14. Inspect dependency declarations
-
-Identify the dependencies actually imported or required by the program. Do not add presumed packages without verifying runtime need.
-
-## 15. Confirm Python availability
-
-Record the Python interpreter version used for the check and whether it meets the project's documented requirements.
-
-## 16. Check graphical runtime prerequisites
-
-Verify that the required graphical environment is available in the target session. Record headless or remote-session limitations explicitly.
-
-## 17. Prepare a clean launch
-
-Start from a known working directory and a fresh application process. Record the exact launch command and any environment assumptions.
