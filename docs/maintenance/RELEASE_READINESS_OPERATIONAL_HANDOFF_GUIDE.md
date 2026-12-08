@@ -55,3 +55,7 @@ Exercise the documented input path and compare actual handling with the current 
 ## 12. Check boundary inputs
 
 Use safe representative boundary and unsupported inputs. Record exact outcomes and avoid implying broader coverage than was tested.
+
+## 13. Verify participant initialization
+
+Confirm that participant objects, visual attributes, and starting positions match the current implementation.
