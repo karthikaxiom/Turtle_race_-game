@@ -135,3 +135,7 @@ Describe changes, compatibility information, known limitations, and verification
 ## 32. Record known limitations
 
 List defects, unsupported environments, untested paths, and dependencies on external desktop capabilities.
+
+## 33. Assess change risk
+
+Identify affected lifecycle stages and likely regression areas. Explain the basis for each risk rating.
