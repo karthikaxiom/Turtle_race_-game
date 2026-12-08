@@ -103,3 +103,7 @@ Record keyboard, focus, text, contrast, and assistive-technology checks performe
 ## 24. Inspect user-facing instructions
 
 Check that setup, launch, interaction, and shutdown instructions are concise and consistent with the current program.
+
+## 25. Review screenshots and media
+
+Ensure included screenshots represent the candidate revision and do not expose unrelated personal or system information.
