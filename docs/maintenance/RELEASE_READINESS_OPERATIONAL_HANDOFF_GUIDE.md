@@ -127,3 +127,7 @@ Remove usernames, local paths, tokens, personal data, and unrelated desktop deta
 ## 30. Check repository metadata
 
 Review README instructions, project description, and release references for stale names, commands, or claims.
+
+## 31. Prepare release notes
+
+Describe changes, compatibility information, known limitations, and verification performed. Separate completed work from planned work.
