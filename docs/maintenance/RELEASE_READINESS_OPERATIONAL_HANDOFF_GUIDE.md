@@ -131,3 +131,7 @@ Review README instructions, project description, and release references for stal
 ## 31. Prepare release notes
 
 Describe changes, compatibility information, known limitations, and verification performed. Separate completed work from planned work.
+
+## 32. Record known limitations
+
+List defects, unsupported environments, untested paths, and dependencies on external desktop capabilities.
