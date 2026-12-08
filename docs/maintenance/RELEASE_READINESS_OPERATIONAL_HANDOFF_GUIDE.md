@@ -14,3 +14,7 @@ Record the branch, commit SHA, and review date. Ensure every reviewer is referri
 ## 2. Confirm repository cleanliness
 
 Inspect the working tree and identify unrelated, generated, or untracked files. Record any exceptions and ensure the release candidate contains only intended changes.
+
+## 3. Review the change summary
+
+Summarize the user-visible and maintenance changes included in the candidate. Link each statement to a file, commit, or verified observation.
