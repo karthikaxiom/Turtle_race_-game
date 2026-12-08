@@ -64,3 +64,4 @@ When pages overlap, prefer the maintained overview linked above and check `main.
 
 - [Manual acceptance review guide](maintenance/MANUAL_ACCEPTANCE_REVIEW_GUIDE.md) — a source-led workflow for defining acceptance criteria, exercising normal and boundary scenarios, capturing reproducible evidence, reviewing regressions, and making evidence-based decisions.
 - [Accessibility and input usability review guide](maintenance/ACCESSIBILITY_INPUT_USABILITY_REVIEW_GUIDE.md) — a source-led review method for keyboard access, prompts, input behavior, visual clarity, assistive-technology evidence, reproducible findings, and verification.
+- [Release readiness and operational handoff guide](maintenance/RELEASE_READINESS_OPERATIONAL_HANDOFF_GUIDE.md) — an evidence-led checklist for revision identity, environment checks, runtime verification, release notes, known limitations, and maintainer handoff.
