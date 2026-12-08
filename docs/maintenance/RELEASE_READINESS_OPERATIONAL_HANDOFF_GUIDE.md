@@ -87,3 +87,7 @@ Review terminal and graphical errors from the candidate run. Distinguish warning
 ## 20. Check repeatability
 
 Run the same safe scenario more than once where appropriate. Account for random movement and do not expect identical outcomes unless determinism is implemented.
+
+## 21. Review platform scope
+
+State the operating systems and desktop environments actually tested. Avoid broad compatibility claims from a single machine.
