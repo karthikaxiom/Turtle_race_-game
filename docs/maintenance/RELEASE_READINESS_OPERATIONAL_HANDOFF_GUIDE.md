@@ -119,3 +119,7 @@ Keep dated maintenance records clearly identified as historical. Do not use them
 ## 28. Confirm licensing and attribution
 
 Review newly added assets or copied material for appropriate rights and attribution. Record unresolved questions before distribution.
+
+## 29. Review privacy in diagnostics
+
+Remove usernames, local paths, tokens, personal data, and unrelated desktop details from shared logs or screenshots.
