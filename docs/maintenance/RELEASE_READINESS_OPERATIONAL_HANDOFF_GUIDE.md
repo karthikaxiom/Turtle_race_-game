@@ -47,3 +47,7 @@ Start from a known working directory and a fresh application process. Record the
 ## 10. Verify startup behavior
 
 Observe whether the application reaches its first expected interactive state. Capture startup errors rather than silently retrying until it works.
+
+## 11. Verify input behavior
+
+Exercise the documented input path and compare actual handling with the current source and user-facing instructions.
