@@ -43,3 +43,7 @@ Preserve the original wording, relevant terminal output, screenshots, and reprod
 ## 05. Revision identification
 
 Capture the branch and commit SHA used during the observation. If the report concerns a locally modified checkout, record that fact and distinguish committed source from uncommitted changes. A report without revision identity should remain explicitly revision-unknown.
+
+## 06. Environment summary
+
+Record only environment details relevant to the symptom, such as operating system, Python version, graphical session availability, and dependency state when known. Avoid collecting unrelated device identifiers or personal account details.
