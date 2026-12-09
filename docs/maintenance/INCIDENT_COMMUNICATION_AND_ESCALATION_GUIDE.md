@@ -135,3 +135,7 @@ Close only when the disposition is documented, the reporter-facing summary is ac
 ## 27. Reopening and recurrence
 
 Reopen or create a linked follow-up when new evidence changes the understanding, the symptom recurs on a different revision, or the stated resolution does not hold. Preserve the earlier record and explain what new observation justifies renewed investigation.
+
+## 28. Trend review and final checklist
+
+Periodically group reports by affected workflow, environment, and recurring symptom. Use trends to identify documentation gaps or areas needing stronger manual checks, but do not infer a root cause from frequency alone. Before finalizing a record, confirm that the symptom is factual, impact is bounded, revision and environment are identified or marked unknown, reproduction status is explicit, evidence is safe to share, ownership is clear, escalation rationale is recorded, and the final disposition matches the verification performed.
