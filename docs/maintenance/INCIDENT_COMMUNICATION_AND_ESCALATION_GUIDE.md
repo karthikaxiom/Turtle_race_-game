@@ -35,3 +35,7 @@ Describe severity through concrete consequences: whether the application can sta
 ## 03. Impact statement
 
 Record who or what is affected, which operation is affected, the observed scope, and any known workaround. Avoid broad statements such as 'the application is broken' when the evidence only establishes a single failed launch or one input scenario.
+
+## 04. Evidence preservation
+
+Preserve the original wording, relevant terminal output, screenshots, and reproduction notes before changing the environment. Keep evidence tied to a revision and observation time. Do not edit screenshots or logs in ways that alter the underlying meaning.
