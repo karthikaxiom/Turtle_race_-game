@@ -23,3 +23,7 @@ Use the current `main.py` as the authority for implemented behavior. Use the mai
 
 Every tracked incident should have a short identifier, report date, reporter or source (where appropriate), concise symptom, affected workflow, revision identifier, environment summary, reproduction status, impact assessment, current owner, next action, and latest update time. Mark unavailable details as unknown rather than filling gaps by guesswork.
 
+
+## 01. Intake and acknowledgement
+
+Acknowledge receipt without promising a fix or timeframe that has not been established. Restate the symptom in neutral language, confirm what information will be reviewed, and give the reporter a clear next update point when one can be responsibly estimated. The acknowledgement is not a diagnosis.
