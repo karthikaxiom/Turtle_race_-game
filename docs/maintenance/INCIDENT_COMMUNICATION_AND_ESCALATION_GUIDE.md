@@ -59,3 +59,7 @@ Reduce a reproduction to the smallest sequence that still demonstrates the repor
 ## 09. Expected versus observed behavior
 
 State the expected result using current source or maintained behavior documentation, then state what actually happened. If the expected behavior is uncertain or documentation conflicts with source, flag that uncertainty before classifying the report as a defect.
+
+## 10. Diagnostic boundaries
+
+Use diagnostics that are proportionate to the report and do not imply capabilities the project does not provide. Distinguish direct source inspection, a manual runtime observation, and a hypothesis. Do not describe an unrun test as passed.
