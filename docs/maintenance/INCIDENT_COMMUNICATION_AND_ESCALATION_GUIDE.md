@@ -39,3 +39,7 @@ Record who or what is affected, which operation is affected, the observed scope,
 ## 04. Evidence preservation
 
 Preserve the original wording, relevant terminal output, screenshots, and reproduction notes before changing the environment. Keep evidence tied to a revision and observation time. Do not edit screenshots or logs in ways that alter the underlying meaning.
+
+## 05. Revision identification
+
+Capture the branch and commit SHA used during the observation. If the report concerns a locally modified checkout, record that fact and distinguish committed source from uncommitted changes. A report without revision identity should remain explicitly revision-unknown.
