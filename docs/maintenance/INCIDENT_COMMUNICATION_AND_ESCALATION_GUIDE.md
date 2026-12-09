@@ -67,3 +67,7 @@ Use diagnostics that are proportionate to the report and do not imply capabiliti
 ## 11. Startup and prerequisite reports
 
 For startup reports, capture the command used, working directory, interpreter selection, dependency availability, and any visible error text. Check the documented Python and graphical runtime prerequisites before attributing the symptom to application logic.
+
+## 12. Input and prompt reports
+
+For prompt or input reports, preserve the entered value category without exposing sensitive content. Record whitespace, casing, empty input, cancellation, or unsupported values only when relevant to the reproduction. Compare the observation with the current input handling in source.
