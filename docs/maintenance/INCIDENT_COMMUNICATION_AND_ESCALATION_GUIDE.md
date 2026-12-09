@@ -51,3 +51,7 @@ Record only environment details relevant to the symptom, such as operating syste
 ## 07. Reproduction status
 
 Use explicit states: not attempted, attempted but inconclusive, reproduced, not reproduced, or blocked by missing prerequisites. Include the exact steps and observed result. A failure to reproduce does not prove that the original report is invalid.
+
+## 08. Minimal reproduction
+
+Reduce a reproduction to the smallest sequence that still demonstrates the reported behavior. Change one variable at a time and preserve the original case separately. Do not silently replace the reporter's steps with a different scenario and call it the same reproduction.
