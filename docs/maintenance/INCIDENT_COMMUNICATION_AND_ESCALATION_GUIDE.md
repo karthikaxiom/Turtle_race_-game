@@ -75,3 +75,7 @@ For prompt or input reports, preserve the entered value category without exposin
 ## 13. Movement and timing reports
 
 For movement or timing reports, distinguish expected randomness from a repeatable defect. Record the scenario, observed ordering, and whether the same result recurs across attempts. Do not infer a deterministic failure from one random run.
+
+## 14. Output and shutdown reports
+
+For output or shutdown reports, identify the surface where the symptom appears: terminal text, graphical window, result branch, or close interaction. Record whether the application remains responsive and what action preceded the observation.
