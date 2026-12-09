@@ -87,3 +87,7 @@ A workaround must be tested or clearly labelled as unverified. Document its prer
 ## 16. Privacy and safe sharing
 
 Remove passwords, access tokens, private paths containing personal names, and unrelated personal data from shared reports. Keep the minimum technical context needed to investigate. If sensitive evidence was shared publicly, restrict further circulation and follow the repository owner's available remediation process.
+
+## Maintaining this guide
+
+Review this guide when repository workflows, ownership expectations, or communication channels materially change. Keep the process guidance separate from behavioral specifications, update the documentation index when the canonical page moves, and remove obsolete advice rather than accumulating conflicting instructions. Each future revision should be checked for duplication, unsupported operational claims, and consistency with the current source and contribution guidance.
