@@ -119,3 +119,7 @@ Keep reporter updates focused on impact, current status, workaround, and next st
 ## 23. Change authorization
 
 An incident report is not automatic approval to modify source. Before changing behavior, define the intended correction, identify affected control-flow paths, review the change boundary, and follow the repository's contribution and review expectations. Documentation-only work must remain clearly separated from a behavior fix.
+
+## 24. Verification after a change
+
+Verify the reported scenario against the candidate revision and check nearby behavior that could regress. Record the exact command or manual steps, environment, outcome, and limitations. If verification cannot be performed, state that clearly and do not label the issue fully resolved.
