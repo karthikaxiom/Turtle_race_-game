@@ -91,3 +91,7 @@ Remove passwords, access tokens, private paths containing personal names, and un
 ## Maintaining this guide
 
 Review this guide when repository workflows, ownership expectations, or communication channels materially change. Keep the process guidance separate from behavioral specifications, update the documentation index when the canonical page moves, and remove obsolete advice rather than accumulating conflicting instructions. Each future revision should be checked for duplication, unsupported operational claims, and consistency with the current source and contribution guidance.
+
+## 17. Escalation triggers
+
+Escalate when impact is unclear but potentially significant, the issue affects multiple documented workflows, evidence suggests data loss or unsafe behavior, a workaround is unavailable, or investigation requires permissions beyond the reporter's role. Explain the trigger rather than merely forwarding the report.
