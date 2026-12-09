@@ -79,3 +79,7 @@ For movement or timing reports, distinguish expected randomness from a repeatabl
 ## 14. Output and shutdown reports
 
 For output or shutdown reports, identify the surface where the symptom appears: terminal text, graphical window, result branch, or close interaction. Record whether the application remains responsive and what action preceded the observation.
+
+## 15. Workaround assessment
+
+A workaround must be tested or clearly labelled as unverified. Document its prerequisites, limitations, and any side effects. Do not recommend deleting files, changing global settings, or altering source as a routine workaround without an explicit safety review.
