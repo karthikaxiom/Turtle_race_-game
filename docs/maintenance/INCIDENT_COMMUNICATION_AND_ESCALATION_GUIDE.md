@@ -111,3 +111,7 @@ Use consistent status terms such as received, triaging, investigating, reproduce
 ## 21. Update cadence
 
 Provide updates when the status materially changes, when a promised checkpoint arrives, or when an investigation is blocked. If there is no new finding, say so briefly and identify the next review point rather than implying progress that has not occurred.
+
+## 22. Audience-aware communication
+
+Keep reporter updates focused on impact, current status, workaround, and next step. Keep maintainer notes technically detailed enough for reproduction and review. Public release notes should contain only confirmed, relevant outcomes and should not expose private reporter details.
