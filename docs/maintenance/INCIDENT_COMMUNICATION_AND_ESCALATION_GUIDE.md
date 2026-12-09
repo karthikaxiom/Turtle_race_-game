@@ -55,3 +55,7 @@ Use explicit states: not attempted, attempted but inconclusive, reproduced, not 
 ## 08. Minimal reproduction
 
 Reduce a reproduction to the smallest sequence that still demonstrates the reported behavior. Change one variable at a time and preserve the original case separately. Do not silently replace the reporter's steps with a different scenario and call it the same reproduction.
+
+## 09. Expected versus observed behavior
+
+State the expected result using current source or maintained behavior documentation, then state what actually happened. If the expected behavior is uncertain or documentation conflicts with source, flag that uncertainty before classifying the report as a defect.
