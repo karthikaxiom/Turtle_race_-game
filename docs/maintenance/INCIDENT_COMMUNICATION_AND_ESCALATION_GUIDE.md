@@ -63,3 +63,7 @@ State the expected result using current source or maintained behavior documentat
 ## 10. Diagnostic boundaries
 
 Use diagnostics that are proportionate to the report and do not imply capabilities the project does not provide. Distinguish direct source inspection, a manual runtime observation, and a hypothesis. Do not describe an unrun test as passed.
+
+## 11. Startup and prerequisite reports
+
+For startup reports, capture the command used, working directory, interpreter selection, dependency availability, and any visible error text. Check the documented Python and graphical runtime prerequisites before attributing the symptom to application logic.
