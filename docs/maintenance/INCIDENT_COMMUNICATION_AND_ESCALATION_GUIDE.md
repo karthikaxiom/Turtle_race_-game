@@ -131,3 +131,7 @@ After a proposed resolution, review related startup, input, movement, output, an
 ## 26. Closure criteria
 
 Close only when the disposition is documented, the reporter-facing summary is accurate, relevant evidence is retained safely, and any follow-up work has an owner. If the issue is deferred or cannot be reproduced, close the current investigation with that explicit disposition rather than calling it fixed.
+
+## 27. Reopening and recurrence
+
+Reopen or create a linked follow-up when new evidence changes the understanding, the symptom recurs on a different revision, or the stated resolution does not hold. Preserve the earlier record and explain what new observation justifies renewed investigation.
