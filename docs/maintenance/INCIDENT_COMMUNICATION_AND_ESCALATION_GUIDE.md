@@ -31,3 +31,7 @@ Acknowledge receipt without promising a fix or timeframe that has not been estab
 ## 02. Severity and priority
 
 Describe severity through concrete consequences: whether the application can start, whether the reported workflow is blocked, whether the effect is repeatable, and whether a safe workaround exists. Keep severity separate from scheduling priority; a high-impact report may still need investigation before a change is selected.
+
+## 03. Impact statement
+
+Record who or what is affected, which operation is affected, the observed scope, and any known workaround. Avoid broad statements such as 'the application is broken' when the evidence only establishes a single failed launch or one input scenario.
