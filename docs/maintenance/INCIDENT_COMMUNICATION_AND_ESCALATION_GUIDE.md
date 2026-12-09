@@ -83,3 +83,7 @@ For output or shutdown reports, identify the surface where the symptom appears: 
 ## 15. Workaround assessment
 
 A workaround must be tested or clearly labelled as unverified. Document its prerequisites, limitations, and any side effects. Do not recommend deleting files, changing global settings, or altering source as a routine workaround without an explicit safety review.
+
+## 16. Privacy and safe sharing
+
+Remove passwords, access tokens, private paths containing personal names, and unrelated personal data from shared reports. Keep the minimum technical context needed to investigate. If sensitive evidence was shared publicly, restrict further circulation and follow the repository owner's available remediation process.
