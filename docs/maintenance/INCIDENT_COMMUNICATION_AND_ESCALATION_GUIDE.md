@@ -1,0 +1,25 @@
+# Incident Communication and Escalation Guide
+
+## Purpose
+
+This guide provides a consistent, evidence-led way to communicate unexpected behavior, interruptions, suspected defects, and maintenance incidents involving the Turtle Race application. It is a process reference, not a claim that the repository has a production incident-management service, telemetry pipeline, or automated alerting system.
+
+## Scope and authority
+
+Use the current `main.py` as the authority for implemented behavior. Use the maintained documentation to understand expected behavior and review boundaries, while checking source before treating a description as current. This guide does not authorize code changes, changes to runtime behavior, or claims that an incident has been reproduced when it has only been reported.
+
+## Operating principles
+
+1. Preserve the exact report before interpreting it.
+2. Separate observed facts from assumptions and possible causes.
+3. Record the revision and environment associated with each observation.
+4. Prefer the smallest safe reproduction over speculative experimentation.
+5. Protect personal information and avoid publishing secrets or private machine details.
+6. Escalate based on user impact, uncertainty, and risk—not on dramatic wording.
+7. Keep status messages accurate, dated, and understandable to their audience.
+8. Close the communication loop with a verified outcome or an explicit unresolved status.
+
+## Incident record minimum
+
+Every tracked incident should have a short identifier, report date, reporter or source (where appropriate), concise symptom, affected workflow, revision identifier, environment summary, reproduction status, impact assessment, current owner, next action, and latest update time. Mark unavailable details as unknown rather than filling gaps by guesswork.
+
