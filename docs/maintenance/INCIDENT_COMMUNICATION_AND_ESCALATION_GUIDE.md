@@ -115,3 +115,7 @@ Provide updates when the status materially changes, when a promised checkpoint a
 ## 22. Audience-aware communication
 
 Keep reporter updates focused on impact, current status, workaround, and next step. Keep maintainer notes technically detailed enough for reproduction and review. Public release notes should contain only confirmed, relevant outcomes and should not expose private reporter details.
+
+## 23. Change authorization
+
+An incident report is not automatic approval to modify source. Before changing behavior, define the intended correction, identify affected control-flow paths, review the change boundary, and follow the repository's contribution and review expectations. Documentation-only work must remain clearly separated from a behavior fix.
