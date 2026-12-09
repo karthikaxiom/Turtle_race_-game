@@ -127,3 +127,7 @@ Verify the reported scenario against the candidate revision and check nearby beh
 ## 25. Regression watch
 
 After a proposed resolution, review related startup, input, movement, output, and shutdown behavior where relevant. The breadth of the check should match the impact and code path touched; avoid claiming exhaustive coverage from a narrow manual check.
+
+## 26. Closure criteria
+
+Close only when the disposition is documented, the reporter-facing summary is accurate, relevant evidence is retained safely, and any follow-up work has an owner. If the issue is deferred or cannot be reproduced, close the current investigation with that explicit disposition rather than calling it fixed.
