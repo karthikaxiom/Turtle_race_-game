@@ -123,3 +123,7 @@ An incident report is not automatic approval to modify source. Before changing b
 ## 24. Verification after a change
 
 Verify the reported scenario against the candidate revision and check nearby behavior that could regress. Record the exact command or manual steps, environment, outcome, and limitations. If verification cannot be performed, state that clearly and do not label the issue fully resolved.
+
+## 25. Regression watch
+
+After a proposed resolution, review related startup, input, movement, output, and shutdown behavior where relevant. The breadth of the check should match the impact and code path touched; avoid claiming exhaustive coverage from a narrow manual check.
