@@ -47,3 +47,7 @@ Capture the branch and commit SHA used during the observation. If the report con
 ## 06. Environment summary
 
 Record only environment details relevant to the symptom, such as operating system, Python version, graphical session availability, and dependency state when known. Avoid collecting unrelated device identifiers or personal account details.
+
+## 07. Reproduction status
+
+Use explicit states: not attempted, attempted but inconclusive, reproduced, not reproduced, or blocked by missing prerequisites. Include the exact steps and observed result. A failure to reproduce does not prove that the original report is invalid.
