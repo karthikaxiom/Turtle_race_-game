@@ -95,3 +95,7 @@ Review this guide when repository workflows, ownership expectations, or communic
 ## 17. Escalation triggers
 
 Escalate when impact is unclear but potentially significant, the issue affects multiple documented workflows, evidence suggests data loss or unsafe behavior, a workaround is unavailable, or investigation requires permissions beyond the reporter's role. Explain the trigger rather than merely forwarding the report.
+
+## 18. Escalation package
+
+Send the receiving maintainer a concise summary, impact, revision, environment, reproduction steps, evidence references, work already attempted, unresolved questions, and the decision needed. A complete handoff should allow the next person to continue without reconstructing the entire conversation.
