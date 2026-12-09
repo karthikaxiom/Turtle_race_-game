@@ -27,3 +27,7 @@ Every tracked incident should have a short identifier, report date, reporter or 
 ## 01. Intake and acknowledgement
 
 Acknowledge receipt without promising a fix or timeframe that has not been established. Restate the symptom in neutral language, confirm what information will be reviewed, and give the reporter a clear next update point when one can be responsibly estimated. The acknowledgement is not a diagnosis.
+
+## 02. Severity and priority
+
+Describe severity through concrete consequences: whether the application can start, whether the reported workflow is blocked, whether the effect is repeatable, and whether a safe workaround exists. Keep severity separate from scheduling priority; a high-impact report may still need investigation before a change is selected.
