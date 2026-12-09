@@ -99,3 +99,7 @@ Escalate when impact is unclear but potentially significant, the issue affects m
 ## 18. Escalation package
 
 Send the receiving maintainer a concise summary, impact, revision, environment, reproduction steps, evidence references, work already attempted, unresolved questions, and the decision needed. A complete handoff should allow the next person to continue without reconstructing the entire conversation.
+
+## 19. Ownership and handoff
+
+Assign one current owner for coordination, even when several people contribute. At handoff, state what is known, what remains unknown, the next concrete action, and who will communicate with the reporter. Avoid ambiguous ownership such as 'the team is looking at it'.
