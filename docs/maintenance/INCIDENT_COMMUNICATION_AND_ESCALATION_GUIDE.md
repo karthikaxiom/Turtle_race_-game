@@ -71,3 +71,7 @@ For startup reports, capture the command used, working directory, interpreter se
 ## 12. Input and prompt reports
 
 For prompt or input reports, preserve the entered value category without exposing sensitive content. Record whitespace, casing, empty input, cancellation, or unsupported values only when relevant to the reproduction. Compare the observation with the current input handling in source.
+
+## 13. Movement and timing reports
+
+For movement or timing reports, distinguish expected randomness from a repeatable defect. Record the scenario, observed ordering, and whether the same result recurs across attempts. Do not infer a deterministic failure from one random run.
