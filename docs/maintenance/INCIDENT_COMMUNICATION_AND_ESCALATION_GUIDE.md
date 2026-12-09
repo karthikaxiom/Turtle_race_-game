@@ -107,3 +107,7 @@ Assign one current owner for coordination, even when several people contribute. 
 ## 20. Status vocabulary
 
 Use consistent status terms such as received, triaging, investigating, reproduced, fix proposed, verification pending, resolved, closed, or unable to reproduce. Define any project-specific status locally and avoid moving a report to resolved merely because a code change was committed.
+
+## 21. Update cadence
+
+Provide updates when the status materially changes, when a promised checkpoint arrives, or when an investigation is blocked. If there is no new finding, say so briefly and identify the next review point rather than implying progress that has not occurred.
