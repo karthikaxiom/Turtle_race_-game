@@ -119,3 +119,7 @@ A check that did not reveal a problem supports only the scenario and conditions 
 ## 24. Test limitations
 
 Record unavailable platforms, missing prerequisites, untested boundaries, and any constraints that reduce confidence. Limitations should be visible near the result rather than buried in a separate unrelated note.
+
+## 25. Source inspection evidence
+
+When source inspection supports a conclusion, identify the relevant file and code area and state what was observed. Source inspection can establish implemented conditions or branches, but it does not prove that a runtime scenario was executed.
