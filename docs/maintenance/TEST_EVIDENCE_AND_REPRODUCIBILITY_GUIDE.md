@@ -59,3 +59,7 @@ Preserve the exact command used when command-line execution is relevant. Include
 ## 09. Ordered reproduction steps
 
 Write each action in the order performed, including the starting state and any interaction required. Avoid combining several actions into a vague sentence. Another person should be able to follow the sequence without needing undocumented context.
+
+## 10. Expected outcome
+
+Describe the expected result before recording the observation. Ground expectations in current source, an explicit requirement, or a maintained behavior page. If the expected result is uncertain, mark it as an open question.
