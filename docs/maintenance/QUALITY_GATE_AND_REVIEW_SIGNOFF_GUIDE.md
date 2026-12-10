@@ -1,0 +1,25 @@
+# Quality Gate and Review Sign-off Guide
+
+## Purpose
+
+This guide describes a practical, evidence-based quality gate for reviewing changes to the Turtle Race repository. It helps maintainers decide whether a proposed change is sufficiently understood, reviewed, and verified for its intended scope. It does not claim that the repository has an automated CI pipeline, release service, or production approval system.
+
+## Source of truth
+
+The current `main.py` defines implemented behavior. Documentation provides explanation and review aids, but must not override the source. A quality gate should identify the exact revision under review and distinguish source facts, manual observations, and assumptions.
+
+## Quality gate principles
+
+1. Review the change that actually exists, not only the intention described in a proposal.
+2. Keep acceptance criteria specific, observable, and proportionate to the change.
+3. Require evidence for claims of successful verification.
+4. Review risk and scope before selecting tests.
+5. Record limitations and unverified areas explicitly.
+6. Keep approval separate from implementation and verification ownership where practical.
+7. Do not treat a clean diff or successful commit as proof of runtime correctness.
+8. Make the final disposition traceable to the evidence considered.
+
+## Gate record
+
+A concise gate record should identify the change, base and candidate revisions, scope, affected behavior or documentation, acceptance criteria, reviewer, verification evidence, unresolved risks, exceptions, decision, and decision date. Mark unavailable information as unknown rather than inferring it.
+
