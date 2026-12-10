@@ -127,3 +127,7 @@ Evidence should be relevant, attributable to a revision, and sufficient to suppo
 ## 26. Verification result labels
 
 Use precise labels such as passed, failed, blocked, not run, or inconclusive. Include the reason for blocked or inconclusive checks. A test that could not be run must never be reported as passed.
+
+## 27. Known limitations
+
+List material untested environments, incomplete scenarios, flaky observations, and assumptions. Explain whether each limitation affects the gate decision. Do not bury a known limitation in a general statement that testing was successful.
