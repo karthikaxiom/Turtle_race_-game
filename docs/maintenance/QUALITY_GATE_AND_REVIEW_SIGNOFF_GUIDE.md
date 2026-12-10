@@ -143,3 +143,7 @@ Check changed content for credentials, private user data, unnecessary personal i
 ## 30. Accessibility and usability
 
 Where user-facing prompts or graphical behavior change, consider clarity, readable output, keyboard interaction, and understandable error or completion states. Record the checks performed and do not claim assistive-technology compatibility without direct evidence.
+
+## 31. Approval criteria
+
+A gate may pass when scope is understood, acceptance criteria have supporting evidence, material findings are resolved or explicitly accepted, and remaining risks are documented. The criteria should be applied consistently rather than adjusted after results are known.
