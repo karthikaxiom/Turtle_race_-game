@@ -75,3 +75,7 @@ Provide reviewers with the change summary, scope, relevant source locations, acc
 ## 13. Diff inspection
 
 Inspect the complete diff for accidental edits, unrelated formatting changes, generated artifacts, secrets, and unexpected file additions or removals. Confirm that the diff corresponds to the stated scope and that no protected file was changed unintentionally.
+
+## 14. Source-led review
+
+For behavior changes, compare the candidate implementation with the current source behavior. Trace the affected statements and their surrounding conditions. Avoid approving a description or proposed design without checking the actual implementation.
