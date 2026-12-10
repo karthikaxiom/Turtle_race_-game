@@ -107,3 +107,7 @@ Select checks based on the changed paths and risks. Specify the command, manual 
 ## 21. Static inspection
 
 Use source and diff inspection to identify syntax, control-flow, naming, and consistency concerns. Static inspection can support review but does not establish that a graphical application starts or behaves correctly at runtime.
+
+## 22. Runtime verification
+
+When the change affects runtime behavior, execute the relevant application scenario in an available supported environment. Record the environment, steps, expected result, observed result, and any inability to execute due to missing graphical or system prerequisites.
