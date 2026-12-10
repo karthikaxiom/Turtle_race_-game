@@ -123,3 +123,7 @@ Record unavailable platforms, missing prerequisites, untested boundaries, and an
 ## 25. Source inspection evidence
 
 When source inspection supports a conclusion, identify the relevant file and code area and state what was observed. Source inspection can establish implemented conditions or branches, but it does not prove that a runtime scenario was executed.
+
+## 26. Manual versus automated checks
+
+Label a check as manual or automated and identify the actual method used. Do not call a command-line inspection an automated test suite unless it is executed by a test harness with defined assertions.
