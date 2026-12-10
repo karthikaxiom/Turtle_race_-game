@@ -159,3 +159,7 @@ When a change does not pass, explain which criteria remain unmet and what eviden
 ## 34. Exception handling
 
 If a normal check cannot be completed or a review requirement is waived, record who accepted the exception, why it was necessary, the risk introduced, and any compensating check. Do not invent an authority or approval process that the project does not define.
+
+## 35. Sign-off record
+
+Record the decision, reviewer identity or role, candidate revision, date, criteria considered, evidence references, unresolved items, and any conditions. Keep the record concise enough to maintain but detailed enough to reconstruct the reasoning.
