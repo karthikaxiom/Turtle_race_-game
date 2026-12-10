@@ -119,3 +119,7 @@ Choose representative normal, boundary, and failure scenarios related to the cha
 ## 24. Regression selection
 
 Identify adjacent behavior that could be affected by the change and select focused regression checks. For example, changes near input handling may warrant checking cancellation and unsupported values as well as the primary valid input path.
+
+## 25. Evidence quality
+
+Evidence should be relevant, attributable to a revision, and sufficient to support the claim. Preserve useful command output or observations. Avoid screenshots or logs that omit the context needed to interpret them.
