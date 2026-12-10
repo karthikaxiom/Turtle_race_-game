@@ -123,3 +123,7 @@ Identify adjacent behavior that could be affected by the change and select focus
 ## 25. Evidence quality
 
 Evidence should be relevant, attributable to a revision, and sufficient to support the claim. Preserve useful command output or observations. Avoid screenshots or logs that omit the context needed to interpret them.
+
+## 26. Verification result labels
+
+Use precise labels such as passed, failed, blocked, not run, or inconclusive. Include the reason for blocked or inconclusive checks. A test that could not be run must never be reported as passed.
