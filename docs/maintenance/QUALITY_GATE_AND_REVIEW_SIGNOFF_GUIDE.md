@@ -83,3 +83,7 @@ For behavior changes, compare the candidate implementation with the current sour
 ## 15. Documentation-led review
 
 For documentation-only changes, check factual accuracy against source, page purpose, headings, link targets, terminology, readability, and index placement. Documentation should explain the implementation without silently redefining it.
+
+## 16. Reviewer independence
+
+Where practical, have someone other than the author review the change. If independent review is unavailable, state who performed the self-review and avoid implying that a separate approval occurred.
