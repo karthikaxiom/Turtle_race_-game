@@ -115,3 +115,7 @@ Describe confidence based on the quality and consistency of the reproduction. On
 ## 23. Negative results
 
 A check that did not reveal a problem supports only the scenario and conditions actually exercised. State the scope of the negative result and avoid generalizing it to all inputs, systems, or execution paths.
+
+## 24. Test limitations
+
+Record unavailable platforms, missing prerequisites, untested boundaries, and any constraints that reduce confidence. Limitations should be visible near the result rather than buried in a separate unrelated note.
