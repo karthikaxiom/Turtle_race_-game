@@ -55,3 +55,7 @@ Trace the proposed edit to the behavior, documentation, inputs, outputs, and nei
 ## 08. Dependency review
 
 Identify dependencies introduced, removed, upgraded, or newly relied upon. Check whether the change alters installation or runtime prerequisites. If no dependency changes are involved, record that the dependency surface was reviewed and unchanged.
+
+## 09. Dependency review
+
+Identify dependencies introduced, removed, upgraded, or newly relied upon. Check whether the change alters installation or runtime prerequisites. If no dependency changes are involved, record that the dependency surface was reviewed and unchanged.
