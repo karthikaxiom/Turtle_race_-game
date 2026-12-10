@@ -31,3 +31,7 @@ Assign a short stable identifier to each check and use it consistently in notes,
 ## 02. Objective and scope
 
 State the behavior or requirement the check is intended to examine. Define what is included and excluded so a passing result is not interpreted as proof of unrelated behavior.
+
+## 03. Revision pinning
+
+Record the full commit SHA and branch or reference used for the check. If local edits are present, record their status and summarize the difference. A branch name alone is insufficient because it can point to a different revision later.
