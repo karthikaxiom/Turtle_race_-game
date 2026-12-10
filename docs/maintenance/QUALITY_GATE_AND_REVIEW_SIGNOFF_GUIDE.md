@@ -111,3 +111,7 @@ Use source and diff inspection to identify syntax, control-flow, naming, and con
 ## 22. Runtime verification
 
 When the change affects runtime behavior, execute the relevant application scenario in an available supported environment. Record the environment, steps, expected result, observed result, and any inability to execute due to missing graphical or system prerequisites.
+
+## 23. Manual scenario coverage
+
+Choose representative normal, boundary, and failure scenarios related to the changed behavior. Explain why the selected scenarios provide useful coverage. Do not call a small sample exhaustive unless the complete scenario space has actually been evaluated.
