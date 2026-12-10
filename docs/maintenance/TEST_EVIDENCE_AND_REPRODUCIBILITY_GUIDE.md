@@ -143,3 +143,7 @@ Use filenames that identify the check, revision or short SHA, and evidence type.
 ## 30. Evidence storage
 
 Store evidence in an approved location with access appropriate to its sensitivity. Do not assume that a local path is available to another reviewer. If evidence is not committed, provide a clear reference and explain access constraints.
+
+## 31. Traceability to findings
+
+Link each finding to the check and evidence that supports it. State whether the finding is confirmed, suspected, or unresolved. A reviewer should be able to move from a summary to the underlying observation without guesswork.
