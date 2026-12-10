@@ -23,3 +23,7 @@ The current `main.py` is authoritative for implemented behavior. Documentation c
 
 A useful record includes a check identifier, purpose, revision, environment, prerequisites, steps, expected result, observed result, outcome, evidence location, limitations, and recorder/date. Unknown fields should be marked unknown rather than guessed.
 
+
+## 01. Check identity
+
+Assign a short stable identifier to each check and use it consistently in notes, evidence filenames, and review comments. The identifier should help locate the record without encoding private information or relying on a temporary machine path.
