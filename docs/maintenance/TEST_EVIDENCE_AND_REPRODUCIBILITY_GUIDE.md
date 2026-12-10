@@ -63,3 +63,7 @@ Write each action in the order performed, including the starting state and any i
 ## 10. Expected outcome
 
 Describe the expected result before recording the observation. Ground expectations in current source, an explicit requirement, or a maintained behavior page. If the expected result is uncertain, mark it as an open question.
+
+## 11. Observed outcome
+
+Record what happened in neutral, concrete terms. Include relevant visible output, state changes, or errors. Do not replace an observation with an interpretation such as 'the GUI is broken' unless the evidence supports that broader conclusion.
