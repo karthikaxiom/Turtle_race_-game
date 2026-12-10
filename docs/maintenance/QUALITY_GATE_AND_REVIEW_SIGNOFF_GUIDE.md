@@ -35,3 +35,7 @@ Describe what is changing and what is intentionally not changing. Name the relev
 ## 03. Revision identity
 
 Record the base revision and candidate commit SHA. If the working tree contains uncommitted changes, state that the candidate is not fully represented by the commit. Ensure the reviewer is examining the same revision used for verification.
+
+## 04. Acceptance criteria
+
+Write criteria as observable outcomes. Avoid vague phrases such as 'works correctly' or 'improves quality'. State the scenario, expected result, and any relevant boundary condition so a reviewer can determine whether each criterion has evidence.
