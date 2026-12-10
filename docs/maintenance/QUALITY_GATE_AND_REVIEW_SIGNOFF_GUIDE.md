@@ -139,3 +139,7 @@ If verification reveals a defect, record the reproduction and impact, then decid
 ## 29. Security and privacy review
 
 Check changed content for credentials, private user data, unnecessary personal information, and unsafe instructions. Share only the minimum diagnostic details needed. If the change touches sensitive handling, identify what was reviewed and what remains outside scope.
+
+## 30. Accessibility and usability
+
+Where user-facing prompts or graphical behavior change, consider clarity, readable output, keyboard interaction, and understandable error or completion states. Record the checks performed and do not claim assistive-technology compatibility without direct evidence.
