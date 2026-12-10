@@ -71,3 +71,7 @@ Record what happened in neutral, concrete terms. Include relevant visible output
 ## 12. Outcome classification
 
 Use clear outcomes such as passed, failed, blocked, inconclusive, or not run. Explain the reason for blocked and inconclusive outcomes. Do not treat absence of an error message as proof that the intended behavior occurred.
+
+## 13. Evidence selection
+
+Attach only evidence that supports the stated result. A screenshot may show visible state, a terminal excerpt may show an error, and source inspection may support a control-flow claim; each has different evidentiary limits.
