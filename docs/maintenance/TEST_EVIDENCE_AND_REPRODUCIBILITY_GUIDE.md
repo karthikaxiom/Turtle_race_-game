@@ -139,3 +139,7 @@ Before sharing evidence, inspect it for passwords, tokens, private account detai
 ## 29. Evidence naming
 
 Use filenames that identify the check, revision or short SHA, and evidence type. Keep names concise and avoid personal names or confidential data. If multiple attempts exist, include a clear attempt number or timestamp.
+
+## 30. Evidence storage
+
+Store evidence in an approved location with access appropriate to its sensitivity. Do not assume that a local path is available to another reviewer. If evidence is not committed, provide a clear reference and explain access constraints.
