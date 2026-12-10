@@ -63,3 +63,7 @@ Identify dependencies introduced, removed, upgraded, or newly relied upon. Check
 ## 10. Compatibility considerations
 
 Consider the Python and graphical runtime context documented by the repository. Do not claim compatibility across operating systems or versions without evidence. Record the specific environments actually reviewed and any untested combinations.
+
+## 11. Documentation alignment
+
+Check whether the change makes existing documentation inaccurate or incomplete. Update canonical pages where needed, avoid duplicating an existing explanation, and ensure dated maintenance notes are not presented as current behavior specifications.
