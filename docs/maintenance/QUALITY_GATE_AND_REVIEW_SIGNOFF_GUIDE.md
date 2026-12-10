@@ -151,3 +151,7 @@ A gate may pass when scope is understood, acceptance criteria have supporting ev
 ## 32. Conditional approval
 
 If approval depends on a follow-up action, state the condition, owner, and point at which it must be verified. A conditional decision is not equivalent to an unconditional pass and should not be described as such in release communication.
+
+## 33. Rejection and rework
+
+When a change does not pass, explain which criteria remain unmet and what evidence or revision is needed. Keep the decision focused on the change rather than the author. Rework should return through the relevant review and verification steps.
