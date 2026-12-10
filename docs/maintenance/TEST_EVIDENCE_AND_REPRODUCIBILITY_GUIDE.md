@@ -107,3 +107,7 @@ For graphical checks, record the visible action, resulting state, and whether th
 ## 21. Repeatability
 
 Repeat a check when repeatability is relevant, keeping the revision and environment stable. Record how many attempts were made and whether the outcome was consistent. If conditions changed between attempts, do not combine them into one repeatability claim.
+
+## 22. Reproduction confidence
+
+Describe confidence based on the quality and consistency of the reproduction. One clear repeatable sequence may be strong evidence for a specific symptom, while an intermittent or environment-dependent report may require more observations.
