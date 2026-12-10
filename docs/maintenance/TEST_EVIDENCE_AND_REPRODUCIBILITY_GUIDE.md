@@ -87,3 +87,7 @@ Preserve the relevant command and output together where practical. Include the e
 ## 16. Error and traceback handling
 
 Copy error text accurately and preserve the order of traceback frames. Record the action that preceded the error. Do not infer root cause solely from the final exception line; inspect the surrounding context and reproduce where possible.
+
+## 17. Input boundary coverage
+
+For input-related checks, select values that represent relevant categories such as ordinary valid input, empty input, whitespace, alternate casing, cancellation, and unsupported entries when applicable. Record only the categories that matter to the behavior under review.
