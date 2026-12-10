@@ -131,3 +131,7 @@ Use precise labels such as passed, failed, blocked, not run, or inconclusive. In
 ## 27. Known limitations
 
 List material untested environments, incomplete scenarios, flaky observations, and assumptions. Explain whether each limitation affects the gate decision. Do not bury a known limitation in a general statement that testing was successful.
+
+## 28. Defect handling
+
+If verification reveals a defect, record the reproduction and impact, then decide whether to revise the candidate or defer the defect with an explicit rationale. Re-run affected checks after a correction rather than relying on evidence from the earlier candidate.
