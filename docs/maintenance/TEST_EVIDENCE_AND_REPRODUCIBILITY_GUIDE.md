@@ -111,3 +111,7 @@ Repeat a check when repeatability is relevant, keeping the revision and environm
 ## 22. Reproduction confidence
 
 Describe confidence based on the quality and consistency of the reproduction. One clear repeatable sequence may be strong evidence for a specific symptom, while an intermittent or environment-dependent report may require more observations.
+
+## 23. Negative results
+
+A check that did not reveal a problem supports only the scenario and conditions actually exercised. State the scope of the negative result and avoid generalizing it to all inputs, systems, or execution paths.
