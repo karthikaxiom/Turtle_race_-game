@@ -135,3 +135,7 @@ List material untested environments, incomplete scenarios, flaky observations, a
 ## 28. Defect handling
 
 If verification reveals a defect, record the reproduction and impact, then decide whether to revise the candidate or defer the defect with an explicit rationale. Re-run affected checks after a correction rather than relying on evidence from the earlier candidate.
+
+## 29. Security and privacy review
+
+Check changed content for credentials, private user data, unnecessary personal information, and unsafe instructions. Share only the minimum diagnostic details needed. If the change touches sensitive handling, identify what was reviewed and what remains outside scope.
