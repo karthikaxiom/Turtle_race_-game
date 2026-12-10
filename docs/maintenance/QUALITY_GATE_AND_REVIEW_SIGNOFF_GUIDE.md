@@ -163,3 +163,7 @@ If a normal check cannot be completed or a review requirement is waived, record 
 ## 35. Sign-off record
 
 Record the decision, reviewer identity or role, candidate revision, date, criteria considered, evidence references, unresolved items, and any conditions. Keep the record concise enough to maintain but detailed enough to reconstruct the reasoning.
+
+## 36. Handoff after approval
+
+After approval, communicate the accepted scope, revision identity, verification summary, known limitations, and follow-up owners. Ensure the person receiving the change understands what was and was not validated.
