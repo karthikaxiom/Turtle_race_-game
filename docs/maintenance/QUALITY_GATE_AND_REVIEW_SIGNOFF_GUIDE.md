@@ -147,3 +147,7 @@ Where user-facing prompts or graphical behavior change, consider clarity, readab
 ## 31. Approval criteria
 
 A gate may pass when scope is understood, acceptance criteria have supporting evidence, material findings are resolved or explicitly accepted, and remaining risks are documented. The criteria should be applied consistently rather than adjusted after results are known.
+
+## 32. Conditional approval
+
+If approval depends on a follow-up action, state the condition, owner, and point at which it must be verified. A conditional decision is not equivalent to an unconditional pass and should not be described as such in release communication.
