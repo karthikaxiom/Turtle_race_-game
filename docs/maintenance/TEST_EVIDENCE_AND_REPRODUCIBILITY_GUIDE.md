@@ -103,3 +103,7 @@ For timing-sensitive observations, record the conditions and method used to judg
 ## 20. GUI interaction
 
 For graphical checks, record the visible action, resulting state, and whether the window remained responsive. State whether the test was performed in a desktop session or could not be performed because a graphical display was unavailable.
+
+## 21. Repeatability
+
+Repeat a check when repeatability is relevant, keeping the revision and environment stable. Record how many attempts were made and whether the outcome was consistent. If conditions changed between attempts, do not combine them into one repeatability claim.
