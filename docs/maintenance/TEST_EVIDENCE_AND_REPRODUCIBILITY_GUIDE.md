@@ -55,3 +55,7 @@ Record the working directory, interpreter or environment selection, and setup ac
 ## 08. Command capture
 
 Preserve the exact command used when command-line execution is relevant. Include required arguments and note whether the command was run from a repository root or another directory. Redact sensitive values without changing the technical meaning.
+
+## 09. Ordered reproduction steps
+
+Write each action in the order performed, including the starting state and any interaction required. Avoid combining several actions into a vague sentence. Another person should be able to follow the sequence without needing undocumented context.
