@@ -95,3 +95,7 @@ Make comments actionable by identifying the relevant location, concern, and expe
 ## 18. Blocking findings
 
 A blocking finding is an issue that prevents the change from meeting an acceptance criterion or introduces an unacceptable risk. Describe the evidence and the condition that must be satisfied before the gate can pass.
+
+## 19. Non-blocking findings
+
+Record minor improvements separately from release-blocking issues. A non-blocking item should still have a clear disposition: accepted as-is, deferred with rationale, or tracked for later work. Do not hide unresolved concerns in informal discussion.
