@@ -39,3 +39,7 @@ Record the full commit SHA and branch or reference used for the check. If local 
 ## 04. Environment identity
 
 Capture only environment details that can influence the result, such as operating system, Python version, graphical session, and relevant dependency versions. Avoid unnecessary device identifiers, personal account information, and private paths.
+
+## 05. Prerequisite record
+
+List the prerequisites needed to execute the check and whether each was available. If a GUI display, package, or permission is missing, state that the check was blocked rather than substituting an unverified assumption.
