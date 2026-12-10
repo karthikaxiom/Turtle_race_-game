@@ -47,3 +47,7 @@ Connect each acceptance criterion to the request, issue, or documented need that
 ## 06. Risk assessment
 
 Consider the likelihood and consequence of an unintended effect, the number of affected paths, reversibility, and the quality of available evidence. Record the reasoning behind a high, medium, or low risk label instead of assigning a label without explanation.
+
+## 07. Change impact map
+
+Trace the proposed edit to the behavior, documentation, inputs, outputs, and neighboring workflows it may affect. For code changes, inspect relevant control flow in source. For documentation changes, inspect navigation, terminology, and references to implementation.
