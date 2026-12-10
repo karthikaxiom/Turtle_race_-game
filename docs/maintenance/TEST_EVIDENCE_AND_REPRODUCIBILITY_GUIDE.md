@@ -43,3 +43,7 @@ Capture only environment details that can influence the result, such as operatin
 ## 05. Prerequisite record
 
 List the prerequisites needed to execute the check and whether each was available. If a GUI display, package, or permission is missing, state that the check was blocked rather than substituting an unverified assumption.
+
+## 06. Test data description
+
+Describe the category and relevant properties of input data without including secrets or personal content. Where exact values matter, use safe synthetic values and explain any transformation applied to the original input.
