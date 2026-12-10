@@ -131,3 +131,7 @@ Label a check as manual or automated and identify the actual method used. Do not
 ## 27. Evidence integrity
 
 Keep original evidence intact. If evidence must be redacted, retain a secure original where appropriate and record that a redacted copy was shared. Do not alter timestamps, output, or other context in a way that changes the interpretation.
+
+## 28. Privacy and secrets
+
+Before sharing evidence, inspect it for passwords, tokens, private account details, personal data, and sensitive filesystem paths. Remove unnecessary sensitive information and never commit credentials or private diagnostic dumps to the repository.
