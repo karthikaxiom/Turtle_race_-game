@@ -43,3 +43,7 @@ Write criteria as observable outcomes. Avoid vague phrases such as 'works correc
 ## 05. Requirement traceability
 
 Connect each acceptance criterion to the request, issue, or documented need that motivated it. If no formal issue exists, retain a short rationale. Traceability should clarify intent, not create a claim that a requirement has been formally approved.
+
+## 06. Risk assessment
+
+Consider the likelihood and consequence of an unintended effect, the number of affected paths, reversibility, and the quality of available evidence. Record the reasoning behind a high, medium, or low risk label instead of assigning a label without explanation.
