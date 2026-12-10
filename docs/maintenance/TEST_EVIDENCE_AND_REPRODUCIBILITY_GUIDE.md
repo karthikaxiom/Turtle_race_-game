@@ -67,3 +67,7 @@ Describe the expected result before recording the observation. Ground expectatio
 ## 11. Observed outcome
 
 Record what happened in neutral, concrete terms. Include relevant visible output, state changes, or errors. Do not replace an observation with an interpretation such as 'the GUI is broken' unless the evidence supports that broader conclusion.
+
+## 12. Outcome classification
+
+Use clear outcomes such as passed, failed, blocked, inconclusive, or not run. Explain the reason for blocked and inconclusive outcomes. Do not treat absence of an error message as proof that the intended behavior occurred.
