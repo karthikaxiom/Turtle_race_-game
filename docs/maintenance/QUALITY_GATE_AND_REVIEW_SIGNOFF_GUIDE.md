@@ -79,3 +79,7 @@ Inspect the complete diff for accidental edits, unrelated formatting changes, ge
 ## 14. Source-led review
 
 For behavior changes, compare the candidate implementation with the current source behavior. Trace the affected statements and their surrounding conditions. Avoid approving a description or proposed design without checking the actual implementation.
+
+## 15. Documentation-led review
+
+For documentation-only changes, check factual accuracy against source, page purpose, headings, link targets, terminology, readability, and index placement. Documentation should explain the implementation without silently redefining it.
