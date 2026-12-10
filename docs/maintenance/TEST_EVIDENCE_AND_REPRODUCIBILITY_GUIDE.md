@@ -95,3 +95,7 @@ For input-related checks, select values that represent relevant categories such 
 ## 18. Random behavior
 
 When behavior includes randomness, record the number of attempts and the observed range or pattern. Do not expect identical outcomes unless the implementation provides a deterministic control. Separate a plausible random variation from a repeatable failure.
+
+## 19. Timing observations
+
+For timing-sensitive observations, record the conditions and method used to judge timing. Avoid unsupported precision from manual observation. If the timing result is approximate, label it approximate and explain the limitation.
