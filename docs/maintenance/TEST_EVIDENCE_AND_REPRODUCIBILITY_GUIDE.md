@@ -27,3 +27,7 @@ A useful record includes a check identifier, purpose, revision, environment, pre
 ## 01. Check identity
 
 Assign a short stable identifier to each check and use it consistently in notes, evidence filenames, and review comments. The identifier should help locate the record without encoding private information or relying on a temporary machine path.
+
+## 02. Objective and scope
+
+State the behavior or requirement the check is intended to examine. Define what is included and excluded so a passing result is not interpreted as proof of unrelated behavior.
