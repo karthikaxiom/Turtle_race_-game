@@ -79,3 +79,7 @@ Attach only evidence that supports the stated result. A screenshot may show visi
 ## 14. Screenshot context
 
 When capturing a screenshot, retain enough surrounding context to understand the state and action that produced it. Avoid cropping away relevant messages or adding annotations that could be mistaken for original application output.
+
+## 15. Terminal output
+
+Preserve the relevant command and output together where practical. Include the exit status when available. If output is shortened, indicate that it is an excerpt and retain the original evidence in an appropriate private location.
