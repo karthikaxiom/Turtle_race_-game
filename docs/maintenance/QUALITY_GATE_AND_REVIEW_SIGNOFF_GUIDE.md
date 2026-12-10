@@ -87,3 +87,7 @@ For documentation-only changes, check factual accuracy against source, page purp
 ## 16. Reviewer independence
 
 Where practical, have someone other than the author review the change. If independent review is unavailable, state who performed the self-review and avoid implying that a separate approval occurred.
+
+## 17. Review comments
+
+Make comments actionable by identifying the relevant location, concern, and expected resolution. Distinguish blocking correctness or safety concerns from optional style suggestions. Record how material comments were resolved.
