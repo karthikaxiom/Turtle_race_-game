@@ -103,3 +103,7 @@ Record minor improvements separately from release-blocking issues. A non-blockin
 ## 20. Verification plan
 
 Select checks based on the changed paths and risks. Specify the command, manual sequence, or inspection method before execution when practical. The plan is a proposal until results are recorded; do not report planned checks as completed.
+
+## 21. Static inspection
+
+Use source and diff inspection to identify syntax, control-flow, naming, and consistency concerns. Static inspection can support review but does not establish that a graphical application starts or behaves correctly at runtime.
