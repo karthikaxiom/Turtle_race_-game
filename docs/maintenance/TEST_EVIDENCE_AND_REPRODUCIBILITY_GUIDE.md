@@ -47,3 +47,7 @@ List the prerequisites needed to execute the check and whether each was availabl
 ## 06. Test data description
 
 Describe the category and relevant properties of input data without including secrets or personal content. Where exact values matter, use safe synthetic values and explain any transformation applied to the original input.
+
+## 07. Setup instructions
+
+Record the working directory, interpreter or environment selection, and setup actions needed before execution. Keep setup separate from the steps that exercise the behavior so another person can identify where a failure occurred.
