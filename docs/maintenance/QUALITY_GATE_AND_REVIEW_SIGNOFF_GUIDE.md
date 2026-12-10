@@ -91,3 +91,7 @@ Where practical, have someone other than the author review the change. If indepe
 ## 17. Review comments
 
 Make comments actionable by identifying the relevant location, concern, and expected resolution. Distinguish blocking correctness or safety concerns from optional style suggestions. Record how material comments were resolved.
+
+## 18. Blocking findings
+
+A blocking finding is an issue that prevents the change from meeting an acceptance criterion or introduces an unacceptable risk. Describe the evidence and the condition that must be satisfied before the gate can pass.
