@@ -91,3 +91,7 @@ Copy error text accurately and preserve the order of traceback frames. Record th
 ## 17. Input boundary coverage
 
 For input-related checks, select values that represent relevant categories such as ordinary valid input, empty input, whitespace, alternate casing, cancellation, and unsupported entries when applicable. Record only the categories that matter to the behavior under review.
+
+## 18. Random behavior
+
+When behavior includes randomness, record the number of attempts and the observed range or pattern. Do not expect identical outcomes unless the implementation provides a deterministic control. Separate a plausible random variation from a repeatable failure.
