@@ -51,3 +51,7 @@ Describe the category and relevant properties of input data without including se
 ## 07. Setup instructions
 
 Record the working directory, interpreter or environment selection, and setup actions needed before execution. Keep setup separate from the steps that exercise the behavior so another person can identify where a failure occurred.
+
+## 08. Command capture
+
+Preserve the exact command used when command-line execution is relevant. Include required arguments and note whether the command was run from a repository root or another directory. Redact sensitive values without changing the technical meaning.
