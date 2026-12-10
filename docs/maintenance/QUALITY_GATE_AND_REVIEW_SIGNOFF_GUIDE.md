@@ -59,3 +59,7 @@ Identify dependencies introduced, removed, upgraded, or newly relied upon. Check
 ## 09. Dependency review
 
 Identify dependencies introduced, removed, upgraded, or newly relied upon. Check whether the change alters installation or runtime prerequisites. If no dependency changes are involved, record that the dependency surface was reviewed and unchanged.
+
+## 10. Compatibility considerations
+
+Consider the Python and graphical runtime context documented by the repository. Do not claim compatibility across operating systems or versions without evidence. Record the specific environments actually reviewed and any untested combinations.
