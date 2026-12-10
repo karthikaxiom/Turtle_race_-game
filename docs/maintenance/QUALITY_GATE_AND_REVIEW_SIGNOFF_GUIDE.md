@@ -23,3 +23,7 @@ The current `main.py` defines implemented behavior. Documentation provides expla
 
 A concise gate record should identify the change, base and candidate revisions, scope, affected behavior or documentation, acceptance criteria, reviewer, verification evidence, unresolved risks, exceptions, decision, and decision date. Mark unavailable information as unknown rather than inferring it.
 
+
+## 01. Change classification
+
+Classify the proposal as a behavior change, defect correction, documentation update, dependency or environment adjustment, or repository maintenance task. A proposal may span categories; list each affected area rather than forcing a mixed change into one label.
