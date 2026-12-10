@@ -127,3 +127,7 @@ When source inspection supports a conclusion, identify the relevant file and cod
 ## 26. Manual versus automated checks
 
 Label a check as manual or automated and identify the actual method used. Do not call a command-line inspection an automated test suite unless it is executed by a test harness with defined assertions.
+
+## 27. Evidence integrity
+
+Keep original evidence intact. If evidence must be redacted, retain a secure original where appropriate and record that a redacted copy was shared. Do not alter timestamps, output, or other context in a way that changes the interpretation.
