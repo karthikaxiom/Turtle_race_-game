@@ -135,3 +135,7 @@ Keep original evidence intact. If evidence must be redacted, retain a secure ori
 ## 28. Privacy and secrets
 
 Before sharing evidence, inspect it for passwords, tokens, private account details, personal data, and sensitive filesystem paths. Remove unnecessary sensitive information and never commit credentials or private diagnostic dumps to the repository.
+
+## 29. Evidence naming
+
+Use filenames that identify the check, revision or short SHA, and evidence type. Keep names concise and avoid personal names or confidential data. If multiple attempts exist, include a clear attempt number or timestamp.
