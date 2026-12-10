@@ -1,0 +1,25 @@
+# Test Evidence and Reproducibility Guide
+
+## Purpose
+
+This guide explains how to capture, organize, and evaluate evidence from manual or automated checks of the Turtle Race repository. Its goal is to make verification claims traceable and repeatable. It does not imply that the project currently has a test framework, continuous integration service, telemetry, or a formal test laboratory.
+
+## Source authority
+
+The current `main.py` is authoritative for implemented behavior. Documentation can guide a review but must be checked against source. A test record should identify the revision it concerns and distinguish an observed result from an expectation or hypothesis.
+
+## Evidence principles
+
+1. Record what was actually done, not what was intended.
+2. Tie results to a specific revision and relevant environment.
+3. Keep reproduction steps concise, ordered, and complete.
+4. Preserve useful original output without exposing private information.
+5. Separate expected results from observed results.
+6. Label checks that were blocked, inconclusive, or not run.
+7. Avoid claiming exhaustive coverage from a limited sample.
+8. Retain enough context for another maintainer to understand the result.
+
+## Minimum evidence record
+
+A useful record includes a check identifier, purpose, revision, environment, prerequisites, steps, expected result, observed result, outcome, evidence location, limitations, and recorder/date. Unknown fields should be marked unknown rather than guessed.
+
