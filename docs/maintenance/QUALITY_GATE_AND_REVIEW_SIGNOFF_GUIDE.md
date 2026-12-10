@@ -71,3 +71,7 @@ Check whether the change makes existing documentation inaccurate or incomplete. 
 ## 12. Review preparation
 
 Provide reviewers with the change summary, scope, relevant source locations, acceptance criteria, known limitations, and verification performed. A reviewer should not need to infer the intended outcome from commit messages alone.
+
+## 13. Diff inspection
+
+Inspect the complete diff for accidental edits, unrelated formatting changes, generated artifacts, secrets, and unexpected file additions or removals. Confirm that the diff corresponds to the stated scope and that no protected file was changed unintentionally.
