@@ -151,3 +151,7 @@ Link each finding to the check and evidence that supports it. State whether the 
 ## 32. Retest after changes
 
 When a correction is made, identify the new candidate revision and repeat the relevant check. Evidence from an earlier revision may explain the original defect but cannot by itself establish that the new revision resolves it.
+
+## 33. Evidence review and closure
+
+Before closing a verification record, confirm that the revision and environment are identifiable, the steps and expected result are clear, the observed result is factual, evidence is relevant and safely stored, limitations are visible, and linked findings have a disposition. Keep the record concise, reproducible, and aligned with what was actually checked.
