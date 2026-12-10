@@ -147,3 +147,7 @@ Store evidence in an approved location with access appropriate to its sensitivit
 ## 31. Traceability to findings
 
 Link each finding to the check and evidence that supports it. State whether the finding is confirmed, suspected, or unresolved. A reviewer should be able to move from a summary to the underlying observation without guesswork.
+
+## 32. Retest after changes
+
+When a correction is made, identify the new candidate revision and repeat the relevant check. Evidence from an earlier revision may explain the original defect but cannot by itself establish that the new revision resolves it.
