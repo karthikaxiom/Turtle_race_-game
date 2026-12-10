@@ -99,3 +99,7 @@ A blocking finding is an issue that prevents the change from meeting an acceptan
 ## 19. Non-blocking findings
 
 Record minor improvements separately from release-blocking issues. A non-blocking item should still have a clear disposition: accepted as-is, deferred with rationale, or tracked for later work. Do not hide unresolved concerns in informal discussion.
+
+## 20. Verification plan
+
+Select checks based on the changed paths and risks. Specify the command, manual sequence, or inspection method before execution when practical. The plan is a proposal until results are recorded; do not report planned checks as completed.
