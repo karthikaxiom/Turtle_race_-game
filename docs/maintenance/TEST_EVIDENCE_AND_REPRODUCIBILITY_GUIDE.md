@@ -99,3 +99,7 @@ When behavior includes randomness, record the number of attempts and the observe
 ## 19. Timing observations
 
 For timing-sensitive observations, record the conditions and method used to judge timing. Avoid unsupported precision from manual observation. If the timing result is approximate, label it approximate and explain the limitation.
+
+## 20. GUI interaction
+
+For graphical checks, record the visible action, resulting state, and whether the window remained responsive. State whether the test was performed in a desktop session or could not be performed because a graphical display was unavailable.
