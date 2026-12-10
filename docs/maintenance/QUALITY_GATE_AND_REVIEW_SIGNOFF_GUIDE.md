@@ -39,3 +39,7 @@ Record the base revision and candidate commit SHA. If the working tree contains 
 ## 04. Acceptance criteria
 
 Write criteria as observable outcomes. Avoid vague phrases such as 'works correctly' or 'improves quality'. State the scenario, expected result, and any relevant boundary condition so a reviewer can determine whether each criterion has evidence.
+
+## 05. Requirement traceability
+
+Connect each acceptance criterion to the request, issue, or documented need that motivated it. If no formal issue exists, retain a short rationale. Traceability should clarify intent, not create a claim that a requirement has been formally approved.
