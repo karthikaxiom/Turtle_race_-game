@@ -75,3 +75,7 @@ Use clear outcomes such as passed, failed, blocked, inconclusive, or not run. Ex
 ## 13. Evidence selection
 
 Attach only evidence that supports the stated result. A screenshot may show visible state, a terminal excerpt may show an error, and source inspection may support a control-flow claim; each has different evidentiary limits.
+
+## 14. Screenshot context
+
+When capturing a screenshot, retain enough surrounding context to understand the state and action that produced it. Avoid cropping away relevant messages or adding annotations that could be mistaken for original application output.
