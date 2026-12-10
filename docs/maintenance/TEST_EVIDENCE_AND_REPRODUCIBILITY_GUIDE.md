@@ -35,3 +35,7 @@ State the behavior or requirement the check is intended to examine. Define what 
 ## 03. Revision pinning
 
 Record the full commit SHA and branch or reference used for the check. If local edits are present, record their status and summarize the difference. A branch name alone is insufficient because it can point to a different revision later.
+
+## 04. Environment identity
+
+Capture only environment details that can influence the result, such as operating system, Python version, graphical session, and relevant dependency versions. Avoid unnecessary device identifiers, personal account information, and private paths.
