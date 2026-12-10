@@ -67,3 +67,7 @@ Consider the Python and graphical runtime context documented by the repository. 
 ## 11. Documentation alignment
 
 Check whether the change makes existing documentation inaccurate or incomplete. Update canonical pages where needed, avoid duplicating an existing explanation, and ensure dated maintenance notes are not presented as current behavior specifications.
+
+## 12. Review preparation
+
+Provide reviewers with the change summary, scope, relevant source locations, acceptance criteria, known limitations, and verification performed. A reviewer should not need to infer the intended outcome from commit messages alone.
