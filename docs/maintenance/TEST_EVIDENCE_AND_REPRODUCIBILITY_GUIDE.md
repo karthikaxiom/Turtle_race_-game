@@ -83,3 +83,7 @@ When capturing a screenshot, retain enough surrounding context to understand the
 ## 15. Terminal output
 
 Preserve the relevant command and output together where practical. Include the exit status when available. If output is shortened, indicate that it is an excerpt and retain the original evidence in an appropriate private location.
+
+## 16. Error and traceback handling
+
+Copy error text accurately and preserve the order of traceback frames. Record the action that preceded the error. Do not infer root cause solely from the final exception line; inspect the surrounding context and reproduce where possible.
