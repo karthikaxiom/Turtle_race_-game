@@ -27,3 +27,7 @@ A concise gate record should identify the change, base and candidate revisions, 
 ## 01. Change classification
 
 Classify the proposal as a behavior change, defect correction, documentation update, dependency or environment adjustment, or repository maintenance task. A proposal may span categories; list each affected area rather than forcing a mixed change into one label.
+
+## 02. Scope statement
+
+Describe what is changing and what is intentionally not changing. Name the relevant files and workflows. A narrow scope statement helps reviewers detect unrelated edits and prevents an incidental cleanup from expanding the acceptance boundary.
