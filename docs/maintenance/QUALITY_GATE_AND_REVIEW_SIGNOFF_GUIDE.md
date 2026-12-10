@@ -115,3 +115,7 @@ When the change affects runtime behavior, execute the relevant application scena
 ## 23. Manual scenario coverage
 
 Choose representative normal, boundary, and failure scenarios related to the changed behavior. Explain why the selected scenarios provide useful coverage. Do not call a small sample exhaustive unless the complete scenario space has actually been evaluated.
+
+## 24. Regression selection
+
+Identify adjacent behavior that could be affected by the change and select focused regression checks. For example, changes near input handling may warrant checking cancellation and unsupported values as well as the primary valid input path.
