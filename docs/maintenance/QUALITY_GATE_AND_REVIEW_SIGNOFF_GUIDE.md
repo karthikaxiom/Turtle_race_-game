@@ -155,3 +155,7 @@ If approval depends on a follow-up action, state the condition, owner, and point
 ## 33. Rejection and rework
 
 When a change does not pass, explain which criteria remain unmet and what evidence or revision is needed. Keep the decision focused on the change rather than the author. Rework should return through the relevant review and verification steps.
+
+## 34. Exception handling
+
+If a normal check cannot be completed or a review requirement is waived, record who accepted the exception, why it was necessary, the risk introduced, and any compensating check. Do not invent an authority or approval process that the project does not define.
