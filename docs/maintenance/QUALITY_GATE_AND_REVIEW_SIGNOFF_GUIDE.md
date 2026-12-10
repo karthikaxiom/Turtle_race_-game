@@ -171,3 +171,7 @@ After approval, communicate the accepted scope, revision identity, verification 
 ## 37. Post-change observation and re-review
 
 If follow-up observation is appropriate, state what symptom or outcome should be watched and how a report should be captured. Reopen the gate when the candidate changes materially, new evidence invalidates an earlier result, a blocking issue appears, or the intended scope expands. Do not imply that monitoring or telemetry exists unless it is actually configured.
+
+## 38. Gate closure checklist
+
+Before closure, confirm revision identity, scope, acceptance criteria, impact review, diff inspection, review findings, verification outcomes, limitations, exception rationale, and sign-off are recorded. Ensure the documentation index points to the canonical guide and contains no duplicate entry.
