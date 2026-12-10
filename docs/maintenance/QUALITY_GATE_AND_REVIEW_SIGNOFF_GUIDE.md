@@ -51,3 +51,7 @@ Consider the likelihood and consequence of an unintended effect, the number of a
 ## 07. Change impact map
 
 Trace the proposed edit to the behavior, documentation, inputs, outputs, and neighboring workflows it may affect. For code changes, inspect relevant control flow in source. For documentation changes, inspect navigation, terminology, and references to implementation.
+
+## 08. Dependency review
+
+Identify dependencies introduced, removed, upgraded, or newly relied upon. Check whether the change alters installation or runtime prerequisites. If no dependency changes are involved, record that the dependency surface was reviewed and unchanged.
