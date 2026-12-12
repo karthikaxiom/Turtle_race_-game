@@ -89,3 +89,6 @@ Consider probability and consequence as separate dimensions. A wording-only chan
 
 ## Input boundary review
 For input-related work, trace the value from prompt through storage to later comparison. Distinguish cancellation, empty input, whitespace, case conversion, unsupported text, and accepted values. A prompt's wording does not prove that the program validates the response.
+
+## Randomness boundary review
+Separate fixed setup values from values selected during execution. Do not infer reproducibility or fairness from a random-number call alone. Describe seeding or deterministic test arrangements only when they are actually implemented or used.
