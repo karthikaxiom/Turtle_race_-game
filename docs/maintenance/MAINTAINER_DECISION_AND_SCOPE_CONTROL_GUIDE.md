@@ -1,0 +1,34 @@
+# Maintainer Decision and Scope Control Guide
+
+## Purpose
+This guide provides a repeatable method for deciding whether a proposed maintenance change belongs in this repository, how to keep its scope proportionate, and how to leave an auditable record. It is a process aid, not a claim that a particular test or approval has occurred.
+
+## Source authority
+Treat the current `main.py` as the authority for implemented behavior. Documentation can explain the implementation but must not silently redefine it. Re-read the relevant source before changing behavioral statements, and distinguish observed behavior from intended future behavior.
+
+## Core decision sequence
+1. State the problem in one sentence.
+2. Identify the exact source or documentation surface involved.
+3. Describe the smallest change that addresses the problem.
+4. List expected behavior that must remain unchanged.
+5. Identify evidence needed to review the change.
+6. Decide whether the change is documentation-only, code-affecting, or operational.
+7. Record the decision and any unresolved limitation.
+
+## Scope categories
+- **Documentation-only:** wording, navigation, examples, or maintenance guidance that does not alter runtime behavior.
+- **Behavior-affecting:** edits to executable statements, control flow, input handling, movement, output, or shutdown.
+- **Operational:** environment, dependency, release, or support procedure changes.
+- **Mixed:** work spanning more than one category; split it when practical so each review has a clear purpose.
+
+## Change boundary
+Do not modify `main.py` as part of a documentation-only task. If a documentation issue reveals a source defect, record it separately rather than quietly expanding the current change. Avoid unrelated formatting, renaming, dependency changes, and broad cleanup.
+
+## Review record minimum
+Record the request, affected paths, source facts consulted, intended outcome, non-goals, validation performed, validation not performed, and final disposition. Link evidence where it exists; never imply that an unrun check passed.
+
+## Decision outcomes
+A proposal may be accepted as scoped, split into separate work, deferred pending evidence, rejected as out of scope, or escalated because the risk cannot be assessed. State the reason and the next owner or action where known.
+
+## Safe use
+Apply this guide alongside the repository contribution guidance and the focused behavior pages. If a checklist conflicts with current source, current source wins and the discrepancy should be corrected in documentation.
