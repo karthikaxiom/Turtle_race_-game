@@ -95,3 +95,6 @@ Separate fixed setup values from values selected during execution. Do not infer 
 
 ## Loop and termination review
 Trace the loop condition, participant order, finish comparison, state update, and remaining statements in the current pass. Verify whether later participants are processed after the finish flag changes. Do not describe an immediate exit unless the source performs one.
+
+## Output contract review
+Distinguish terminal messages from graphical output and record the exact branch that selects each result. Do not imply that the program stores results or opens a dialog when it only prints text.
