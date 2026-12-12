@@ -38,3 +38,6 @@ A useful problem statement names the observable difficulty, the affected audienc
 
 ## Evidence hierarchy
 Prefer direct inspection of the current source for implementation facts, repeatable local observation for runtime behavior, and repository history for change context. A prior guide is not proof that behavior remains unchanged. Label user reports, inferred explanations, and verified observations distinctly so reviewers can judge confidence.
+
+## Non-goal declaration
+List nearby work that is deliberately excluded, such as visual redesign, refactoring, dependency upgrades, or unrelated documentation cleanup. Non-goals protect the review from gradual expansion and help future maintainers understand why adjacent issues were left untouched. Revisit them only through an explicit scope decision.
