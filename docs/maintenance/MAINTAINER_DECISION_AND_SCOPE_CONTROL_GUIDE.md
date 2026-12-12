@@ -134,3 +134,6 @@ Reviewer acknowledgement is not the same as a runtime test, release approval, or
 
 ## Reversal planning
 For changes that may be difficult to unwind, identify a safe revert path before implementation. Keep documentation-only work isolated from source changes where possible. A revert should restore consistency and preserve valid navigation.
+
+## Release note relevance
+Include a maintenance change in release communication when it affects user-visible behavior, supported setup, or a meaningful maintainer workflow. Purely editorial refinements may belong only in repository history; do not inflate them into product features.
