@@ -71,3 +71,6 @@ When documenting random movement, separate fixed setup values from values select
 
 ## Loop and termination review
 Trace the loop condition, iteration order, finish comparison, state update, and remaining statements in the current pass. Explain whether later participants are still processed after a finish flag changes. Avoid simplifying this into an immediate break unless the source contains one.
+
+## Output contract review
+Record the exact output branch and distinguish terminal text from graphical output. Check punctuation and dynamic values when exact wording matters. Do not describe a printed message as a dialog or imply that the application persists results when it only displays them.
