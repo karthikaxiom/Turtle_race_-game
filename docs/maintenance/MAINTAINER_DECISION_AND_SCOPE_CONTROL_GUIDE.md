@@ -53,3 +53,6 @@ Check every changed statement against the current implementation. Preserve exact
 
 ## Terminology consistency
 Use the same names for source variables, runtime stages, and documented concepts across related pages. Preserve exact identifiers in code formatting. If a plain-language synonym is useful, introduce it once and avoid switching terms in a way that suggests two different mechanisms.
+
+## Navigation integrity
+For every new or changed documentation link, verify the target path, spelling, capitalization, and relative location. Check that the index describes the destination accurately. Avoid duplicate entries and avoid placing a focused page in a section whose heading implies a different topic.
