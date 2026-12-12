@@ -104,3 +104,6 @@ List prerequisites only when supported by imports, APIs, or reproducible setup e
 
 ## Validation selection
 Choose checks that address the risk introduced by the change. A link check, source inspection, syntax check, and interactive GUI run provide different evidence. Do not treat one as a substitute for another.
+
+## Manual test design
+A manual check should state preconditions, action, expected observation, and cleanup. Include the boundary condition that makes the result meaningful. Avoid requiring a particular random outcome unless the test has a controlled way to produce it.
