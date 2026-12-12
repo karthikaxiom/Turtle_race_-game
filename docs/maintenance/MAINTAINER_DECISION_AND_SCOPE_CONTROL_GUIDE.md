@@ -68,3 +68,6 @@ When a proposal touches input, trace the complete path from prompt to stored val
 
 ## Randomness boundary review
 When documenting random movement, separate fixed setup values from values selected during execution. Do not infer reproducibility or fairness from the presence of a random-number call alone. Record any seed or deterministic test arrangement only if it is actually implemented or used.
+
+## Loop and termination review
+Trace the loop condition, iteration order, finish comparison, state update, and remaining statements in the current pass. Explain whether later participants are still processed after a finish flag changes. Avoid simplifying this into an immediate break unless the source contains one.
