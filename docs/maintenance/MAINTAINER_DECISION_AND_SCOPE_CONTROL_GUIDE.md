@@ -74,3 +74,6 @@ Trace the loop condition, iteration order, finish comparison, state update, and 
 
 ## Output contract review
 Record the exact output branch and distinguish terminal text from graphical output. Check punctuation and dynamic values when exact wording matters. Do not describe a printed message as a dialog or imply that the application persists results when it only displays them.
+
+## Environment assumptions
+List prerequisites only when they are supported by imports, APIs, or reproducible setup evidence. Separate Python package availability from operating-system GUI support. A successful import does not establish that a graphical window can open in a headless environment.
