@@ -101,3 +101,6 @@ Distinguish terminal messages from graphical output and record the exact branch 
 
 ## Environment assumptions
 List prerequisites only when supported by imports, APIs, or reproducible setup evidence. Separate Python module availability from operating-system GUI support; successful imports do not establish that a graphical window can open.
+
+## Validation selection
+Choose checks that address the risk introduced by the change. A link check, source inspection, syntax check, and interactive GUI run provide different evidence. Do not treat one as a substitute for another.
