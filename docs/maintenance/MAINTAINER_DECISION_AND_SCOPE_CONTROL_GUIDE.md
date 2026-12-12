@@ -110,3 +110,6 @@ A manual check should state preconditions, action, expected observation, and cle
 
 ## Validation limitations
 Record unavailable GUI access, missing dependencies, untested platforms, and other constraints plainly. A skipped check is neither a pass nor a failure. Explain whether the limitation blocks confidence or only narrows the conclusion.
+
+## Review independence
+A reviewer should be able to understand the purpose, inspect changed paths, and repeat stated checks without undocumented private context. Provide commands and expected observations where useful, but do not include secrets or machine-specific credentials.
