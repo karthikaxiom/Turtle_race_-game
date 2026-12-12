@@ -122,3 +122,6 @@ Dated maintenance notes describe work at a point in time and do not automaticall
 
 ## Duplicate content prevention
 Before adding a checklist or explanation, search the index and nearby focused pages for an existing canonical treatment. Extend the best existing page when practical. If overlap remains, state which page owns the canonical explanation.
+
+## Source discrepancy handling
+When documentation pages disagree, inspect current source and identify the precise conflict. Correct the canonical page first, then dependent references. Do not resolve a discrepancy by selecting whichever wording sounds more plausible.
