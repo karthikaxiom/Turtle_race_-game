@@ -41,3 +41,6 @@ Prefer direct inspection of the current source for implementation facts, repeata
 
 ## Non-goal declaration
 List nearby work that is deliberately excluded, such as visual redesign, refactoring, dependency upgrades, or unrelated documentation cleanup. Non-goals protect the review from gradual expansion and help future maintainers understand why adjacent issues were left untouched. Revisit them only through an explicit scope decision.
+
+## Path impact inventory
+Before editing, enumerate the paths expected to change and explain why each is necessary. After editing, compare the actual path list with the planned list. Investigate unexpected files rather than assuming they are harmless. A concise inventory is especially valuable when a change spans overview pages and focused references.
