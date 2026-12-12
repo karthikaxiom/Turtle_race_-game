@@ -86,3 +86,6 @@ Separate independently reviewable concerns when doing so leaves each intermediat
 
 ## Risk estimation
 Consider probability and consequence as separate dimensions. A wording-only change can still create a misleading specification, while a source edit can affect startup or termination. Explain qualitative risk labels and state what remains uncertain.
+
+## Input boundary review
+For input-related work, trace the value from prompt through storage to later comparison. Distinguish cancellation, empty input, whitespace, case conversion, unsupported text, and accepted values. A prompt's wording does not prove that the program validates the response.
