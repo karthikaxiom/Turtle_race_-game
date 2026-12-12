@@ -50,3 +50,6 @@ For a narrow maintenance change, state which user-visible and internal behaviors
 
 ## Documentation accuracy review
 Check every changed statement against the current implementation. Preserve exact distinctions such as strict versus inclusive comparisons, evaluation order, case conversion, and whether a value is normalized or validated. Avoid turning an implementation description into a promise about all possible environments.
+
+## Terminology consistency
+Use the same names for source variables, runtime stages, and documented concepts across related pages. Preserve exact identifiers in code formatting. If a plain-language synonym is useful, introduce it once and avoid switching terms in a way that suggests two different mechanisms.
