@@ -116,3 +116,6 @@ A reviewer should be able to understand the purpose, inspect changed paths, and 
 
 ## Commit message discipline
 Use a concise subject that names the change type and purpose. Do not claim tests passed or behavior improved unless the change includes evidence for that claim. Keep the message consistent with the actual diff.
+
+## Historical record handling
+Dated maintenance notes describe work at a point in time and do not automatically remain current specifications. Link historical records as records; direct readers to canonical behavior pages and current source for present-day behavior.
