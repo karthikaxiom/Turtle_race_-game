@@ -81,30 +81,6 @@ List prerequisites only when they are supported by imports, APIs, or reproducibl
 ## Validation selection
 Choose checks that address the actual risk. Link checks to changed claims or paths, not to a generic list of tests. A documentation link check, source inspection, syntax check, and interactive GUI run provide different evidence and should not be treated as interchangeable.
 
-## Change decomposition
-Separate independently reviewable concerns when doing so leaves each intermediate state coherent. Keep dependent edits together when splitting them would create broken navigation or contradictory guidance. Describe the relationship between related changes so reviewers can follow the sequence.
-
-## Risk estimation
-Consider probability and consequence as separate dimensions. A wording-only change can still create a misleading specification, while a source edit can affect startup or termination. Explain qualitative risk labels and state what remains uncertain.
-
-## Input boundary review
-For input-related work, trace the value from prompt through storage to later comparison. Distinguish cancellation, empty input, whitespace, case conversion, unsupported text, and accepted values. A prompt's wording does not prove that the program validates the response.
-
-## Randomness boundary review
-Separate fixed setup values from values selected during execution. Do not infer reproducibility or fairness from a random-number call alone. Describe seeding or deterministic test arrangements only when they are actually implemented or used.
-
-## Loop and termination review
-Trace the loop condition, participant order, finish comparison, state update, and remaining statements in the current pass. Verify whether later participants are processed after the finish flag changes. Do not describe an immediate exit unless the source performs one.
-
-## Output contract review
-Distinguish terminal messages from graphical output and record the exact branch that selects each result. Do not imply that the program stores results or opens a dialog when it only prints text.
-
-## Environment assumptions
-List prerequisites only when supported by imports, APIs, or reproducible setup evidence. Separate Python module availability from operating-system GUI support; successful imports do not establish that a graphical window can open.
-
-## Validation selection
-Choose checks that address the risk introduced by the change. A link check, source inspection, syntax check, and interactive GUI run provide different evidence. Do not treat one as a substitute for another.
-
 ## Manual test design
 A manual check should state preconditions, action, expected observation, and cleanup. Include the boundary condition that makes the result meaningful. Avoid requiring a particular random outcome unless the test has a controlled way to produce it.
 
