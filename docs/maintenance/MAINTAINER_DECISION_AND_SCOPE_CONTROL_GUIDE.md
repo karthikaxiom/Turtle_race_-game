@@ -56,3 +56,6 @@ Use the same names for source variables, runtime stages, and documented concepts
 
 ## Navigation integrity
 For every new or changed documentation link, verify the target path, spelling, capitalization, and relative location. Check that the index describes the destination accurately. Avoid duplicate entries and avoid placing a focused page in a section whose heading implies a different topic.
+
+## Change decomposition
+Split independent concerns into separate changes when they can be reviewed and reverted independently. Keep tightly coupled edits together when separating them would leave documentation inconsistent. Explain the dependency between pieces rather than creating a sequence of opaque edits.
