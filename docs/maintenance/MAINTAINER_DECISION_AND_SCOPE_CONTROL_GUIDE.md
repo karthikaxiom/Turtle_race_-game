@@ -113,3 +113,6 @@ Record unavailable GUI access, missing dependencies, untested platforms, and oth
 
 ## Review independence
 A reviewer should be able to understand the purpose, inspect changed paths, and repeat stated checks without undocumented private context. Provide commands and expected observations where useful, but do not include secrets or machine-specific credentials.
+
+## Commit message discipline
+Use a concise subject that names the change type and purpose. Do not claim tests passed or behavior improved unless the change includes evidence for that claim. Keep the message consistent with the actual diff.
