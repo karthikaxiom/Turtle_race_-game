@@ -125,3 +125,6 @@ Before adding a checklist or explanation, search the index and nearby focused pa
 
 ## Source discrepancy handling
 When documentation pages disagree, inspect current source and identify the precise conflict. Correct the canonical page first, then dependent references. Do not resolve a discrepancy by selecting whichever wording sounds more plausible.
+
+## Review comments triage
+Classify feedback as correctness, scope, clarity, evidence, navigation, or preference. Address correctness and evidence concerns before stylistic preferences. If a material suggestion is not adopted, record a concise rationale.
