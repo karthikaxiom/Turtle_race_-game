@@ -83,3 +83,6 @@ Choose checks that address the actual risk. Link checks to changed claims or pat
 
 ## Change decomposition
 Separate independently reviewable concerns when doing so leaves each intermediate state coherent. Keep dependent edits together when splitting them would create broken navigation or contradictory guidance. Describe the relationship between related changes so reviewers can follow the sequence.
+
+## Risk estimation
+Consider probability and consequence as separate dimensions. A wording-only change can still create a misleading specification, while a source edit can affect startup or termination. Explain qualitative risk labels and state what remains uncertain.
