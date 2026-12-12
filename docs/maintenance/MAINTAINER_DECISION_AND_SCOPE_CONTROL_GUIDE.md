@@ -77,3 +77,6 @@ Record the exact output branch and distinguish terminal text from graphical outp
 
 ## Environment assumptions
 List prerequisites only when they are supported by imports, APIs, or reproducible setup evidence. Separate Python package availability from operating-system GUI support. A successful import does not establish that a graphical window can open in a headless environment.
+
+## Validation selection
+Choose checks that address the actual risk. Link checks to changed claims or paths, not to a generic list of tests. A documentation link check, source inspection, syntax check, and interactive GUI run provide different evidence and should not be treated as interchangeable.
