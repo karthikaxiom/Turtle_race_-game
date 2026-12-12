@@ -59,3 +59,6 @@ For every new or changed documentation link, verify the target path, spelling, c
 
 ## Change decomposition
 Split independent concerns into separate changes when they can be reviewed and reverted independently. Keep tightly coupled edits together when separating them would leave documentation inconsistent. Explain the dependency between pieces rather than creating a sequence of opaque edits.
+
+## Risk estimation
+Assess likelihood and consequence separately. A tiny wording change may have low runtime risk but still create a misleading specification; a source change may affect startup or termination. Use qualitative labels only when accompanied by a short rationale and known uncertainty.
