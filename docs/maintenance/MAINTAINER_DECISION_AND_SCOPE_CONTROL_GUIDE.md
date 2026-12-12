@@ -62,3 +62,6 @@ Split independent concerns into separate changes when they can be reviewed and r
 
 ## Risk estimation
 Assess likelihood and consequence separately. A tiny wording change may have low runtime risk but still create a misleading specification; a source change may affect startup or termination. Use qualitative labels only when accompanied by a short rationale and known uncertainty.
+
+## Input boundary review
+When a proposal touches input, trace the complete path from prompt to stored value to later comparison. Distinguish cancellation, empty input, whitespace, case, unsupported text, and valid values. Do not claim validation exists merely because a prompt suggests a restricted set.
