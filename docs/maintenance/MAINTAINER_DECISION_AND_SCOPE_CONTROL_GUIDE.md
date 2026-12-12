@@ -107,3 +107,6 @@ Choose checks that address the risk introduced by the change. A link check, sour
 
 ## Manual test design
 A manual check should state preconditions, action, expected observation, and cleanup. Include the boundary condition that makes the result meaningful. Avoid requiring a particular random outcome unless the test has a controlled way to produce it.
+
+## Validation limitations
+Record unavailable GUI access, missing dependencies, untested platforms, and other constraints plainly. A skipped check is neither a pass nor a failure. Explain whether the limitation blocks confidence or only narrows the conclusion.
