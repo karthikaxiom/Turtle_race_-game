@@ -98,3 +98,6 @@ Trace the loop condition, participant order, finish comparison, state update, an
 
 ## Output contract review
 Distinguish terminal messages from graphical output and record the exact branch that selects each result. Do not imply that the program stores results or opens a dialog when it only prints text.
+
+## Environment assumptions
+List prerequisites only when supported by imports, APIs, or reproducible setup evidence. Separate Python module availability from operating-system GUI support; successful imports do not establish that a graphical window can open.
