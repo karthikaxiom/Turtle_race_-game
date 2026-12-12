@@ -80,3 +80,6 @@ List prerequisites only when they are supported by imports, APIs, or reproducibl
 
 ## Validation selection
 Choose checks that address the actual risk. Link checks to changed claims or paths, not to a generic list of tests. A documentation link check, source inspection, syntax check, and interactive GUI run provide different evidence and should not be treated as interchangeable.
+
+## Change decomposition
+Separate independently reviewable concerns when doing so leaves each intermediate state coherent. Keep dependent edits together when splitting them would create broken navigation or contradictory guidance. Describe the relationship between related changes so reviewers can follow the sequence.
