@@ -47,3 +47,6 @@ Before editing, enumerate the paths expected to change and explain why each is n
 
 ## Behavior preservation statement
 For a narrow maintenance change, state which user-visible and internal behaviors should remain the same. For this race program, relevant surfaces may include startup input, turtle setup, lane order, movement loop, finish detection, result text, and window shutdown. Verify only claims supported by source or an actual run.
+
+## Documentation accuracy review
+Check every changed statement against the current implementation. Preserve exact distinctions such as strict versus inclusive comparisons, evaluation order, case conversion, and whether a value is normalized or validated. Avoid turning an implementation description into a promise about all possible environments.
