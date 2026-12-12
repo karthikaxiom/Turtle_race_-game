@@ -44,3 +44,6 @@ List nearby work that is deliberately excluded, such as visual redesign, refacto
 
 ## Path impact inventory
 Before editing, enumerate the paths expected to change and explain why each is necessary. After editing, compare the actual path list with the planned list. Investigate unexpected files rather than assuming they are harmless. A concise inventory is especially valuable when a change spans overview pages and focused references.
+
+## Behavior preservation statement
+For a narrow maintenance change, state which user-visible and internal behaviors should remain the same. For this race program, relevant surfaces may include startup input, turtle setup, lane order, movement loop, finish detection, result text, and window shutdown. Verify only claims supported by source or an actual run.
