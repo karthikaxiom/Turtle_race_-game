@@ -65,3 +65,6 @@ Assess likelihood and consequence separately. A tiny wording change may have low
 
 ## Input boundary review
 When a proposal touches input, trace the complete path from prompt to stored value to later comparison. Distinguish cancellation, empty input, whitespace, case, unsupported text, and valid values. Do not claim validation exists merely because a prompt suggests a restricted set.
+
+## Randomness boundary review
+When documenting random movement, separate fixed setup values from values selected during execution. Do not infer reproducibility or fairness from the presence of a random-number call alone. Record any seed or deterministic test arrangement only if it is actually implemented or used.
