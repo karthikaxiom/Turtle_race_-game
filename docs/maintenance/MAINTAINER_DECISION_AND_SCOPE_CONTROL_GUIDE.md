@@ -131,3 +131,6 @@ Classify feedback as correctness, scope, clarity, evidence, navigation, or prefe
 
 ## Approval boundary
 Reviewer acknowledgement is not the same as a runtime test, release approval, or user acceptance. Record each decision separately when required. Do not infer approval from silence or from the existence of a commit.
+
+## Reversal planning
+For changes that may be difficult to unwind, identify a safe revert path before implementation. Keep documentation-only work isolated from source changes where possible. A revert should restore consistency and preserve valid navigation.
