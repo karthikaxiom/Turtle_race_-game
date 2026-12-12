@@ -137,3 +137,6 @@ For changes that may be difficult to unwind, identify a safe revert path before 
 
 ## Release note relevance
 Include a maintenance change in release communication when it affects user-visible behavior, supported setup, or a meaningful maintainer workflow. Purely editorial refinements may belong only in repository history; do not inflate them into product features.
+
+## Accessibility of guidance
+Use direct language, descriptive headings, and text labels rather than relying on color or visual position alone. Preserve exact code identifiers while explaining concepts in language that does not assume deep familiarity with the implementation.
