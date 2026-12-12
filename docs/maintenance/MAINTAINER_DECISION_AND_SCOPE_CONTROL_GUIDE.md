@@ -128,3 +128,6 @@ When documentation pages disagree, inspect current source and identify the preci
 
 ## Review comments triage
 Classify feedback as correctness, scope, clarity, evidence, navigation, or preference. Address correctness and evidence concerns before stylistic preferences. If a material suggestion is not adopted, record a concise rationale.
+
+## Approval boundary
+Reviewer acknowledgement is not the same as a runtime test, release approval, or user acceptance. Record each decision separately when required. Do not infer approval from silence or from the existence of a commit.
