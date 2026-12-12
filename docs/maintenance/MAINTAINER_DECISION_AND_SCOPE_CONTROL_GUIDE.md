@@ -35,3 +35,6 @@ Apply this guide alongside the repository contribution guidance and the focused 
 
 ## Problem statement quality
 A useful problem statement names the observable difficulty, the affected audience or workflow, and the condition under which it occurs. Avoid prescribing a solution before confirming the problem. Separate a reproducible symptom from an assumption about its cause. If the report is vague, record what is known and what evidence would make it actionable.
+
+## Evidence hierarchy
+Prefer direct inspection of the current source for implementation facts, repeatable local observation for runtime behavior, and repository history for change context. A prior guide is not proof that behavior remains unchanged. Label user reports, inferred explanations, and verified observations distinctly so reviewers can judge confidence.
