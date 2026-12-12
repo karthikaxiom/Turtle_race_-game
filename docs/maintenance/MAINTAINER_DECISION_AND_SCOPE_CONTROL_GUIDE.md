@@ -92,3 +92,6 @@ For input-related work, trace the value from prompt through storage to later com
 
 ## Randomness boundary review
 Separate fixed setup values from values selected during execution. Do not infer reproducibility or fairness from a random-number call alone. Describe seeding or deterministic test arrangements only when they are actually implemented or used.
+
+## Loop and termination review
+Trace the loop condition, participant order, finish comparison, state update, and remaining statements in the current pass. Verify whether later participants are processed after the finish flag changes. Do not describe an immediate exit unless the source performs one.
