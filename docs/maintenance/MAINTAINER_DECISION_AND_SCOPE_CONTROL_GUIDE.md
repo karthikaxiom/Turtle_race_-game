@@ -119,3 +119,6 @@ Use a concise subject that names the change type and purpose. Do not claim tests
 
 ## Historical record handling
 Dated maintenance notes describe work at a point in time and do not automatically remain current specifications. Link historical records as records; direct readers to canonical behavior pages and current source for present-day behavior.
+
+## Duplicate content prevention
+Before adding a checklist or explanation, search the index and nearby focused pages for an existing canonical treatment. Extend the best existing page when practical. If overlap remains, state which page owns the canonical explanation.
