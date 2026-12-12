@@ -32,3 +32,6 @@ A proposal may be accepted as scoped, split into separate work, deferred pending
 
 ## Safe use
 Apply this guide alongside the repository contribution guidance and the focused behavior pages. If a checklist conflicts with current source, current source wins and the discrepancy should be corrected in documentation.
+
+## Problem statement quality
+A useful problem statement names the observable difficulty, the affected audience or workflow, and the condition under which it occurs. Avoid prescribing a solution before confirming the problem. Separate a reproducible symptom from an assumption about its cause. If the report is vague, record what is known and what evidence would make it actionable.
