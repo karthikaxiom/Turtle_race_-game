@@ -81,3 +81,6 @@ When the comparison is equal, the program prints the winning message. The messag
 
 ## Losing-guess branch
 When the comparison is unequal, the program prints the losing message and identifies the winning color. An unsupported non-empty guess can reach this branch because truthiness controls loop entry while equality controls the result.
+
+## Output observation
+The result is emitted through print. A reviewer should inspect the terminal or process output stream when verifying this behavior. A visible graphics window alone does not prove that the printed result was observed.
