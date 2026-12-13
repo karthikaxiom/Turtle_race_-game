@@ -126,3 +126,6 @@ A turtle object's position is program state exposed through its API; the rendere
 
 ## Evidence mapping
 For each documented transition, identify the source statement, the condition or trigger, the resulting value or side effect, and an observation method. This creates a direct path from implementation to review evidence without claiming that an unperformed runtime test passed.
+
+## Model maintenance
+If the source changes, revisit every state and transition affected by the edit. Update this model only where it remains useful, and prefer precise corrections over preserving obsolete descriptions for historical consistency.
