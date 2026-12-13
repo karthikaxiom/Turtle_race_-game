@@ -90,3 +90,6 @@ Each movement statement obtains an integer from random.randint(0, 10) and passes
 
 ## Movement side effect
 The forward call changes the turtle object's position according to the movement amount and its current heading. The program does not explicitly change heading during the race. The resulting x-coordinate is considered by a later finish check.
+
+## Randomness scope
+Randomness is applied at each participant movement statement, rather than once to choose a winner. A race outcome emerges from repeated movement updates and the order in which positions are checked.
