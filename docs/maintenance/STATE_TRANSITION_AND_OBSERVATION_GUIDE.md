@@ -27,3 +27,6 @@ After the dialog returns, the program has a value in user_bet. The value may be 
 
 ## Participant-construction state
 The creation loop builds one turtle object per configured index and appends each object to the collection. The collection becomes the ordered set traversed by the race loop. Object creation and race movement are distinct phases.
+
+## Participant identity
+Each turtle's configured color is assigned from the color list at the same index used for its vertical lane. The object's position and pen color are later observable through turtle methods. Do not infer a participant's identity from screen position alone if the configuration changes.
