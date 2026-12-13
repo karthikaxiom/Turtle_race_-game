@@ -60,3 +60,6 @@ For each visited turtle, the finish condition is evaluated before that turtle's 
 
 ## Finish-condition trigger
 The condition uses a strict greater-than comparison against 370. Equality does not satisfy the condition. Documentation and test scenarios should preserve this boundary exactly rather than paraphrasing it as reaching or touching the finish line.
+
+## Finish-detected transition
+When the condition is true, the program assigns false to race_on and reads the current turtle's pen color into winning_color. Both assignments occur inside the participant traversal. The flag change affects the next outer-loop condition, not an automatic interruption of the current for loop.
