@@ -69,3 +69,6 @@ After finish handling, execution continues to the movement statement for the sam
 
 ## Later-participant processing
 The for loop continues with any remaining objects in the current collection pass after race_on becomes false. Each remaining object still reaches its finish check and movement statement during that pass. Do not claim that the first detected finish immediately freezes every participant.
+
+## Winner-value provenance
+winning_color is assigned from the pen color of the turtle whose position satisfied the finish condition. The value is therefore tied to the object currently being visited when the condition is true. It is not selected by comparing all final positions after the loop.
