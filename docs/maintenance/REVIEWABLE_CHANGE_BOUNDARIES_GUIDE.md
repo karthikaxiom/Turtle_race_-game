@@ -37,3 +37,7 @@ Trace the relevant inputs, state, control flow, outputs, and shutdown effects. U
 ## 8. Identify invariants
 
 List the properties that should remain true throughout the change. Examples include participant ordering, input interpretation, finish-condition semantics, and the documented boundary between setup and execution. Confirm each invariant from source.
+
+## 9. Mark uncertain assumptions
+
+Label anything not established by the target revision as an assumption. Assign a way to resolve it or exclude it from the claim. Do not turn an untested expectation into a documented fact.
