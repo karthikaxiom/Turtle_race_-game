@@ -21,3 +21,6 @@ The color sequence and vertical-position sequence are parallel configuration lis
 
 ## Input-wait state
 The text-input call is an interaction boundary: execution waits for the dialog result before constructing the turtle collection. The value returned by that call becomes the program's stored guess. The prompt text describes the requested input but does not itself enforce a valid color.
+
+## Input-result state
+After the dialog returns, the program has a value in user_bet. The value may be truthy or falsey, and later behavior depends on that distinction. Do not collapse cancellation, empty text, or a non-empty guess into one generic input outcome.
