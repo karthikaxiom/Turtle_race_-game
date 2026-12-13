@@ -111,3 +111,6 @@ A non-empty unsupported value is truthy and therefore enables the race loop. The
 
 ## Case-variation scenario
 Because the guess is lowercased at comparison, uppercase letters in an otherwise matching guess do not prevent equality. No equivalent whitespace trimming is performed, so leading or trailing spaces remain significant.
+
+## Same-pass edge case
+If a participant meets the finish condition, the flag changes but the current for loop continues. If another participant also meets the finish condition later in that same pass, the source can assign winning_color again. Avoid assuming the first qualifying object is the only possible assignment in the pass.
