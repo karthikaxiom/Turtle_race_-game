@@ -33,3 +33,7 @@ Describe what a user or maintainer should observe independently of the code or w
 ## 7. Map the behavior surface
 
 Trace the relevant inputs, state, control flow, outputs, and shutdown effects. Use the maintained lifecycle and focused behavior pages as navigation, then verify the actual statements in the target source.
+
+## 8. Identify invariants
+
+List the properties that should remain true throughout the change. Examples include participant ordering, input interpretation, finish-condition semantics, and the documented boundary between setup and execution. Confirm each invariant from source.
