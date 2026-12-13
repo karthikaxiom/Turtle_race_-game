@@ -29,3 +29,7 @@ Record what must not change: unrelated modules, public interfaces, runtime behav
 ## 6. Separate outcome from implementation
 
 Describe what a user or maintainer should observe independently of the code or wording chosen to achieve it. This prevents a preferred implementation from being mistaken for the requirement itself.
+
+## 7. Map the behavior surface
+
+Trace the relevant inputs, state, control flow, outputs, and shutdown effects. Use the maintained lifecycle and focused behavior pages as navigation, then verify the actual statements in the target source.
