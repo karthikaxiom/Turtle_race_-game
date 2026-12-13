@@ -42,3 +42,6 @@ The race_on value is derived from the truthiness of user_bet. This is a stored c
 
 ## Race-enabled transition
 When the input result is truthy, the while condition permits entry into the race loop. This transition is controlled by the stored flag. It should not be described as a separate start button or confirmation action.
+
+## Race-skipped transition
+When the input result is falsey, the while condition is false and the movement loop is skipped. The subsequent screen shutdown call remains in the execution path. Distinguish a skipped race from a program that exits before completing setup.
