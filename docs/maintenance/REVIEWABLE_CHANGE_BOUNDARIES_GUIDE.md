@@ -21,3 +21,7 @@ Inspect the relevant source, documentation, and repository guidance before editi
 ## 4. Define the in-scope files
 
 List the files that are allowed to change and explain each file's role. A file should not be included merely because it is nearby or convenient. Keep generated, unrelated, and user-specific files outside the boundary.
+
+## 5. Name explicit exclusions
+
+Record what must not change: unrelated modules, public interfaces, runtime behavior, configuration, or protected files. Explicit exclusions make accidental scope expansion visible during review.
