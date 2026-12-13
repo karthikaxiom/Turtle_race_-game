@@ -129,3 +129,7 @@ Stop when the request is satisfied, the agreed scope is complete, or a material 
 ## 31. Conduct a final scope audit
 
 Compare the final changed-file list with the approved boundary. Explain every addition or omission. Confirm protected files remain unchanged when that is part of the task constraint.
+
+## 32. Conduct a final evidence audit
+
+Re-run or re-check the selected verification steps after the last edit. Ensure the evidence refers to the final revision and that no later change invalidated an earlier observation.
