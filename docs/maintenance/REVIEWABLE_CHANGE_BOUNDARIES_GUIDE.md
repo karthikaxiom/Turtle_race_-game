@@ -9,3 +9,7 @@ Use this guide for maintenance proposals, documentation updates, defect investig
 ## 1. State the requested outcome
 
 Rewrite the request as one observable outcome. Separate the desired result from a proposed implementation so that review can consider alternatives without losing the original need. If the outcome cannot be stated clearly, pause and clarify before changing files.
+
+## 2. Identify the target revision
+
+Record the branch and commit SHA being reviewed. A branch name can move; the SHA identifies the exact source snapshot. Recheck the target if another contributor may have updated the branch during the work.
