@@ -129,3 +129,6 @@ For each documented transition, identify the source statement, the condition or 
 
 ## Model maintenance
 If the source changes, revisit every state and transition affected by the edit. Update this model only where it remains useful, and prefer precise corrections over preserving obsolete descriptions for historical consistency.
+
+## Transition review worksheet
+For a focused review, write one row or short note per important transition: starting condition, triggering statement, changed value or object property, next control-flow location, and available observation. Mark source-derived facts separately from values that require a live run. This compact record helps reviewers detect missing steps without repeating the full program description.
