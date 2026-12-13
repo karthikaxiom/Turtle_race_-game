@@ -63,3 +63,6 @@ The condition uses a strict greater-than comparison against 370. Equality does n
 
 ## Finish-detected transition
 When the condition is true, the program assigns false to race_on and reads the current turtle's pen color into winning_color. Both assignments occur inside the participant traversal. The flag change affects the next outer-loop condition, not an automatic interruption of the current for loop.
+
+## Current-pass continuation
+After finish handling, execution continues to the movement statement for the same turtle. The source contains no break or return at that point. This ordering is important when interpreting the final position and the evidence visible after a winner is detected.
