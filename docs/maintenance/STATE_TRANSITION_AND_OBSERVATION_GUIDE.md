@@ -57,3 +57,6 @@ The finish check reads the current x-coordinate of the turtle being visited. It 
 
 ## Pre-movement evaluation
 For each visited turtle, the finish condition is evaluated before that turtle's forward movement statement. A position that crosses the threshold during the current movement is therefore observed by a later check, not by the check that preceded that movement.
+
+## Finish-condition trigger
+The condition uses a strict greater-than comparison against 370. Equality does not satisfy the condition. Documentation and test scenarios should preserve this boundary exactly rather than paraphrasing it as reaching or touching the finish line.
