@@ -125,3 +125,7 @@ Each commit should represent a meaningful, reviewable step. Avoid empty commits,
 ## 30. Use a stop condition
 
 Stop when the request is satisfied, the agreed scope is complete, or a material uncertainty blocks safe verification. Do not continue expanding the task simply because additional edits are possible.
+
+## 31. Conduct a final scope audit
+
+Compare the final changed-file list with the approved boundary. Explain every addition or omission. Confirm protected files remain unchanged when that is part of the task constraint.
