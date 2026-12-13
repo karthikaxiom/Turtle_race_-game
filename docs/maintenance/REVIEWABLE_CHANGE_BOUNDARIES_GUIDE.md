@@ -121,3 +121,7 @@ Do not commit tokens, credentials, personal data, private client details, or mac
 ## 29. Keep commits coherent
 
 Each commit should represent a meaningful, reviewable step. Avoid empty commits, cosmetic churn, and repeated fragments whose only purpose is to inflate activity. A commit history is part of the evidence trail.
+
+## 30. Use a stop condition
+
+Stop when the request is satisfied, the agreed scope is complete, or a material uncertainty blocks safe verification. Do not continue expanding the task simply because additional edits are possible.
