@@ -141,3 +141,7 @@ Summarize the outcome, changed files, preserved invariants, verification perform
 ## 34. Record the disposition
 
 Use a clear disposition such as accepted, needs revision, blocked, or deferred, with a reason. A disposition records the current decision; it does not substitute for approval required by repository policy.
+
+## 35. Close the maintenance loop
+
+After acceptance, ensure the index and related guidance remain accurate, capture unresolved follow-up separately, and leave the repository in a state another maintainer can understand without relying on private conversation context.
