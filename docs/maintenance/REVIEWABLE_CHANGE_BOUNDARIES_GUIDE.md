@@ -85,3 +85,7 @@ Check prompts, labels, messages, and documentation for clarity and consistency. 
 ## 20. Check navigation impact
 
 When adding or moving a documentation page, update its canonical index once and verify relative links. Avoid creating competing pages that describe the same behavior without a clear ownership distinction.
+
+## 21. Avoid unrelated cleanup
+
+Do not combine formatting, renaming, refactoring, or broad restructuring with a focused maintenance task unless each is necessary and independently justified. Separate unrelated work so reviewers can accept or reject it cleanly.
