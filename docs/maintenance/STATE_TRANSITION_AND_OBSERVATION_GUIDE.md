@@ -66,3 +66,6 @@ When the condition is true, the program assigns false to race_on and reads the c
 
 ## Current-pass continuation
 After finish handling, execution continues to the movement statement for the same turtle. The source contains no break or return at that point. This ordering is important when interpreting the final position and the evidence visible after a winner is detected.
+
+## Later-participant processing
+The for loop continues with any remaining objects in the current collection pass after race_on becomes false. Each remaining object still reaches its finish check and movement statement during that pass. Do not claim that the first detected finish immediately freezes every participant.
