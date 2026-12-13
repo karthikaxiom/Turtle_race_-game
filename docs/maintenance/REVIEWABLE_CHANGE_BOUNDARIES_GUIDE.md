@@ -81,3 +81,7 @@ If behavior uses randomness, distinguish fixed setup from variable outcomes. Do 
 ## 19. Review user-facing wording
 
 Check prompts, labels, messages, and documentation for clarity and consistency. Wording should describe actual behavior and should not imply unsupported capabilities, guarantees, or error recovery.
+
+## 20. Check navigation impact
+
+When adding or moving a documentation page, update its canonical index once and verify relative links. Avoid creating competing pages that describe the same behavior without a clear ownership distinction.
