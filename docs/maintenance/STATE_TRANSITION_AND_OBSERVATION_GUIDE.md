@@ -30,3 +30,6 @@ The creation loop builds one turtle object per configured index and appends each
 
 ## Participant identity
 Each turtle's configured color is assigned from the color list at the same index used for its vertical lane. The object's position and pen color are later observable through turtle methods. Do not infer a participant's identity from screen position alone if the configuration changes.
+
+## Initial placement state
+Each newly created turtle is lifted from drawing, placed at the configured left-side x-coordinate and its indexed y-coordinate, and then appended. These operations define the intended starting layout before the race loop begins.
