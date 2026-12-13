@@ -117,3 +117,6 @@ If a participant meets the finish condition, the flag changes but the current fo
 
 ## Outer-loop exit transition
 After the for loop finishes, control returns to the while condition. Since race_on was set false when a finish condition was encountered, the next condition check prevents another outer iteration. This explains the boundary between current-pass continuation and loop termination.
+
+## Shutdown transition
+After the race loop ends or is skipped, execution reaches screen.exitonclick(). The call waits for a click to close the graphics window. This is a separate shutdown interaction, not part of winner selection.
