@@ -24,3 +24,6 @@ The text-input call is an interaction boundary: execution waits for the dialog r
 
 ## Input-result state
 After the dialog returns, the program has a value in user_bet. The value may be truthy or falsey, and later behavior depends on that distinction. Do not collapse cancellation, empty text, or a non-empty guess into one generic input outcome.
+
+## Participant-construction state
+The creation loop builds one turtle object per configured index and appends each object to the collection. The collection becomes the ordered set traversed by the race loop. Object creation and race movement are distinct phases.
