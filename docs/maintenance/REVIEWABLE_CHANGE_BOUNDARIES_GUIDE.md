@@ -113,3 +113,7 @@ Check that descriptions, examples, and links match the target revision. Where be
 ## 27. Review compatibility deliberately
 
 Consider whether the change affects supported Python versions, operating systems, graphical environments, dependencies, or user workflows. Claim compatibility only for environments that have evidence.
+
+## 28. Protect sensitive information
+
+Do not commit tokens, credentials, personal data, private client details, or machine-specific secrets. Replace sensitive examples with neutral placeholders and inspect the complete diff before publishing.
