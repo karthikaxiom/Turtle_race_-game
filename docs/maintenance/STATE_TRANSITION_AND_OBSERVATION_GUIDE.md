@@ -54,3 +54,6 @@ Within an outer iteration, the for loop visits turtle objects in their collectio
 
 ## Position observation
 The finish check reads the current x-coordinate of the turtle being visited. It compares that value with the configured finish threshold. This is a point-in-time check; it does not continuously monitor every turtle between statements.
+
+## Pre-movement evaluation
+For each visited turtle, the finish condition is evaluated before that turtle's forward movement statement. A position that crosses the threshold during the current movement is therefore observed by a later check, not by the check that preceded that movement.
