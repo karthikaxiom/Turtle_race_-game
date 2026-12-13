@@ -53,3 +53,7 @@ Write criteria that can be answered with evidence: what action is taken, what re
 ## 12. Choose proportionate verification
 
 Select checks that match the changed surface. Documentation-only work needs link, wording, and source-consistency review; runtime changes may need focused manual or automated checks. Never imply that an unrun check passed.
+
+## 13. Record the environment
+
+For runtime observations, capture relevant Python version, operating system, graphical session, and dependency context. Include only details that affect reproducibility; omit personal paths, credentials, and unrelated machine data.
