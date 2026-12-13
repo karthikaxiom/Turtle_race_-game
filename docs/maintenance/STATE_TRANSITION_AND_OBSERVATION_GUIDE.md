@@ -99,3 +99,6 @@ A screenshot or coordinate sample records only the state at the moment it is tak
 
 ## Threshold boundary scenario
 A useful boundary review distinguishes x-coordinate values below 370, exactly 370, and greater than 370. Only the last satisfies the current condition. These cases can be reasoned about from the source even when a live random race is not controllable.
+
+## Empty-input scenario
+An empty string is falsey, so race_on is initialized false and the race loop is skipped. The program proceeds to the final screen click wait. Record this as a no-race path, not as a color mismatch.
