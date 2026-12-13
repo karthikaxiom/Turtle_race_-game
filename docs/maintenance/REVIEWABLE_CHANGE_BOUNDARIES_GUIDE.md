@@ -13,3 +13,7 @@ Rewrite the request as one observable outcome. Separate the desired result from 
 ## 2. Identify the target revision
 
 Record the branch and commit SHA being reviewed. A branch name can move; the SHA identifies the exact source snapshot. Recheck the target if another contributor may have updated the branch during the work.
+
+## 3. Establish the baseline
+
+Inspect the relevant source, documentation, and repository guidance before editing. Record only facts needed to understand the proposal, and distinguish direct source facts from assumptions or prior observations.
