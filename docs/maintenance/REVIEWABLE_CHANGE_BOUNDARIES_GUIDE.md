@@ -117,3 +117,7 @@ Consider whether the change affects supported Python versions, operating systems
 ## 28. Protect sensitive information
 
 Do not commit tokens, credentials, personal data, private client details, or machine-specific secrets. Replace sensitive examples with neutral placeholders and inspect the complete diff before publishing.
+
+## 29. Keep commits coherent
+
+Each commit should represent a meaningful, reviewable step. Avoid empty commits, cosmetic churn, and repeated fragments whose only purpose is to inflate activity. A commit history is part of the evidence trail.
