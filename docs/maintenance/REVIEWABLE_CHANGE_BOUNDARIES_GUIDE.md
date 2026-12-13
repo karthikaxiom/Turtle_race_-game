@@ -25,3 +25,7 @@ List the files that are allowed to change and explain each file's role. A file s
 ## 5. Name explicit exclusions
 
 Record what must not change: unrelated modules, public interfaces, runtime behavior, configuration, or protected files. Explicit exclusions make accidental scope expansion visible during review.
+
+## 6. Separate outcome from implementation
+
+Describe what a user or maintainer should observe independently of the code or wording chosen to achieve it. This prevents a preferred implementation from being mistaken for the requirement itself.
