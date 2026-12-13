@@ -123,3 +123,6 @@ After the race loop ends or is skipped, execution reaches screen.exitonclick(). 
 
 ## State versus rendering
 A turtle object's position is program state exposed through its API; the rendered window is a visual representation of that state. Rendering delay or display differences should not be confused with the ordering of Python statements.
+
+## Evidence mapping
+For each documented transition, identify the source statement, the condition or trigger, the resulting value or side effect, and an observation method. This creates a direct path from implementation to review evidence without claiming that an unperformed runtime test passed.
