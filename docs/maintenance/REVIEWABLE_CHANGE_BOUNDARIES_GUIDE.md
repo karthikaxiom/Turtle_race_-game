@@ -109,3 +109,7 @@ State what could not be checked and why. A limitation is not a pass or a failure
 ## 26. Verify documentation against source
 
 Check that descriptions, examples, and links match the target revision. Where behavior is ambiguous, prefer a qualified statement or point to the authoritative source rather than guessing.
+
+## 27. Review compatibility deliberately
+
+Consider whether the change affects supported Python versions, operating systems, graphical environments, dependencies, or user workflows. Claim compatibility only for environments that have evidence.
