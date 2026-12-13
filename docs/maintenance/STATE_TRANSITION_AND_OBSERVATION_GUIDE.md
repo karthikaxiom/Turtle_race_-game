@@ -102,3 +102,6 @@ A useful boundary review distinguishes x-coordinate values below 370, exactly 37
 
 ## Empty-input scenario
 An empty string is falsey, so race_on is initialized false and the race loop is skipped. The program proceeds to the final screen click wait. Record this as a no-race path, not as a color mismatch.
+
+## Cancellation scenario
+If the graphics library returns a falsey value for cancellation, the same falsey control path applies. The exact dialog behavior may vary by environment, so distinguish the source-level truthiness consequence from an observed platform-specific dialog result.
