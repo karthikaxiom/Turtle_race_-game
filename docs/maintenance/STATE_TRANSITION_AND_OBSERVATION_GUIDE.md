@@ -84,3 +84,6 @@ When the comparison is unequal, the program prints the losing message and identi
 
 ## Output observation
 The result is emitted through print. A reviewer should inspect the terminal or process output stream when verifying this behavior. A visible graphics window alone does not prove that the printed result was observed.
+
+## Random-step transition
+Each movement statement obtains an integer from random.randint(0, 10) and passes it to forward. The movement amount can therefore vary between calls, including a zero-length step. Do not document a fixed speed or deterministic finish order.
