@@ -105,3 +105,7 @@ Record each defect with a concise symptom, reproduction conditions, expected res
 ## 25. Document limitations honestly
 
 State what could not be checked and why. A limitation is not a pass or a failure; it is context that helps the next reviewer understand the confidence and remaining work.
+
+## 26. Verify documentation against source
+
+Check that descriptions, examples, and links match the target revision. Where behavior is ambiguous, prefer a qualified statement or point to the authoritative source rather than guessing.
