@@ -36,3 +36,6 @@ Each newly created turtle is lifted from drawing, placed at the configured left-
 
 ## Collection-complete state
 The setup loop ends after all configured participant objects have been appended. At this point, the program has a complete collection but has not necessarily entered a moving race; the next control decision determines whether the loop will execute.
+
+## Race-control initialization
+The race_on value is derived from the truthiness of user_bet. This is a stored control flag, not a validation result. A truthy string enables the loop even if its contents do not match any configured color.
