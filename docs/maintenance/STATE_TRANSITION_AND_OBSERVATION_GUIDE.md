@@ -1,0 +1,14 @@
+# State Transition and Observation Guide
+
+## Purpose
+This guide describes a source-led way to reason about how the turtle race program moves from one execution state to another and what an observer can actually see at each point. It complements the lifecycle overview: the emphasis here is on state, transition triggers, ordering, and observable evidence rather than a second line-by-line walkthrough.
+
+## Scope and reading approach
+The current `main.py` remains authoritative. This guide models the behavior visible in that file and does not propose new runtime features. Read each state description as a review aid, then confirm the relevant statements against the current source before relying on them. Distinguish a state that is explicitly stored from a condition inferred from the program's current values.
+
+## State vocabulary
+Use **state** for the values and objects that exist at a point in execution, **transition** for a change from one state to another, **trigger** for the condition or statement that causes the transition, and **observation** for evidence available to a user or reviewer. Avoid describing an inferred state as if it were a separately implemented variable.
+
+## State model boundary
+The program has setup values, a user-input result, a collection of turtle objects, a race-control flag, per-turtle positions, and a winning-color value assigned when the finish condition is encountered. Some are explicit variables; others are properties of objects or control flow. This distinction matters when documenting what can be inspected directly.
+
