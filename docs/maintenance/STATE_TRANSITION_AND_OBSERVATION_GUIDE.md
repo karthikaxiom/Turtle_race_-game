@@ -12,3 +12,6 @@ Use **state** for the values and objects that exist at a point in execution, **t
 ## State model boundary
 The program has setup values, a user-input result, a collection of turtle objects, a race-control flag, per-turtle positions, and a winning-color value assigned when the finish condition is encountered. Some are explicit variables; others are properties of objects or control flow. This distinction matters when documenting what can be inspected directly.
 
+
+## Startup state
+Execution begins with the imported modules and screen setup statements. The screen dimensions and title are configuration values passed to the graphics library; they are not evidence that the race has started. A reviewer should keep successful setup, visible window creation, and race progression as separate observations.
