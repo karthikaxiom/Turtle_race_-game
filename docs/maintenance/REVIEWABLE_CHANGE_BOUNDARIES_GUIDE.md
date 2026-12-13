@@ -137,3 +137,7 @@ Re-run or re-check the selected verification steps after the last edit. Ensure t
 ## 33. Prepare the reviewer summary
 
 Summarize the outcome, changed files, preserved invariants, verification performed, limitations, and any follow-up. Keep facts and recommendations separate so the reviewer can assess the result quickly.
+
+## 34. Record the disposition
+
+Use a clear disposition such as accepted, needs revision, blocked, or deferred, with a reason. A disposition records the current decision; it does not substitute for approval required by repository policy.
