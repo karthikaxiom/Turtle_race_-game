@@ -45,3 +45,6 @@ When the input result is truthy, the while condition permits entry into the race
 
 ## Race-skipped transition
 When the input result is falsey, the while condition is false and the movement loop is skipped. The subsequent screen shutdown call remains in the execution path. Distinguish a skipped race from a program that exits before completing setup.
+
+## Outer-loop state
+The while loop repeats while race_on remains truthy. The loop condition is evaluated at the boundary of each outer iteration, not before every statement inside the participant traversal. This distinction is central to understanding finish handling.
