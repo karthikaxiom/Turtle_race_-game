@@ -132,3 +132,6 @@ If the source changes, revisit every state and transition affected by the edit. 
 
 ## Transition review worksheet
 For a focused review, write one row or short note per important transition: starting condition, triggering statement, changed value or object property, next control-flow location, and available observation. Mark source-derived facts separately from values that require a live run. This compact record helps reviewers detect missing steps without repeating the full program description.
+
+## Change impact tracing
+When a source edit changes a variable, condition, collection operation, or statement order, trace its effect forward to later reads and outward to user-visible observations. Revisit only the affected parts of this model, but check dependent transitions such as loop entry, finish detection, result comparison, and shutdown before declaring the documentation current.
