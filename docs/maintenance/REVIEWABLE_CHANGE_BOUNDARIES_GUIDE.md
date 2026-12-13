@@ -65,3 +65,7 @@ For each important conclusion, identify its supporting source location, command 
 ## 15. Distinguish expected and observed results
 
 Write the expected result before recording the observation. Then state what actually happened, including differences. This prevents hindsight from silently changing the acceptance criterion.
+
+## 16. Review boundary conditions
+
+Check relevant empty, invalid, minimum, maximum, repeated, and near-threshold cases when the behavior exposes such boundaries. Choose cases from the source logic rather than inventing unsupported input paths.
