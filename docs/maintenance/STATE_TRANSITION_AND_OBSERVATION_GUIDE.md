@@ -78,3 +78,6 @@ The program compares winning_color with user_bet.lower(). This lowercases the gu
 
 ## Winning-guess branch
 When the comparison is equal, the program prints the winning message. The message includes the color value held in winning_color. This is terminal output, not a graphical label drawn in the turtle window.
+
+## Losing-guess branch
+When the comparison is unequal, the program prints the losing message and identifies the winning color. An unsupported non-empty guess can reach this branch because truthiness controls loop entry while equality controls the result.
