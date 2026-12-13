@@ -17,3 +17,7 @@ Record the branch and commit SHA being reviewed. A branch name can move; the SHA
 ## 3. Establish the baseline
 
 Inspect the relevant source, documentation, and repository guidance before editing. Record only facts needed to understand the proposal, and distinguish direct source facts from assumptions or prior observations.
+
+## 4. Define the in-scope files
+
+List the files that are allowed to change and explain each file's role. A file should not be included merely because it is nearby or convenient. Keep generated, unrelated, and user-specific files outside the boundary.
