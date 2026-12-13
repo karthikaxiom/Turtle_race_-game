@@ -45,3 +45,7 @@ Label anything not established by the target revision as an assumption. Assign a
 ## 10. Bound the risk
 
 Consider the size of the affected behavior surface, reversibility, user visibility, and difficulty of detecting regressions. Use the smallest change that satisfies the outcome; a small diff is useful only when it is also understandable.
+
+## 11. Define acceptance criteria
+
+Write criteria that can be answered with evidence: what action is taken, what result is expected, and what would count as failure. Avoid vague criteria such as 'works correctly' or 'looks good' without an observable condition.
