@@ -15,3 +15,6 @@ The program has setup values, a user-input result, a collection of turtle object
 
 ## Startup state
 Execution begins with the imported modules and screen setup statements. The screen dimensions and title are configuration values passed to the graphics library; they are not evidence that the race has started. A reviewer should keep successful setup, visible window creation, and race progression as separate observations.
+
+## Configuration state
+The color sequence and vertical-position sequence are parallel configuration lists. Their indices establish the association used during turtle creation. When describing participant identity or lane placement, trace the shared index rather than treating either list as an independent ordering guarantee.
