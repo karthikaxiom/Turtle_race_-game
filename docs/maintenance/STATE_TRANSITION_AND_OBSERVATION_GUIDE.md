@@ -18,3 +18,6 @@ Execution begins with the imported modules and screen setup statements. The scre
 
 ## Configuration state
 The color sequence and vertical-position sequence are parallel configuration lists. Their indices establish the association used during turtle creation. When describing participant identity or lane placement, trace the shared index rather than treating either list as an independent ordering guarantee.
+
+## Input-wait state
+The text-input call is an interaction boundary: execution waits for the dialog result before constructing the turtle collection. The value returned by that call becomes the program's stored guess. The prompt text describes the requested input but does not itself enforce a valid color.
