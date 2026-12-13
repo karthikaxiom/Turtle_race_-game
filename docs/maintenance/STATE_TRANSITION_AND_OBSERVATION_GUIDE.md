@@ -108,3 +108,6 @@ If the graphics library returns a falsey value for cancellation, the same falsey
 
 ## Unsupported-guess scenario
 A non-empty unsupported value is truthy and therefore enables the race loop. The winner is still determined by the movement and finish condition; the unsupported guess will not match a configured winning color in the ordinary case.
+
+## Case-variation scenario
+Because the guess is lowercased at comparison, uppercase letters in an otherwise matching guess do not prevent equality. No equivalent whitespace trimming is performed, so leading or trailing spaces remain significant.
