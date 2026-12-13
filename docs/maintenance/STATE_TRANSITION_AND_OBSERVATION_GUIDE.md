@@ -96,3 +96,6 @@ Randomness is applied at each participant movement statement, rather than once t
 
 ## Observation timing
 A screenshot or coordinate sample records only the state at the moment it is taken. It may not reveal the exact order of earlier checks or random values. Pair visual evidence with source tracing when making claims about transition order.
+
+## Threshold boundary scenario
+A useful boundary review distinguishes x-coordinate values below 370, exactly 370, and greater than 370. Only the last satisfies the current condition. These cases can be reasoned about from the source even when a live random race is not controllable.
