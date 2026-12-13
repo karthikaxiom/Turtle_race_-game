@@ -57,3 +57,7 @@ Select checks that match the changed surface. Documentation-only work needs link
 ## 13. Record the environment
 
 For runtime observations, capture relevant Python version, operating system, graphical session, and dependency context. Include only details that affect reproducibility; omit personal paths, credentials, and unrelated machine data.
+
+## 14. Keep evidence attached to claims
+
+For each important conclusion, identify its supporting source location, command output, screenshot, or repeatable observation. Evidence should support the exact claim being made, not merely show that some activity occurred.
