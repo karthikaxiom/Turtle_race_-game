@@ -72,3 +72,6 @@ The for loop continues with any remaining objects in the current collection pass
 
 ## Winner-value provenance
 winning_color is assigned from the pen color of the turtle whose position satisfied the finish condition. The value is therefore tied to the object currently being visited when the condition is true. It is not selected by comparing all final positions after the loop.
+
+## Result-comparison state
+The program compares winning_color with user_bet.lower(). This lowercases the guess at comparison time. It does not trim whitespace or normalize the stored input earlier in the setup sequence.
