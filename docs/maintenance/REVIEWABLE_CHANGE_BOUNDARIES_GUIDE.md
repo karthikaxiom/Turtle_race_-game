@@ -93,3 +93,7 @@ Do not combine formatting, renaming, refactoring, or broad restructuring with a 
 ## 22. Make the diff explain itself
 
 Use focused commit messages and changes that tell a coherent story. Remove temporary notes, duplicated paragraphs, accidental whitespace churn, and intermediate artifacts that do not belong in the repository.
+
+## 23. Reassess scope when evidence disagrees
+
+If investigation reveals that the requested boundary is insufficient, stop and explain the mismatch. Propose a revised scope and obtain agreement when the expansion changes risk, protected files, or expected behavior.
