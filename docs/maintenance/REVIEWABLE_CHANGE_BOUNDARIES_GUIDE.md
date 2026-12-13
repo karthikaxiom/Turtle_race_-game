@@ -69,3 +69,7 @@ Write the expected result before recording the observation. Then state what actu
 ## 16. Review boundary conditions
 
 Check relevant empty, invalid, minimum, maximum, repeated, and near-threshold cases when the behavior exposes such boundaries. Choose cases from the source logic rather than inventing unsupported input paths.
+
+## 17. Preserve ordering semantics
+
+When a change touches loops, callbacks, or sequential operations, inspect what happens before and after the modified statement. A seemingly local edit can alter which later operations still execute in the same pass.
