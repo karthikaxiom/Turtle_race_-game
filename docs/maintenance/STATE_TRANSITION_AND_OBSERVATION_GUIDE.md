@@ -93,3 +93,6 @@ The forward call changes the turtle object's position according to the movement 
 
 ## Randomness scope
 Randomness is applied at each participant movement statement, rather than once to choose a winner. A race outcome emerges from repeated movement updates and the order in which positions are checked.
+
+## Observation timing
+A screenshot or coordinate sample records only the state at the moment it is taken. It may not reveal the exact order of earlier checks or random values. Pair visual evidence with source tracing when making claims about transition order.
