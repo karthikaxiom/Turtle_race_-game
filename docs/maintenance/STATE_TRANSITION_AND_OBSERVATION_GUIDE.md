@@ -114,3 +114,6 @@ Because the guess is lowercased at comparison, uppercase letters in an otherwise
 
 ## Same-pass edge case
 If a participant meets the finish condition, the flag changes but the current for loop continues. If another participant also meets the finish condition later in that same pass, the source can assign winning_color again. Avoid assuming the first qualifying object is the only possible assignment in the pass.
+
+## Outer-loop exit transition
+After the for loop finishes, control returns to the while condition. Since race_on was set false when a finish condition was encountered, the next condition check prevents another outer iteration. This explains the boundary between current-pass continuation and loop termination.
