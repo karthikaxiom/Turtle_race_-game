@@ -51,3 +51,6 @@ The while loop repeats while race_on remains truthy. The loop condition is evalu
 
 ## Participant traversal state
 Within an outer iteration, the for loop visits turtle objects in their collection order. Each participant is handled in turn. The source does not select a fresh random participant order for each pass.
+
+## Position observation
+The finish check reads the current x-coordinate of the turtle being visited. It compares that value with the configured finish threshold. This is a point-in-time check; it does not continuously monitor every turtle between statements.
