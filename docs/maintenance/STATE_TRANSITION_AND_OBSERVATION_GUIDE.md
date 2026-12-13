@@ -87,3 +87,6 @@ The result is emitted through print. A reviewer should inspect the terminal or p
 
 ## Random-step transition
 Each movement statement obtains an integer from random.randint(0, 10) and passes it to forward. The movement amount can therefore vary between calls, including a zero-length step. Do not document a fixed speed or deterministic finish order.
+
+## Movement side effect
+The forward call changes the turtle object's position according to the movement amount and its current heading. The program does not explicitly change heading during the race. The resulting x-coordinate is considered by a later finish check.
