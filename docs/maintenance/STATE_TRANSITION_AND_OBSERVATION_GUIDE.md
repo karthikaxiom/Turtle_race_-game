@@ -33,3 +33,6 @@ Each turtle's configured color is assigned from the color list at the same index
 
 ## Initial placement state
 Each newly created turtle is lifted from drawing, placed at the configured left-side x-coordinate and its indexed y-coordinate, and then appended. These operations define the intended starting layout before the race loop begins.
+
+## Collection-complete state
+The setup loop ends after all configured participant objects have been appended. At this point, the program has a complete collection but has not necessarily entered a moving race; the next control decision determines whether the loop will execute.
