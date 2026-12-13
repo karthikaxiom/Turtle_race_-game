@@ -89,3 +89,7 @@ When adding or moving a documentation page, update its canonical index once and 
 ## 21. Avoid unrelated cleanup
 
 Do not combine formatting, renaming, refactoring, or broad restructuring with a focused maintenance task unless each is necessary and independently justified. Separate unrelated work so reviewers can accept or reject it cleanly.
+
+## 22. Make the diff explain itself
+
+Use focused commit messages and changes that tell a coherent story. Remove temporary notes, duplicated paragraphs, accidental whitespace churn, and intermediate artifacts that do not belong in the repository.
