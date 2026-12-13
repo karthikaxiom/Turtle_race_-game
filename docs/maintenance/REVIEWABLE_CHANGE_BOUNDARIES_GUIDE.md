@@ -61,3 +61,7 @@ For runtime observations, capture relevant Python version, operating system, gra
 ## 14. Keep evidence attached to claims
 
 For each important conclusion, identify its supporting source location, command output, screenshot, or repeatable observation. Evidence should support the exact claim being made, not merely show that some activity occurred.
+
+## 15. Distinguish expected and observed results
+
+Write the expected result before recording the observation. Then state what actually happened, including differences. This prevents hindsight from silently changing the acceptance criterion.
