@@ -105,3 +105,6 @@ An empty string is falsey, so race_on is initialized false and the race loop is 
 
 ## Cancellation scenario
 If the graphics library returns a falsey value for cancellation, the same falsey control path applies. The exact dialog behavior may vary by environment, so distinguish the source-level truthiness consequence from an observed platform-specific dialog result.
+
+## Unsupported-guess scenario
+A non-empty unsupported value is truthy and therefore enables the race loop. The winner is still determined by the movement and finish condition; the unsupported guess will not match a configured winning color in the ordinary case.
