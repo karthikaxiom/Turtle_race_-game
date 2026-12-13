@@ -39,3 +39,6 @@ The setup loop ends after all configured participant objects have been appended.
 
 ## Race-control initialization
 The race_on value is derived from the truthiness of user_bet. This is a stored control flag, not a validation result. A truthy string enables the loop even if its contents do not match any configured color.
+
+## Race-enabled transition
+When the input result is truthy, the while condition permits entry into the race loop. This transition is controlled by the stored flag. It should not be described as a separate start button or confirmation action.
