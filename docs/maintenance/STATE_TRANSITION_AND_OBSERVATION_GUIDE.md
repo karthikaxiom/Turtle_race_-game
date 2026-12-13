@@ -75,3 +75,6 @@ winning_color is assigned from the pen color of the turtle whose position satisf
 
 ## Result-comparison state
 The program compares winning_color with user_bet.lower(). This lowercases the guess at comparison time. It does not trim whitespace or normalize the stored input earlier in the setup sequence.
+
+## Winning-guess branch
+When the comparison is equal, the program prints the winning message. The message includes the color value held in winning_color. This is terminal output, not a graphical label drawn in the turtle window.
