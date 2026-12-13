@@ -73,3 +73,7 @@ Check relevant empty, invalid, minimum, maximum, repeated, and near-threshold ca
 ## 17. Preserve ordering semantics
 
 When a change touches loops, callbacks, or sequential operations, inspect what happens before and after the modified statement. A seemingly local edit can alter which later operations still execute in the same pass.
+
+## 18. Protect randomness claims
+
+If behavior uses randomness, distinguish fixed setup from variable outcomes. Do not promise a particular sequence unless the source or a controlled test establishes a deterministic condition.
