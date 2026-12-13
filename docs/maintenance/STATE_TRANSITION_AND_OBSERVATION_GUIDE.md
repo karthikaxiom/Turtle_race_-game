@@ -120,3 +120,6 @@ After the for loop finishes, control returns to the while condition. Since race_
 
 ## Shutdown transition
 After the race loop ends or is skipped, execution reaches screen.exitonclick(). The call waits for a click to close the graphics window. This is a separate shutdown interaction, not part of winner selection.
+
+## State versus rendering
+A turtle object's position is program state exposed through its API; the rendered window is a visual representation of that state. Rendering delay or display differences should not be confused with the ordering of Python statements.
