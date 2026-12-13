@@ -101,3 +101,7 @@ If investigation reveals that the requested boundary is insufficient, stop and e
 ## 24. Handle defects as separate findings
 
 Record each defect with a concise symptom, reproduction conditions, expected result, observed result, and evidence. Do not silently fold unrelated defects into the original change.
+
+## 25. Document limitations honestly
+
+State what could not be checked and why. A limitation is not a pass or a failure; it is context that helps the next reviewer understand the confidence and remaining work.
