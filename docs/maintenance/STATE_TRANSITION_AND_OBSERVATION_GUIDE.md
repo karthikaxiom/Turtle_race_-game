@@ -48,3 +48,6 @@ When the input result is falsey, the while condition is false and the movement l
 
 ## Outer-loop state
 The while loop repeats while race_on remains truthy. The loop condition is evaluated at the boundary of each outer iteration, not before every statement inside the participant traversal. This distinction is central to understanding finish handling.
+
+## Participant traversal state
+Within an outer iteration, the for loop visits turtle objects in their collection order. Each participant is handled in turn. The source does not select a fresh random participant order for each pass.
