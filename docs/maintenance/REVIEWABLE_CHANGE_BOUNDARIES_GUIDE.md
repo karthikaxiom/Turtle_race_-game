@@ -77,3 +77,7 @@ When a change touches loops, callbacks, or sequential operations, inspect what h
 ## 18. Protect randomness claims
 
 If behavior uses randomness, distinguish fixed setup from variable outcomes. Do not promise a particular sequence unless the source or a controlled test establishes a deterministic condition.
+
+## 19. Review user-facing wording
+
+Check prompts, labels, messages, and documentation for clarity and consistency. Wording should describe actual behavior and should not imply unsupported capabilities, guarantees, or error recovery.
