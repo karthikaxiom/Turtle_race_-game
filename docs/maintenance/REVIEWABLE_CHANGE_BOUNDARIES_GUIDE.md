@@ -97,3 +97,7 @@ Use focused commit messages and changes that tell a coherent story. Remove tempo
 ## 23. Reassess scope when evidence disagrees
 
 If investigation reveals that the requested boundary is insufficient, stop and explain the mismatch. Propose a revised scope and obtain agreement when the expansion changes risk, protected files, or expected behavior.
+
+## 24. Handle defects as separate findings
+
+Record each defect with a concise symptom, reproduction conditions, expected result, observed result, and evidence. Do not silently fold unrelated defects into the original change.
