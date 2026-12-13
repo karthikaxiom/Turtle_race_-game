@@ -133,3 +133,7 @@ Compare the final changed-file list with the approved boundary. Explain every ad
 ## 32. Conduct a final evidence audit
 
 Re-run or re-check the selected verification steps after the last edit. Ensure the evidence refers to the final revision and that no later change invalidated an earlier observation.
+
+## 33. Prepare the reviewer summary
+
+Summarize the outcome, changed files, preserved invariants, verification performed, limitations, and any follow-up. Keep facts and recommendations separate so the reviewer can assess the result quickly.
