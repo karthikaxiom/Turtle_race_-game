@@ -41,3 +41,7 @@ List the properties that should remain true throughout the change. Examples incl
 ## 9. Mark uncertain assumptions
 
 Label anything not established by the target revision as an assumption. Assign a way to resolve it or exclude it from the claim. Do not turn an untested expectation into a documented fact.
+
+## 10. Bound the risk
+
+Consider the size of the affected behavior surface, reversibility, user visibility, and difficulty of detecting regressions. Use the smallest change that satisfies the outcome; a small diff is useful only when it is also understandable.
