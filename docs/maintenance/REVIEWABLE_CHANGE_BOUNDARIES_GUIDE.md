@@ -49,3 +49,7 @@ Consider the size of the affected behavior surface, reversibility, user visibili
 ## 11. Define acceptance criteria
 
 Write criteria that can be answered with evidence: what action is taken, what result is expected, and what would count as failure. Avoid vague criteria such as 'works correctly' or 'looks good' without an observable condition.
+
+## 12. Choose proportionate verification
+
+Select checks that match the changed surface. Documentation-only work needs link, wording, and source-consistency review; runtime changes may need focused manual or automated checks. Never imply that an unrun check passed.
