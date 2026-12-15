@@ -121,3 +121,7 @@ Mark dated notes as historical and identify the revision or period they describe
 ## 29. Record changes to claims
 
 When correcting a significant statement, make the revised wording clear and remove obsolete assertions. Preserve history through repository version control rather than leaving contradictory guidance in the current page.
+
+## 30. Avoid duplicate canonical explanations
+
+Link to the page that owns a topic instead of copying its full explanation. If a summary is necessary, keep it short and point readers to the authoritative detail.
