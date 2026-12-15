@@ -169,3 +169,7 @@ Do not add exact timings, counts, performance figures, or platform guarantees un
 ## 39. Describe errors without inventing recovery
 
 Document an error condition only when it is observed or established by source. Distinguish an error message from an automatic recovery path; do not imply retry or fallback behavior without evidence.
+
+## 40. Make cross-page dependencies explicit
+
+If a page relies on another page for setup, terminology, or behavior details, link to it and state the relationship. Avoid requiring readers to infer a hidden prerequisite.
