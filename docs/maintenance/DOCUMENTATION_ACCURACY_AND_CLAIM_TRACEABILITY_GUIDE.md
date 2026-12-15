@@ -37,3 +37,7 @@ For statements about what the program does, inspect the relevant code at the tar
 ## 8. Quote source identifiers carefully
 
 Use exact function, variable, and file names where they help navigation. Recheck spelling and case, and avoid presenting illustrative names as identifiers that exist in the repository.
+
+## 9. Separate fact from interpretation
+
+A direct source statement and an explanation of why it matters are different things. Present the fact first, then label the interpretation so readers can challenge or update it independently.
