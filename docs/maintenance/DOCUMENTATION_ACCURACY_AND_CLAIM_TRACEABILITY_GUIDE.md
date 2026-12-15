@@ -101,3 +101,7 @@ Use commands that are appropriate for the stated working directory and purpose. 
 ## 24. Verify every link target
 
 Check relative links from the page's actual location. Confirm the destination exists, uses the intended canonical page, and is not a stale filename or a similarly named duplicate.
+
+## 25. Use examples that match the implementation
+
+Before publishing an example, compare each value, identifier, output, and sequence with the source or a verified run. Mark hypothetical examples explicitly so they are not mistaken for actual output.
