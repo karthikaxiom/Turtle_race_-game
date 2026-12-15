@@ -177,3 +177,7 @@ If a page relies on another page for setup, terminology, or behavior details, li
 ## 41. Keep maintenance instructions reversible
 
 Prefer steps that preserve the ability to inspect and undo a change. Clearly identify any irreversible operation and require a backup or confirmation where appropriate.
+
+## 42. Check claims after copy edits
+
+A wording-only edit can change technical meaning. Re-evaluate operators, qualifiers, scope words, and sequence descriptions after editing, even when no source code changed.
