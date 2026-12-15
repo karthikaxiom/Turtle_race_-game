@@ -109,3 +109,7 @@ Before publishing an example, compare each value, identifier, output, and sequen
 ## 26. Avoid unsupported diagrams
 
 A diagram should clarify a relationship that is established by source or evidence. Label simplified views, omit speculative branches, and keep the diagram synchronized with the prose.
+
+## 27. Explain terminology consistently
+
+Choose one term for each concept and use it consistently across related pages. Define specialized terms once where needed, and avoid using similar words as if they were interchangeable.
