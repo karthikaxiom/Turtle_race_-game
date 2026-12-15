@@ -17,3 +17,7 @@ Give the page one primary job. Explain what question it answers and what it deli
 ## 3. Identify the authoritative revision
 
 Record the branch and commit SHA used for source review. Recheck the SHA if the branch advances before publication; documentation tied to a moving branch can otherwise describe a different implementation.
+
+## 4. Start from repository guidance
+
+Read the repository's contribution and documentation rules before drafting. Follow established naming, navigation, linking, and scope conventions rather than introducing a competing structure.
