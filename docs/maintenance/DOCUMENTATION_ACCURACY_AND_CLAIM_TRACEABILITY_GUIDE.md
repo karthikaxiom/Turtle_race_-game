@@ -61,3 +61,7 @@ Separate randomized choices from fixed configuration. Do not describe a sample s
 ## 14. Distinguish configuration from runtime state
 
 Identify which values are established during setup and which can change during execution. Avoid describing an initial value as if it were necessarily the final state.
+
+## 15. Document inputs at their real boundary
+
+Explain where input originates, how it is normalized, and which values are accepted or rejected. Do not invent validation behavior that is absent from the source.
