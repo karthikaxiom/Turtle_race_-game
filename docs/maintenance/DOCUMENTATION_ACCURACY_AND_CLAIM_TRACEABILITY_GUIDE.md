@@ -117,3 +117,7 @@ Choose one term for each concept and use it consistently across related pages. D
 ## 28. Preserve historical context
 
 Mark dated notes as historical and identify the revision or period they describe. Do not let a past observation silently become a current behavioral specification.
+
+## 29. Record changes to claims
+
+When correcting a significant statement, make the revised wording clear and remove obsolete assertions. Preserve history through repository version control rather than leaving contradictory guidance in the current page.
