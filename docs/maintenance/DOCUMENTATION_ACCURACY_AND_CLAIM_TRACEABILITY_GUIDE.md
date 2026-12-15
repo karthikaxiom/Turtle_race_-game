@@ -161,3 +161,7 @@ Before committing, inspect the rendered structure, headings, spelling, links, in
 ## 37. Maintain a glossary where useful
 
 A short glossary can clarify recurring technical terms, but it should not become a second tutorial. Define only terms whose meaning is not obvious from context and keep definitions aligned with usage.
+
+## 38. Avoid false precision
+
+Do not add exact timings, counts, performance figures, or platform guarantees unless measured or directly established. Precision without evidence makes documentation less trustworthy, not more useful.
