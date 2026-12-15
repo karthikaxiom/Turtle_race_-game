@@ -81,3 +81,7 @@ Describe the action performed and what was directly observed. Do not generalize 
 ## 19. Keep expected and observed results separate
 
 Record the expected result independently from the observed result. If they differ, preserve the discrepancy rather than rewriting the expectation to match what happened.
+
+## 20. State test coverage boundaries
+
+Say which scenarios were exercised and which were not. Avoid 'fully tested' unless the scope and evidence make that statement meaningful and defensible.
