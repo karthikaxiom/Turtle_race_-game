@@ -29,3 +29,7 @@ Search the index and related pages for an existing canonical explanation. Extend
 ## 6. Classify each important claim
 
 Distinguish source fact, test result, manual observation, design rationale, inference, and recommendation. Use wording that makes the claim's category apparent to readers.
+
+## 7. Anchor implementation claims in source
+
+For statements about what the program does, inspect the relevant code at the target revision. Describe actual branches, conditions, ordering, and side effects rather than relying on remembered behavior.
