@@ -13,3 +13,7 @@ Identify who will use the page: a new contributor, maintainer, reviewer, tester,
 ## 2. State the page purpose
 
 Give the page one primary job. Explain what question it answers and what it deliberately does not cover. A clear purpose helps prevent overlap with existing canonical pages.
+
+## 3. Identify the authoritative revision
+
+Record the branch and commit SHA used for source review. Recheck the SHA if the branch advances before publication; documentation tied to a moving branch can otherwise describe a different implementation.
