@@ -129,3 +129,7 @@ Link to the page that owns a topic instead of copying its full explanation. If a
 ## 31. Make limitations visible
 
 State unavailable platforms, untested paths, missing dependencies, and uncertain behavior near the claim they qualify. Do not bury limitations where readers may miss their relevance.
+
+## 32. Protect privacy and security
+
+Use synthetic examples and redact credentials, personal information, local usernames, private endpoints, and sensitive operational details before committing documentation.
