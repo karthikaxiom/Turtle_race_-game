@@ -33,3 +33,7 @@ Distinguish source fact, test result, manual observation, design rationale, infe
 ## 7. Anchor implementation claims in source
 
 For statements about what the program does, inspect the relevant code at the target revision. Describe actual branches, conditions, ordering, and side effects rather than relying on remembered behavior.
+
+## 8. Quote source identifiers carefully
+
+Use exact function, variable, and file names where they help navigation. Recheck spelling and case, and avoid presenting illustrative names as identifiers that exist in the repository.
