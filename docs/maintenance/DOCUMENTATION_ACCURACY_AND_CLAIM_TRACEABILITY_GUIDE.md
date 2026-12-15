@@ -173,3 +173,7 @@ Document an error condition only when it is observed or established by source. D
 ## 40. Make cross-page dependencies explicit
 
 If a page relies on another page for setup, terminology, or behavior details, link to it and state the relationship. Avoid requiring readers to infer a hidden prerequisite.
+
+## 41. Keep maintenance instructions reversible
+
+Prefer steps that preserve the ability to inspect and undo a change. Clearly identify any irreversible operation and require a backup or confirmation where appropriate.
