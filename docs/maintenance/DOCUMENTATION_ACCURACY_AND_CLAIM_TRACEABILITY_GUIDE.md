@@ -85,3 +85,7 @@ Record the expected result independently from the observed result. If they diffe
 ## 20. State test coverage boundaries
 
 Say which scenarios were exercised and which were not. Avoid 'fully tested' unless the scope and evidence make that statement meaningful and defensible.
+
+## 21. Record environmental dependencies
+
+Include platform, interpreter, graphical session, and dependency details only when they materially affect the documented behavior or reproducibility.
