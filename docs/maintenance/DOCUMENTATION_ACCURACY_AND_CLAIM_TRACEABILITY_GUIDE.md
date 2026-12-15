@@ -157,3 +157,7 @@ For each material statement, ask what evidence supports it, whether that evidenc
 ## 36. Complete the publication check
 
 Before committing, inspect the rendered structure, headings, spelling, links, index entry, and full diff. Confirm that the page adds distinct value and does not imply tests or runtime checks that were not performed.
+
+## 37. Maintain a glossary where useful
+
+A short glossary can clarify recurring technical terms, but it should not become a second tutorial. Define only terms whose meaning is not obvious from context and keep definitions aligned with usage.
