@@ -133,3 +133,7 @@ State unavailable platforms, untested paths, missing dependencies, and uncertain
 ## 32. Protect privacy and security
 
 Use synthetic examples and redact credentials, personal information, local usernames, private endpoints, and sensitive operational details before committing documentation.
+
+## 33. Review accessibility of the page
+
+Use descriptive headings, meaningful link text, readable paragraphs, and text alternatives for informative images. Do not rely on color or visual position alone to communicate essential meaning.
