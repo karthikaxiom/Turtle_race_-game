@@ -5,3 +5,7 @@ Documentation is useful only when readers can distinguish verified behavior from
 The source at the reviewed revision remains authoritative for implementation behavior. Documentation explains that behavior; it does not replace source inspection, test execution, or direct observation. Every meaningful claim should have a clear basis, an appropriate level of certainty, and enough context for another maintainer to verify it.
 
 Use this guide when creating, revising, reviewing, or handing off technical documentation. Keep the work scoped to the requested documentation outcome and do not modify runtime code unless separately authorized.
+
+## 1. Define the documentation audience
+
+Identify who will use the page: a new contributor, maintainer, reviewer, tester, or end user. Match terminology and detail to that audience without hiding assumptions that affect correctness.
