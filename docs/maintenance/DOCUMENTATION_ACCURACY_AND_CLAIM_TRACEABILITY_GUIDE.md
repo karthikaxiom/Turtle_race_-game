@@ -69,3 +69,7 @@ Explain where input originates, how it is normalized, and which values are accep
 ## 16. Document outputs by channel
 
 Separate terminal text, graphical output, return values, and shutdown effects. State which channel produces the observation and under what conditions it appears.
+
+## 17. Label test evidence
+
+Name the test or procedure, target revision, relevant environment, and outcome. A test claim without these details may be impossible to reproduce or may be mistaken for broader coverage than it provides.
