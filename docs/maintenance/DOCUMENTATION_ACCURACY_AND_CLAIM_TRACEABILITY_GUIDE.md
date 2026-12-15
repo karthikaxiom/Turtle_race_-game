@@ -149,3 +149,7 @@ Use descriptive headings, meaningful link text, readable paragraphs, and text al
 ## 34. Review freshness after source changes
 
 When implementation changes, identify which claims and pages may have become stale. Update affected canonical documentation or explicitly record why the existing description remains accurate.
+
+## 35. Use a claim-to-evidence review
+
+For each material statement, ask what evidence supports it, whether that evidence is current, and whether the wording stays within the evidence's scope. Remove or qualify claims that fail this review.
