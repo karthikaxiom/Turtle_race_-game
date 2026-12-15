@@ -93,3 +93,7 @@ Include platform, interpreter, graphical session, and dependency details only wh
 ## 22. Treat screenshots as bounded evidence
 
 A screenshot supports only what is visible in it. It rarely proves internal state, code path, timing, or behavior outside the captured moment; explain those limits.
+
+## 23. Keep command examples safe
+
+Use commands that are appropriate for the stated working directory and purpose. Mark placeholders clearly and never include real secrets, private paths, or destructive commands without explicit warnings.
