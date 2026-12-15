@@ -9,3 +9,7 @@ Use this guide when creating, revising, reviewing, or handing off technical docu
 ## 1. Define the documentation audience
 
 Identify who will use the page: a new contributor, maintainer, reviewer, tester, or end user. Match terminology and detail to that audience without hiding assumptions that affect correctness.
+
+## 2. State the page purpose
+
+Give the page one primary job. Explain what question it answers and what it deliberately does not cover. A clear purpose helps prevent overlap with existing canonical pages.
