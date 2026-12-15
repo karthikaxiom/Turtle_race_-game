@@ -105,3 +105,7 @@ Check relative links from the page's actual location. Confirm the destination ex
 ## 25. Use examples that match the implementation
 
 Before publishing an example, compare each value, identifier, output, and sequence with the source or a verified run. Mark hypothetical examples explicitly so they are not mistaken for actual output.
+
+## 26. Avoid unsupported diagrams
+
+A diagram should clarify a relationship that is established by source or evidence. Label simplified views, omit speculative branches, and keep the diagram synchronized with the prose.
