@@ -89,3 +89,7 @@ Say which scenarios were exercised and which were not. Avoid 'fully tested' unle
 ## 21. Record environmental dependencies
 
 Include platform, interpreter, graphical session, and dependency details only when they materially affect the documented behavior or reproducibility.
+
+## 22. Treat screenshots as bounded evidence
+
+A screenshot supports only what is visible in it. It rarely proves internal state, code path, timing, or behavior outside the captured moment; explain those limits.
