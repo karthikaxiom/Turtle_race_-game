@@ -65,3 +65,7 @@ Identify which values are established during setup and which can change during e
 ## 15. Document inputs at their real boundary
 
 Explain where input originates, how it is normalized, and which values are accepted or rejected. Do not invent validation behavior that is absent from the source.
+
+## 16. Document outputs by channel
+
+Separate terminal text, graphical output, return values, and shutdown effects. State which channel produces the observation and under what conditions it appears.
