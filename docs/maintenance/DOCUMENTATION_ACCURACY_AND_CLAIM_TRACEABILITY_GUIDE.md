@@ -21,3 +21,7 @@ Record the branch and commit SHA used for source review. Recheck the SHA if the 
 ## 4. Start from repository guidance
 
 Read the repository's contribution and documentation rules before drafting. Follow established naming, navigation, linking, and scope conventions rather than introducing a competing structure.
+
+## 5. Inventory existing documentation
+
+Search the index and related pages for an existing canonical explanation. Extend or correct the appropriate page when possible instead of creating a second source of truth.
