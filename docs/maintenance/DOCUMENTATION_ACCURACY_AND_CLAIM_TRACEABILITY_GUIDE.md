@@ -153,3 +153,7 @@ When implementation changes, identify which claims and pages may have become sta
 ## 35. Use a claim-to-evidence review
 
 For each material statement, ask what evidence supports it, whether that evidence is current, and whether the wording stays within the evidence's scope. Remove or qualify claims that fail this review.
+
+## 36. Complete the publication check
+
+Before committing, inspect the rendered structure, headings, spelling, links, index entry, and full diff. Confirm that the page adds distinct value and does not imply tests or runtime checks that were not performed.
