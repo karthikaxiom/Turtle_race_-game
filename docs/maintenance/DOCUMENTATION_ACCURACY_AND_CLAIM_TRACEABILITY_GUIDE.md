@@ -41,3 +41,7 @@ Use exact function, variable, and file names where they help navigation. Recheck
 ## 9. Separate fact from interpretation
 
 A direct source statement and an explanation of why it matters are different things. Present the fact first, then label the interpretation so readers can challenge or update it independently.
+
+## 10. Use precise certainty language
+
+Prefer 'the source calls', 'the condition checks', or 'the observed run showed' over broad claims such as 'always' or 'guarantees'. Reserve absolute wording for behavior proven across the stated scope.
