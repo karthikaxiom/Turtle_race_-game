@@ -77,3 +77,7 @@ Name the test or procedure, target revision, relevant environment, and outcome. 
 ## 18. Label manual observations
 
 Describe the action performed and what was directly observed. Do not generalize one manual run into a guarantee about all inputs, platforms, or execution paths.
+
+## 19. Keep expected and observed results separate
+
+Record the expected result independently from the observed result. If they differ, preserve the discrepancy rather than rewriting the expectation to match what happened.
