@@ -49,3 +49,7 @@ Prefer 'the source calls', 'the condition checks', or 'the observed run showed' 
 ## 11. Preserve condition semantics
 
 When documenting a comparison or branch, retain the exact operator and boundary meaning. Do not paraphrase a strict threshold as inclusive, or imply a condition is checked at a different point in execution.
+
+## 12. Explain execution order
+
+Describe consequential ordering explicitly when it affects outcomes: what happens first, what may happen in the same pass, and what execution stops or continues afterward.
