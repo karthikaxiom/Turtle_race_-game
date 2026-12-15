@@ -165,3 +165,7 @@ A short glossary can clarify recurring technical terms, but it should not become
 ## 38. Avoid false precision
 
 Do not add exact timings, counts, performance figures, or platform guarantees unless measured or directly established. Precision without evidence makes documentation less trustworthy, not more useful.
+
+## 39. Describe errors without inventing recovery
+
+Document an error condition only when it is observed or established by source. Distinguish an error message from an automatic recovery path; do not imply retry or fallback behavior without evidence.
