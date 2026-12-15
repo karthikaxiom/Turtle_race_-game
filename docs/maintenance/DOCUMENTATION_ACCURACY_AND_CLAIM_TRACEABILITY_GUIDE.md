@@ -25,3 +25,7 @@ Read the repository's contribution and documentation rules before drafting. Foll
 ## 5. Inventory existing documentation
 
 Search the index and related pages for an existing canonical explanation. Extend or correct the appropriate page when possible instead of creating a second source of truth.
+
+## 6. Classify each important claim
+
+Distinguish source fact, test result, manual observation, design rationale, inference, and recommendation. Use wording that makes the claim's category apparent to readers.
