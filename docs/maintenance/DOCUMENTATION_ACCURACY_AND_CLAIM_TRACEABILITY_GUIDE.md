@@ -141,3 +141,7 @@ Use descriptive headings, meaningful link text, readable paragraphs, and text al
 ## 34. Review freshness after source changes
 
 When implementation changes, identify which claims and pages may have become stale. Update affected canonical documentation or explicitly record why the existing description remains accurate.
+
+## 33. Review accessibility of the page
+
+Use descriptive headings, meaningful link text, readable paragraphs, and text alternatives for informative images. Do not rely on color or visual position alone to communicate essential meaning.
