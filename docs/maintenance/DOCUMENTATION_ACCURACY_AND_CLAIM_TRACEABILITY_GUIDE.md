@@ -73,3 +73,7 @@ Separate terminal text, graphical output, return values, and shutdown effects. S
 ## 17. Label test evidence
 
 Name the test or procedure, target revision, relevant environment, and outcome. A test claim without these details may be impossible to reproduce or may be mistaken for broader coverage than it provides.
+
+## 18. Label manual observations
+
+Describe the action performed and what was directly observed. Do not generalize one manual run into a guarantee about all inputs, platforms, or execution paths.
