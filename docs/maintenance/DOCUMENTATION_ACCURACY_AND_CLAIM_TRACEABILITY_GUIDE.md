@@ -113,3 +113,7 @@ A diagram should clarify a relationship that is established by source or evidenc
 ## 27. Explain terminology consistently
 
 Choose one term for each concept and use it consistently across related pages. Define specialized terms once where needed, and avoid using similar words as if they were interchangeable.
+
+## 28. Preserve historical context
+
+Mark dated notes as historical and identify the revision or period they describe. Do not let a past observation silently become a current behavioral specification.
