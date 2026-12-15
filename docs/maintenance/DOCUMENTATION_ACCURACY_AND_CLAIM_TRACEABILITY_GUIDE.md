@@ -97,3 +97,7 @@ A screenshot supports only what is visible in it. It rarely proves internal stat
 ## 23. Keep command examples safe
 
 Use commands that are appropriate for the stated working directory and purpose. Mark placeholders clearly and never include real secrets, private paths, or destructive commands without explicit warnings.
+
+## 24. Verify every link target
+
+Check relative links from the page's actual location. Confirm the destination exists, uses the intended canonical page, and is not a stale filename or a similarly named duplicate.
