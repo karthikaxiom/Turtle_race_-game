@@ -125,3 +125,7 @@ When correcting a significant statement, make the revised wording clear and remo
 ## 30. Avoid duplicate canonical explanations
 
 Link to the page that owns a topic instead of copying its full explanation. If a summary is necessary, keep it short and point readers to the authoritative detail.
+
+## 31. Make limitations visible
+
+State unavailable platforms, untested paths, missing dependencies, and uncertain behavior near the claim they qualify. Do not bury limitations where readers may miss their relevance.
