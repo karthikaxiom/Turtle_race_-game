@@ -1,0 +1,7 @@
+# Documentation Accuracy and Claim Traceability Guide
+
+Documentation is useful only when readers can distinguish verified behavior from interpretation, historical context, and unresolved questions. This guide defines a repeatable method for making repository documentation accurate, traceable, and maintainable.
+
+The source at the reviewed revision remains authoritative for implementation behavior. Documentation explains that behavior; it does not replace source inspection, test execution, or direct observation. Every meaningful claim should have a clear basis, an appropriate level of certainty, and enough context for another maintainer to verify it.
+
+Use this guide when creating, revising, reviewing, or handing off technical documentation. Keep the work scoped to the requested documentation outcome and do not modify runtime code unless separately authorized.
