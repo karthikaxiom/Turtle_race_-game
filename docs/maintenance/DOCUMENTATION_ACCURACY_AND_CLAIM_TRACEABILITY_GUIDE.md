@@ -57,3 +57,7 @@ Describe consequential ordering explicitly when it affects outcomes: what happen
 ## 13. Describe randomness honestly
 
 Separate randomized choices from fixed configuration. Do not describe a sample sequence as the only possible sequence or imply repeatability without a controlled seed or other verified mechanism.
+
+## 14. Distinguish configuration from runtime state
+
+Identify which values are established during setup and which can change during execution. Avoid describing an initial value as if it were necessarily the final state.
