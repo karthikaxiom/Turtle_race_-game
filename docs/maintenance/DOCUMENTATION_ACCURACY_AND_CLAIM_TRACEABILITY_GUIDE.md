@@ -45,3 +45,7 @@ A direct source statement and an explanation of why it matters are different thi
 ## 10. Use precise certainty language
 
 Prefer 'the source calls', 'the condition checks', or 'the observed run showed' over broad claims such as 'always' or 'guarantees'. Reserve absolute wording for behavior proven across the stated scope.
+
+## 11. Preserve condition semantics
+
+When documenting a comparison or branch, retain the exact operator and boundary meaning. Do not paraphrase a strict threshold as inclusive, or imply a condition is checked at a different point in execution.
