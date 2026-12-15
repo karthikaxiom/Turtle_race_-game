@@ -53,3 +53,7 @@ When documenting a comparison or branch, retain the exact operator and boundary 
 ## 12. Explain execution order
 
 Describe consequential ordering explicitly when it affects outcomes: what happens first, what may happen in the same pass, and what execution stops or continues afterward.
+
+## 13. Describe randomness honestly
+
+Separate randomized choices from fixed configuration. Do not describe a sample sequence as the only possible sequence or imply repeatability without a controlled seed or other verified mechanism.
