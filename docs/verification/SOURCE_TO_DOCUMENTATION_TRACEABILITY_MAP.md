@@ -171,3 +171,7 @@ A change to a shared value or statement order can affect multiple canonical page
 ### 38. Canonical page versus supplementary note
 
 Prefer the primary page named in each entry when correcting a behavioral explanation. Supplementary reference notes should remain short and clearly scoped; do not update many near-duplicate pages mechanically without checking whether each contains distinct information.
+
+### 39. Revalidation after implementation changes
+
+After a source change, compare every affected mapping with the new revision, verify the linked pages still exist, and update this register if a canonical page is renamed or replaced. Record checks actually performed; this map itself is not evidence that runtime tests passed.
