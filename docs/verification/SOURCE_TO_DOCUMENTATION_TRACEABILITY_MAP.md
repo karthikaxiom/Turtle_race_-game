@@ -159,3 +159,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 35. Multiple threshold detections in one pass
 
 **Source construct:** the `for` loop continues after a threshold detection and checks subsequent turtle objects. **Primary pages:** [First detected finish](../FIRST_DETECTED_FINISH.md), [Race termination scope](../RACE_TERMINATION_SCOPE.md), and [Final result order](../reference/FINAL_RESULT_ORDER.md). Do not describe the implementation as enforcing exactly one printed result per pass.
+
+### 36. No input retry or replay branch
+
+**Source construct:** there is no second `textinput` call, retry loop, or race-reset path. **Primary pages:** [No restart flow](../NO_RESTART_FLOW.md), [Race restart model](../RACE_RESTART_MODEL.md), and [One race per launch](../reference/ONE_RACE_PER_LAUNCH.md). Revisit this mapping if a retry or replay feature is introduced.
