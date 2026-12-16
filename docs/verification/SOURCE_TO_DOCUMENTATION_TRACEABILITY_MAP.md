@@ -139,3 +139,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 30. Movement call placement
 
 **Source construct:** the placement of `forward(...)` after the `if` block inside the `for` loop. **Primary pages:** [Movement call order](../MOVEMENT_CALL_ORDER.md), [Movement after detection](../MOVEMENT_AFTER_DETECTION.md), and [Same-pass processing](../reference/SAME_PASS_PROCESSING.md). Moving this call changes observable sequencing and should trigger a same-pass behavior review.
+
+### 31. Shared shutdown call
+
+**Source construct:** `screen.exitonclick()`. **Primary pages:** [Screen shutdown](../SCREEN_SHUTDOWN.md), [Window close path](../reference/WINDOW_CLOSE_PATH.md), and [Program shutdown](../reference/PROGRAM_SHUTDOWN.md). Both the race-enabled and race-skipped paths reach this final statement.
