@@ -55,3 +55,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 9. Input storage variable
 
 **Source construct:** the dialog result is assigned to `user_bet`. **Primary pages:** [Text input storage](../TEXT_INPUT_STORAGE.md), [Input to race state](../INPUT_TO_RACE_STATE.md), and [Data flow](../DATA_FLOW.md). Review the distinction between the captured value and the later truthiness and comparison operations.
+
+### 10. Turtle collection initialization
+
+**Source construct:** `all_turtles = []`. **Primary pages:** [List storage](../LIST_STORAGE.md), [Collection lifetime](../COLLECTION_LIFETIME.md), and [Turtle collection role](../TURTLE_COLLECTION_ROLE.md). This empty list is the container later populated with object references; it is not itself the set of turtle objects.
