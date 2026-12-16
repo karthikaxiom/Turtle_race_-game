@@ -91,3 +91,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 18. Outer race-loop condition
 
 **Source construct:** `while race_on`. **Primary pages:** [Control flow](../CONTROL_FLOW.md), [Loop condition](../LOOP_CONDITION.md), and [Race state lifecycle](../RACE_STATE_LIFECYCLE.md). The flag is checked at the outer-loop boundary, so setting it false inside the inner loop does not itself exit that inner traversal.
+
+### 19. Inner collection traversal
+
+**Source construct:** `for turtle_ in all_turtles`. **Primary pages:** [Collection traversal](../COLLECTION_TRAVERSAL.md), [Turn order](../TURN_ORDER.md), and [Turn processing order](../reference/TURN_PROCESSING_ORDER.md). Review the stored list order and the fact that each pass visits entries sequentially.
