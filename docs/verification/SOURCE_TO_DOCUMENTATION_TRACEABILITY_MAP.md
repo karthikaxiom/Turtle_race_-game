@@ -163,3 +163,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 36. No input retry or replay branch
 
 **Source construct:** there is no second `textinput` call, retry loop, or race-reset path. **Primary pages:** [No restart flow](../NO_RESTART_FLOW.md), [Race restart model](../RACE_RESTART_MODEL.md), and [One race per launch](../reference/ONE_RACE_PER_LAUNCH.md). Revisit this mapping if a retry or replay feature is introduced.
+
+### 37. Source changes that affect several topics
+
+A change to a shared value or statement order can affect multiple canonical pages. Start from the narrow mapping above, then follow the related links only where the behavior actually crosses boundaries. For example, changing the creation-loop bound affects participant count, list pairing, object creation, and later traversal.
