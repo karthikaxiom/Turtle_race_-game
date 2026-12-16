@@ -111,3 +111,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 23. Winner-color observation
 
 **Source construct:** `winning_color = turtle_.pencolor()`. **Primary pages:** [Winner color source](../WINNER_COLOR_SOURCE.md), [Winner source](../WINNER_SOURCE.md), and [Winner color capture](../reference/WINNER_COLOR_CAPTURE.md). The color is read from the turtle object that meets the threshold check, not from a separate ranking structure.
+
+### 24. Guess normalization at comparison
+
+**Source construct:** `user_bet.lower()`. **Primary pages:** [Input normalization boundary](../INPUT_NORMALIZATION_BOUNDARY.md), [Input case sensitivity](../INPUT_CASE_SENSITIVITY.md), and [Case normalization](../CASE_NORMALIZATION.md). Lowercasing is applied at comparison time; this call does not trim leading or trailing whitespace.
