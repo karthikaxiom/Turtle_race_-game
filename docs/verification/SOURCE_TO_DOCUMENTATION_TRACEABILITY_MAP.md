@@ -59,3 +59,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 10. Turtle collection initialization
 
 **Source construct:** `all_turtles = []`. **Primary pages:** [List storage](../LIST_STORAGE.md), [Collection lifetime](../COLLECTION_LIFETIME.md), and [Turtle collection role](../TURTLE_COLLECTION_ROLE.md). This empty list is the container later populated with object references; it is not itself the set of turtle objects.
+
+### 11. Fixed participant-creation loop
+
+**Source construct:** `for i in range(6)`. **Primary pages:** [Object loop](../OBJECT_LOOP.md), [Turtle count](../TURTLE_COUNT.md), and [Turtle creation order](../reference/TURTLE_CREATION_ORDER.md). The fixed loop bound is a separate source decision from the lengths of the configuration lists.
