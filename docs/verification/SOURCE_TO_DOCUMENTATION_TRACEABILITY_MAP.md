@@ -71,3 +71,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 13. Turtle color assignment
 
 **Source construct:** `new_turtle.color(colors[i])`. **Primary pages:** [Turtle properties](../TURTLE_PROPERTIES.md), [Color mapping](../COLOR_MAPPING.md), and [Color-to-lane mapping](../reference/COLOR_TO_LANE_MAPPING.md). Verify the index relationship and do not assume the user's guess changes the assigned color.
+
+### 14. Pen-up initialization
+
+**Source construct:** `new_turtle.penup()`. **Primary pages:** [Pen state](../PEN_STATE.md), [Pen-up initialization contract](../PEN_UP_INITIALIZATION_CONTRACT.md), and [Pen state before race](../reference/PEN_STATE_BEFORE_RACE.md). Review drawing state independently from movement and screen rendering.
