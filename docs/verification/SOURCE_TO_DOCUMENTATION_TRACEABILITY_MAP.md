@@ -119,3 +119,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 25. Winner-guess equality test
 
 **Source construct:** `winning_color == user_bet.lower()`. **Primary pages:** [Result comparison](../reference/RESULT_COMPARISON.md), [Result comparison case](../RESULT_COMPARISON_CASE.md), and [Result branch](../RESULT_BRANCH.md). The comparison is exact after lowercasing the guess; it is not a fuzzy or whitespace-normalized match.
+
+### 26. Winning result message
+
+**Source construct:** the `print(...)` call in the true comparison branch. **Primary pages:** [Output branching](../OUTPUT_BRANCHING.md), [Winner message branch](../WINNER_MESSAGE_BRANCH.md), and [Result messages](../reference/RESULT_MESSAGES.md). Review the text and the condition that selects it together.
