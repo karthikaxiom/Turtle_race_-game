@@ -79,3 +79,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 15. Starting-coordinate assignment
 
 **Source construct:** `new_turtle.goto(x=-370, y=y_positions[i])`. **Primary pages:** [Starting positions](../STARTING_POSITIONS.md), [Starting X alignment](../STARTING_X_ALIGNMENT.md), and [Position sequence](../POSITION_SEQUENCE.md). The x-coordinate is shared in this call while the y-coordinate is selected by the current index.
+
+### 16. Collection append operation
+
+**Source construct:** `all_turtles.append(new_turtle)`. **Primary pages:** [Turtle list append](../TURTLE_LIST_APPEND.md), [Collection traversal](../COLLECTION_TRAVERSAL.md), and [List indexing](../LIST_INDEXING.md). The append stores the configured object reference and establishes the order later used by the race loop.
