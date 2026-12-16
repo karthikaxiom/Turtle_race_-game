@@ -135,3 +135,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 29. Forward movement call
 
 **Source construct:** `turtle_.forward(...)`. **Primary pages:** [Movement call](../MOVEMENT_CALL.md), [Movement update](../MOVEMENT_UPDATE.md), and [Threshold and movement](../THRESHOLD_AND_MOVEMENT.md). The movement call follows the threshold/result block for the current turtle, including when that block sets the race flag false.
+
+### 30. Movement call placement
+
+**Source construct:** the placement of `forward(...)` after the `if` block inside the `for` loop. **Primary pages:** [Movement call order](../MOVEMENT_CALL_ORDER.md), [Movement after detection](../MOVEMENT_AFTER_DETECTION.md), and [Same-pass processing](../reference/SAME_PASS_PROCESSING.md). Moving this call changes observable sequencing and should trigger a same-pass behavior review.
