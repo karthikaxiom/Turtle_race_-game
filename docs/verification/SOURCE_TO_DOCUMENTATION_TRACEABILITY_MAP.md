@@ -67,3 +67,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 12. Turtle object construction
 
 **Source construct:** `turtle.Turtle(shape="turtle")`. **Primary pages:** [Turtle configuration](../TURTLE_CONFIGURATION.md), [Object creation](../OBJECT_CREATION.md), and [Turtle shape contract](../TURTLE_SHAPE_CONTRACT.md). Review object creation separately from subsequent color, pen, position, and collection operations.
+
+### 13. Turtle color assignment
+
+**Source construct:** `new_turtle.color(colors[i])`. **Primary pages:** [Turtle properties](../TURTLE_PROPERTIES.md), [Color mapping](../COLOR_MAPPING.md), and [Color-to-lane mapping](../reference/COLOR_TO_LANE_MAPPING.md). Verify the index relationship and do not assume the user's guess changes the assigned color.
