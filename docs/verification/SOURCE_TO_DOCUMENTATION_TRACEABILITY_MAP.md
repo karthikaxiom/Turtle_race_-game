@@ -103,3 +103,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 21. Strict finish-threshold comparison
 
 **Source construct:** `turtle_.xcor() > 370`. **Primary pages:** [Threshold detection](../THRESHOLD_DETECTION.md), [Finish boundary semantics](../FINISH_BOUNDARY_SEMANTICS.md), and [Finish threshold semantics](../reference/FINISH_THRESHOLD_SEMANTICS.md). Preserve the strict greater-than operator; equality at 370 does not satisfy this condition.
+
+### 22. Race flag mutation on detection
+
+**Source construct:** `race_on = False`. **Primary pages:** [Race termination](../RACE_TERMINATION.md), [Race flag transition](../reference/RACE_FLAG_TRANSITION.md), and [Inner loop continuation](../INNER_LOOP_CONTINUATION.md). This mutation affects the next outer-loop condition but does not introduce a `break` from the current `for` loop.
