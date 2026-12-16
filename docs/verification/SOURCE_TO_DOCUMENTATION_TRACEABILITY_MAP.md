@@ -155,3 +155,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 34. Same-pass processing after detection
 
 **Source construct:** no `break` or `return` follows `race_on = False`. **Primary pages:** [Inner loop continuation](../INNER_LOOP_CONTINUATION.md), [Post-finish movement](../POST_FINISH_MOVEMENT.md), and [Same-pass after finish](../reference/SAME_PASS_AFTER_FINISH.md). Later list entries in the active pass remain subject to the same check-and-move sequence.
+
+### 35. Multiple threshold detections in one pass
+
+**Source construct:** the `for` loop continues after a threshold detection and checks subsequent turtle objects. **Primary pages:** [First detected finish](../FIRST_DETECTED_FINISH.md), [Race termination scope](../RACE_TERMINATION_SCOPE.md), and [Final result order](../reference/FINAL_RESULT_ORDER.md). Do not describe the implementation as enforcing exactly one printed result per pass.
