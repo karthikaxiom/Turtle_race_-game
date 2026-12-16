@@ -20,3 +20,6 @@ The map describes the source structure reviewed for this register: imports, scre
 
 ## Traceability entries
 
+### 1. Standard-library imports
+
+**Source construct:** `import turtle` and `import random`. **Primary pages:** [Imports](../IMPORTS.md), [Runtime dependencies](../RUNTIME_DEPENDENCIES.md), and [Dependency boundary](../DEPENDENCY_BOUNDARY.md). Review this mapping when imports, package assumptions, or the boundary between Python modules and the graphical runtime changes.
