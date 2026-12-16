@@ -115,3 +115,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 24. Guess normalization at comparison
 
 **Source construct:** `user_bet.lower()`. **Primary pages:** [Input normalization boundary](../INPUT_NORMALIZATION_BOUNDARY.md), [Input case sensitivity](../INPUT_CASE_SENSITIVITY.md), and [Case normalization](../CASE_NORMALIZATION.md). Lowercasing is applied at comparison time; this call does not trim leading or trailing whitespace.
+
+### 25. Winner-guess equality test
+
+**Source construct:** `winning_color == user_bet.lower()`. **Primary pages:** [Result comparison](../reference/RESULT_COMPARISON.md), [Result comparison case](../RESULT_COMPARISON_CASE.md), and [Result branch](../RESULT_BRANCH.md). The comparison is exact after lowercasing the guess; it is not a fuzzy or whitespace-normalized match.
