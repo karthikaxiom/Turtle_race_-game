@@ -95,3 +95,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 19. Inner collection traversal
 
 **Source construct:** `for turtle_ in all_turtles`. **Primary pages:** [Collection traversal](../COLLECTION_TRAVERSAL.md), [Turn order](../TURN_ORDER.md), and [Turn processing order](../reference/TURN_PROCESSING_ORDER.md). Review the stored list order and the fact that each pass visits entries sequentially.
+
+### 20. Position observation
+
+**Source construct:** `turtle_.xcor()`. **Primary pages:** [Coordinate semantics](../COORDINATE_SEMANTICS.md), [State check before movement](../STATE_CHECK_BEFORE_MOVEMENT.md), and [Finish check point](../reference/FINISH_CHECK_POINT.md). This reads the current x-coordinate before the movement call in the same iteration.
