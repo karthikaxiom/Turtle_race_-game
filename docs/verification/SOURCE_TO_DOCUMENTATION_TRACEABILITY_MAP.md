@@ -75,3 +75,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 14. Pen-up initialization
 
 **Source construct:** `new_turtle.penup()`. **Primary pages:** [Pen state](../PEN_STATE.md), [Pen-up initialization contract](../PEN_UP_INITIALIZATION_CONTRACT.md), and [Pen state before race](../reference/PEN_STATE_BEFORE_RACE.md). Review drawing state independently from movement and screen rendering.
+
+### 15. Starting-coordinate assignment
+
+**Source construct:** `new_turtle.goto(x=-370, y=y_positions[i])`. **Primary pages:** [Starting positions](../STARTING_POSITIONS.md), [Starting X alignment](../STARTING_X_ALIGNMENT.md), and [Position sequence](../POSITION_SEQUENCE.md). The x-coordinate is shared in this call while the y-coordinate is selected by the current index.
