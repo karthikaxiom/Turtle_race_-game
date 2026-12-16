@@ -39,3 +39,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 5. Color configuration list
 
 **Source construct:** `colors = ["red", "orange", "yellow", "green", "blue", "purple"]`. **Primary pages:** [Color mapping](../COLOR_MAPPING.md), [Supported colors](../reference/SUPPORTED_COLORS.md), and [Constants and configuration](../CONSTANTS_AND_CONFIGURATION.md). Review the configured values and their order together; do not treat the list as proof of runtime winner order.
+
+### 6. Vertical-position configuration list
+
+**Source construct:** `y_positions = [-70, -40, -10, 20, 50, 80]`. **Primary pages:** [Starting positions](../STARTING_POSITIONS.md), [Vertical lane sequence](../reference/VERTICAL_LANE_SEQUENCE.md), and [Lane spacing contract](../LANE_SPACING_CONTRACT.md). Check both the values and their positional pairing with the color list.
