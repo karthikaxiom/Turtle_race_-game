@@ -123,3 +123,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 26. Winning result message
 
 **Source construct:** the `print(...)` call in the true comparison branch. **Primary pages:** [Output branching](../OUTPUT_BRANCHING.md), [Winner message branch](../WINNER_MESSAGE_BRANCH.md), and [Result messages](../reference/RESULT_MESSAGES.md). Review the text and the condition that selects it together.
+
+### 27. Losing result message
+
+**Source construct:** the `print(...)` call in the false comparison branch. **Primary pages:** [Output branching](../OUTPUT_BRANCHING.md), [Result message branch](../RESULT_MESSAGE_BRANCH.md), and [Result message contract](../reference/RESULT_MESSAGE_CONTRACT.md). The branch means the detected color did not equal the normalized guess; do not infer additional validation.
