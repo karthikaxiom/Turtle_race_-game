@@ -147,3 +147,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 32. Falsey-input execution path
 
 **Source construct:** falsey `user_bet` makes `race_on` false before the `while` statement. **Primary pages:** [No input path](../NO_INPUT_PATH.md), [Input cancellation](../INPUT_CANCELLATION.md), and [Cancelled input path](../reference/CANCELLED_INPUT_PATH.md). Turtle creation still occurs before the race flag is initialized.
+
+### 33. Race-enabled execution path
+
+**Source construct:** truthy `user_bet` initializes `race_on` to true. **Primary pages:** [Race start](../RACE_START.md), [Race flag initialization](../RACE_FLAG_INITIALIZATION.md), and [Program lifecycle](../PROGRAM_LIFECYCLE.md). The loop is eligible to start, but the actual finishing sequence remains dependent on runtime positions and random movement.
