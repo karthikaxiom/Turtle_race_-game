@@ -143,3 +143,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 31. Shared shutdown call
 
 **Source construct:** `screen.exitonclick()`. **Primary pages:** [Screen shutdown](../SCREEN_SHUTDOWN.md), [Window close path](../reference/WINDOW_CLOSE_PATH.md), and [Program shutdown](../reference/PROGRAM_SHUTDOWN.md). Both the race-enabled and race-skipped paths reach this final statement.
+
+### 32. Falsey-input execution path
+
+**Source construct:** falsey `user_bet` makes `race_on` false before the `while` statement. **Primary pages:** [No input path](../NO_INPUT_PATH.md), [Input cancellation](../INPUT_CANCELLATION.md), and [Cancelled input path](../reference/CANCELLED_INPUT_PATH.md). Turtle creation still occurs before the race flag is initialized.
