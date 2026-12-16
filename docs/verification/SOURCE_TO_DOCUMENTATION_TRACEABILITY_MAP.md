@@ -35,3 +35,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 4. Screen title
 
 **Source construct:** `screen.title("Turtle Race ")`. **Primary pages:** [Screen title](../SCREEN_TITLE.md) and [Title text contract](../TITLE_TEXT_CONTRACT.md). Preserve the exact title text, including its trailing space, if documenting literal source behavior.
+
+### 5. Color configuration list
+
+**Source construct:** `colors = ["red", "orange", "yellow", "green", "blue", "purple"]`. **Primary pages:** [Color mapping](../COLOR_MAPPING.md), [Supported colors](../reference/SUPPORTED_COLORS.md), and [Constants and configuration](../CONSTANTS_AND_CONFIGURATION.md). Review the configured values and their order together; do not treat the list as proof of runtime winner order.
