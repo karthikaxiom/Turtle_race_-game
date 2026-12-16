@@ -107,3 +107,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 22. Race flag mutation on detection
 
 **Source construct:** `race_on = False`. **Primary pages:** [Race termination](../RACE_TERMINATION.md), [Race flag transition](../reference/RACE_FLAG_TRANSITION.md), and [Inner loop continuation](../INNER_LOOP_CONTINUATION.md). This mutation affects the next outer-loop condition but does not introduce a `break` from the current `for` loop.
+
+### 23. Winner-color observation
+
+**Source construct:** `winning_color = turtle_.pencolor()`. **Primary pages:** [Winner color source](../WINNER_COLOR_SOURCE.md), [Winner source](../WINNER_SOURCE.md), and [Winner color capture](../reference/WINNER_COLOR_CAPTURE.md). The color is read from the turtle object that meets the threshold check, not from a separate ranking structure.
