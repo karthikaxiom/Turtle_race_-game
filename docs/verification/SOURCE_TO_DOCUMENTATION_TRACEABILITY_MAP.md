@@ -167,3 +167,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 37. Source changes that affect several topics
 
 A change to a shared value or statement order can affect multiple canonical pages. Start from the narrow mapping above, then follow the related links only where the behavior actually crosses boundaries. For example, changing the creation-loop bound affects participant count, list pairing, object creation, and later traversal.
+
+### 38. Canonical page versus supplementary note
+
+Prefer the primary page named in each entry when correcting a behavioral explanation. Supplementary reference notes should remain short and clearly scoped; do not update many near-duplicate pages mechanically without checking whether each contains distinct information.
