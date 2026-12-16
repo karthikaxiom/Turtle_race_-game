@@ -31,3 +31,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 3. Screen dimensions
 
 **Source construct:** `screen.setup(width=800, height=400)`. **Primary pages:** [Screen configuration](../SCREEN_CONFIGURATION.md), [Screen dimensions](../SCREEN_DIMENSIONS.md), and [Screen geometry](../SCREEN_GEOMETRY.md). Preserve width and height as separate values and do not infer display scaling or physical pixel size.
+
+### 4. Screen title
+
+**Source construct:** `screen.title("Turtle Race ")`. **Primary pages:** [Screen title](../SCREEN_TITLE.md) and [Title text contract](../TITLE_TEXT_CONTRACT.md). Preserve the exact title text, including its trailing space, if documenting literal source behavior.
