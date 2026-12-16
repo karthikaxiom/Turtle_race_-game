@@ -27,3 +27,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 2. Screen object creation
 
 **Source construct:** `turtle.Screen()`. **Primary pages:** [Screen lifecycle](../SCREEN_LIFECYCLE.md), [Screen setup sequence](../SCREEN_SETUP_SEQUENCE.md), and [Runtime prerequisites](../EXECUTION_PREREQUISITES.md). Distinguish object creation from later geometry, title, dialog, and shutdown operations.
+
+### 3. Screen dimensions
+
+**Source construct:** `screen.setup(width=800, height=400)`. **Primary pages:** [Screen configuration](../SCREEN_CONFIGURATION.md), [Screen dimensions](../SCREEN_DIMENSIONS.md), and [Screen geometry](../SCREEN_GEOMETRY.md). Preserve width and height as separate values and do not infer display scaling or physical pixel size.
