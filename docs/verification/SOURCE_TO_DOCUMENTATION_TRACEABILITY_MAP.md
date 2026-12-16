@@ -127,3 +127,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 27. Losing result message
 
 **Source construct:** the `print(...)` call in the false comparison branch. **Primary pages:** [Output branching](../OUTPUT_BRANCHING.md), [Result message branch](../RESULT_MESSAGE_BRANCH.md), and [Result message contract](../reference/RESULT_MESSAGE_CONTRACT.md). The branch means the detected color did not equal the normalized guess; do not infer additional validation.
+
+### 28. Random movement distance
+
+**Source construct:** `random.randint(0, 10)`. **Primary pages:** [Movement semantics](../MOVEMENT_SEMANTICS.md), [Random step range](../RANDOM_STEP_RANGE.md), and [Random step inclusive range](../reference/RANDOM_STEP_INCLUSIVE_RANGE.md). The bounds are inclusive; movement distance may be zero as well as positive.
