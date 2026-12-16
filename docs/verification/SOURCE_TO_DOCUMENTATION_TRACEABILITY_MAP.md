@@ -1,0 +1,22 @@
+# Source-to-Documentation Traceability Map
+
+This register connects the current `main.py` implementation to the canonical documentation pages that explain its behavior. It is intended to help maintainers find the right page to review when a source statement changes, and to help reviewers detect documentation that has become stale.
+
+## Authority and scope
+
+The implementation in `main.py` is authoritative. This map is a navigation and impact-analysis aid; it does not override source inspection, prove that a behavior was tested, or guarantee that every supplementary note is current. The links identify the primary pages to inspect first, not an exhaustive list of every page that mentions a topic.
+
+## How to use this register
+
+1. Identify the source construct that changed.
+2. Open the linked canonical page and compare its claims with the target revision.
+3. Follow cross-links only where the changed behavior crosses another boundary.
+4. Update the canonical explanation first; revise supplementary notes only when they add distinct value.
+5. Verify relative links and record what was actually checked.
+
+## Current source snapshot
+
+The map describes the source structure reviewed for this register: imports, screen setup, paired configuration lists, input capture, turtle construction, race flag initialization, nested race loops, threshold detection, result output, random movement, and click-to-close shutdown. Recheck `main.py` before using the map after a source change.
+
+## Traceability entries
+
