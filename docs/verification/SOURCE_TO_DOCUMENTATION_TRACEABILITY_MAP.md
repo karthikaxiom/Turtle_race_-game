@@ -63,3 +63,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 11. Fixed participant-creation loop
 
 **Source construct:** `for i in range(6)`. **Primary pages:** [Object loop](../OBJECT_LOOP.md), [Turtle count](../TURTLE_COUNT.md), and [Turtle creation order](../reference/TURTLE_CREATION_ORDER.md). The fixed loop bound is a separate source decision from the lengths of the configuration lists.
+
+### 12. Turtle object construction
+
+**Source construct:** `turtle.Turtle(shape="turtle")`. **Primary pages:** [Turtle configuration](../TURTLE_CONFIGURATION.md), [Object creation](../OBJECT_CREATION.md), and [Turtle shape contract](../TURTLE_SHAPE_CONTRACT.md). Review object creation separately from subsequent color, pen, position, and collection operations.
