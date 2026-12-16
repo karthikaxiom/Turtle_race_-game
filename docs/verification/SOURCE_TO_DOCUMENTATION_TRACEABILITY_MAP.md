@@ -47,3 +47,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 7. Configuration-list length relationship
 
 **Source construct:** the `colors` and `y_positions` lists are both indexed by the fixed creation loop. **Primary pages:** [Pairing lists](../PAIRING_LISTS.md), [Participant count contract](../PARTICIPANT_COUNT_CONTRACT.md), and [Configuration pairing](../reference/CONFIGURATION_PAIRING.md). If either list or the loop bound changes, review the complete indexed relationship rather than one list in isolation.
+
+### 8. Input dialog invocation
+
+**Source construct:** `screen.textinput(title=..., prompt=...)`. **Primary pages:** [Input lifecycle](../INPUT_LIFECYCLE.md), [Input dialog stage](../INPUT_DIALOG_STAGE.md), and [Input capture](../INPUT_CAPTURE.md). Document the dialog as a synchronous input step in the script's top-to-bottom flow, not as a separate asynchronous event handler.
