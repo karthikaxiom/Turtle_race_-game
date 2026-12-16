@@ -83,3 +83,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 16. Collection append operation
 
 **Source construct:** `all_turtles.append(new_turtle)`. **Primary pages:** [Turtle list append](../TURTLE_LIST_APPEND.md), [Collection traversal](../COLLECTION_TRAVERSAL.md), and [List indexing](../LIST_INDEXING.md). The append stores the configured object reference and establishes the order later used by the race loop.
+
+### 17. Race flag initialization
+
+**Source construct:** `race_on = True if user_bet else False`. **Primary pages:** [Race flag initialization](../RACE_FLAG_INITIALIZATION.md), [Race enablement rule](../RACE_ENABLEMENT_RULE.md), and [Input to race flag](../reference/INPUT_TO_RACE_FLAG.md). The decision uses truthiness; it is not a validation that the guess matches one of the configured colors.
