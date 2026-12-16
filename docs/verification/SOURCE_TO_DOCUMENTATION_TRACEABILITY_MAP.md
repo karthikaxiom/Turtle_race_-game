@@ -87,3 +87,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 17. Race flag initialization
 
 **Source construct:** `race_on = True if user_bet else False`. **Primary pages:** [Race flag initialization](../RACE_FLAG_INITIALIZATION.md), [Race enablement rule](../RACE_ENABLEMENT_RULE.md), and [Input to race flag](../reference/INPUT_TO_RACE_FLAG.md). The decision uses truthiness; it is not a validation that the guess matches one of the configured colors.
+
+### 18. Outer race-loop condition
+
+**Source construct:** `while race_on`. **Primary pages:** [Control flow](../CONTROL_FLOW.md), [Loop condition](../LOOP_CONDITION.md), and [Race state lifecycle](../RACE_STATE_LIFECYCLE.md). The flag is checked at the outer-loop boundary, so setting it false inside the inner loop does not itself exit that inner traversal.
