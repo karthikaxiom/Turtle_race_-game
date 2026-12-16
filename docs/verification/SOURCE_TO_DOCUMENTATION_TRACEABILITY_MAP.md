@@ -23,3 +23,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 1. Standard-library imports
 
 **Source construct:** `import turtle` and `import random`. **Primary pages:** [Imports](../IMPORTS.md), [Runtime dependencies](../RUNTIME_DEPENDENCIES.md), and [Dependency boundary](../DEPENDENCY_BOUNDARY.md). Review this mapping when imports, package assumptions, or the boundary between Python modules and the graphical runtime changes.
+
+### 2. Screen object creation
+
+**Source construct:** `turtle.Screen()`. **Primary pages:** [Screen lifecycle](../SCREEN_LIFECYCLE.md), [Screen setup sequence](../SCREEN_SETUP_SEQUENCE.md), and [Runtime prerequisites](../EXECUTION_PREREQUISITES.md). Distinguish object creation from later geometry, title, dialog, and shutdown operations.
