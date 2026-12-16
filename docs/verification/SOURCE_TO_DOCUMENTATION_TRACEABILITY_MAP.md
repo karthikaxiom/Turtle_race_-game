@@ -151,3 +151,7 @@ The map describes the source structure reviewed for this register: imports, scre
 ### 33. Race-enabled execution path
 
 **Source construct:** truthy `user_bet` initializes `race_on` to true. **Primary pages:** [Race start](../RACE_START.md), [Race flag initialization](../RACE_FLAG_INITIALIZATION.md), and [Program lifecycle](../PROGRAM_LIFECYCLE.md). The loop is eligible to start, but the actual finishing sequence remains dependent on runtime positions and random movement.
+
+### 34. Same-pass processing after detection
+
+**Source construct:** no `break` or `return` follows `race_on = False`. **Primary pages:** [Inner loop continuation](../INNER_LOOP_CONTINUATION.md), [Post-finish movement](../POST_FINISH_MOVEMENT.md), and [Same-pass after finish](../reference/SAME_PASS_AFTER_FINISH.md). Later list entries in the active pass remain subject to the same check-and-move sequence.
