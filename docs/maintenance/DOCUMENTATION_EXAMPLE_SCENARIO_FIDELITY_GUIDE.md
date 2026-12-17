@@ -15,3 +15,7 @@ For this project, a sample race narrative should be described as one possible ex
 ## 2. Label scenario preconditions
 
 Every scenario should identify the conditions that matter before the first described action: whether the startup dialog receives a value, whether the graphics window can initialize, and whether the example assumes an interactive desktop session. Do not silently assume a valid color guess; the implementation starts the race for any truthy input, while only supported color names can match a winner.
+
+## 3. Separate input cases
+
+Keep cancellation, empty input, supported color input, unsupported non-empty input, mixed case, and surrounding whitespace as distinct cases. The current code uses the truthiness of the dialog result to enable the race and calls `.lower()` for comparison. It does not strip whitespace or validate the value against the color list.
