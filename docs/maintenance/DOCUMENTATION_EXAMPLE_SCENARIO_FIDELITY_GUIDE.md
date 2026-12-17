@@ -39,3 +39,7 @@ Examples of the race loop must preserve the order of the threshold check, result
 ## 8. Describe same-pass behavior precisely
 
 A scenario involving multiple turtles near the threshold should explain that the inner loop continues processing the remaining turtles in list order after `race_on` becomes false. Do not describe the first detected winner as an immediate break from the loop; the outer loop condition is tested after the current inner pass completes.
+
+## 9. Avoid implying a visible finish line
+
+The logical threshold is an x-coordinate comparison in code. Unless a visible finish-line graphic is added and verified, examples should not depict or describe a drawn finish line as an existing game feature. Distinguish conceptual race language from actual rendered elements.
