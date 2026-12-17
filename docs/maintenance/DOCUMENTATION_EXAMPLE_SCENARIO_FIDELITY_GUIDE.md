@@ -95,3 +95,7 @@ A scenario that describes one active pass should preserve the configured list or
 ## 22. Avoid unsupported interaction claims
 
 Do not add imaginary keyboard controls, pause buttons, restart buttons, speed selectors, scoreboards, sound effects, or in-window result labels to examples. Such features may be proposed as future ideas, but must be clearly separated from current behavior.
+
+## 23. Keep screenshots contextual
+
+A screenshot should identify what it demonstrates and what it cannot demonstrate. A static frame can show layout and turtle appearance, but it cannot by itself prove random movement ranges, loop ordering, input normalization, or terminal output. Pair visual evidence with source references or recorded observations when needed.
