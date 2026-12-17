@@ -111,3 +111,7 @@ State relevant limitations close to the example rather than hiding them in a dis
 ## 26. Review copied examples after source changes
 
 When a source change affects a documented concept, search for duplicated examples, command fragments, expected messages, coordinates, colors, and threshold values. Update or remove stale copies and prefer linking to one canonical explanation over maintaining multiple slightly different versions.
+
+## 27. Check links and terminology
+
+Before publishing, verify that every relative link resolves on the target branch and that terminology matches the linked page. Use consistent names for the startup dialog, turtle list, race flag, threshold check, terminal output, and click-to-close behavior.
