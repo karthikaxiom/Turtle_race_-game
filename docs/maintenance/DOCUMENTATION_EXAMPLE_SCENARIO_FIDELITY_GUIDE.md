@@ -47,3 +47,7 @@ The logical threshold is an x-coordinate comparison in code. Unless a visible fi
 ## 10. State coordinate context
 
 When examples mention positions, identify the coordinate system and the relevant stage of execution. The six starting x-coordinates are configured before the race loop, and their y-coordinates are paired with the configured color order. Do not mix screen pixels with turtle coordinates or imply that a logical threshold is a pixel measurement.
+
+## 11. Keep color examples aligned
+
+Use only the configured participant colors when presenting supported guesses or winner examples: red, orange, yellow, green, blue, and purple. Preserve their source order when describing traversal. If an example uses another string, explicitly label it unsupported rather than presenting it as a valid participant.
