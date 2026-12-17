@@ -11,3 +11,7 @@ The source of truth for runtime behavior is `main.py`. This guide governs docume
 An example illustrates one situation; it does not independently define all supported behavior. State whether a passage is illustrative, exhaustive, or normative. Avoid wording that turns one sample run into a guarantee about every run, especially because movement uses random values.
 
 For this project, a sample race narrative should be described as one possible execution, not as a deterministic transcript. Link normative behavior claims to the relevant source-backed documentation page.
+
+## 2. Label scenario preconditions
+
+Every scenario should identify the conditions that matter before the first described action: whether the startup dialog receives a value, whether the graphics window can initialize, and whether the example assumes an interactive desktop session. Do not silently assume a valid color guess; the implementation starts the race for any truthy input, while only supported color names can match a winner.
