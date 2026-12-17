@@ -79,3 +79,7 @@ Commands should state the expected working directory and use the repository's ac
 ## 18. Use expected-result language carefully
 
 An expected result must be tied to a defined condition. For example, a supported bet matches only when its lowercased text equals the detected turtle's pen color. Avoid stating that a particular color will win in a normal run, because random movement determines the progression.
+
+## 19. Separate examples from acceptance criteria
+
+A story-like example can help a reader understand the flow, but it is not automatically a verification checklist. If a page is intended to define acceptance criteria, make each criterion observable and independently checkable, then point to the appropriate manual verification reference.
