@@ -51,3 +51,7 @@ When examples mention positions, identify the coordinate system and the relevant
 ## 11. Keep color examples aligned
 
 Use only the configured participant colors when presenting supported guesses or winner examples: red, orange, yellow, green, blue, and purple. Preserve their source order when describing traversal. If an example uses another string, explicitly label it unsupported rather than presenting it as a valid participant.
+
+## 12. Explain normalization narrowly
+
+Describe exactly what normalization occurs. The bet is lowercased at comparison time; the implementation does not trim whitespace, remove punctuation, or perform fuzzy matching. Avoid broad phrases such as 'input is cleaned' unless the precise operations are listed.
