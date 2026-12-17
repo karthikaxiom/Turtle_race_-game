@@ -55,3 +55,7 @@ Use only the configured participant colors when presenting supported guesses or 
 ## 12. Explain normalization narrowly
 
 Describe exactly what normalization occurs. The bet is lowercased at comparison time; the implementation does not trim whitespace, remove punctuation, or perform fuzzy matching. Avoid broad phrases such as 'input is cleaned' unless the precise operations are listed.
+
+## 13. Treat cancellation as its own path
+
+A cancelled startup dialog is not a failed race result. The race flag is falsey when the dialog returns no value, turtle objects are still created, and the final click-to-close call remains reachable. Scenarios should not invent a winner or loss message for this path.
