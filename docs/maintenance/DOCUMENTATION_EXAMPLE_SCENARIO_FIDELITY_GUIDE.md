@@ -87,3 +87,7 @@ A story-like example can help a reader understand the flow, but it is not automa
 ## 20. Cover boundary values explicitly
 
 When explaining movement, include the lower and upper values of the configured random range and note that zero is possible. When explaining the finish condition, preserve the strict greater-than comparison. Do not rewrite `> 370` as `>= 370` in prose, pseudocode, or diagrams.
+
+## 21. Document list ordering faithfully
+
+A scenario that describes one active pass should preserve the configured list order: red, orange, yellow, green, blue, and purple. Do not reorder participants for narrative convenience when the ordering affects which result message is printed last in a same-pass situation.
