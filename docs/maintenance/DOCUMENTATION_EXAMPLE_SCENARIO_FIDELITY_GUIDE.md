@@ -91,3 +91,7 @@ When explaining movement, include the lower and upper values of the configured r
 ## 21. Document list ordering faithfully
 
 A scenario that describes one active pass should preserve the configured list order: red, orange, yellow, green, blue, and purple. Do not reorder participants for narrative convenience when the ordering affects which result message is printed last in a same-pass situation.
+
+## 22. Avoid unsupported interaction claims
+
+Do not add imaginary keyboard controls, pause buttons, restart buttons, speed selectors, scoreboards, sound effects, or in-window result labels to examples. Such features may be proposed as future ideas, but must be clearly separated from current behavior.
