@@ -67,3 +67,7 @@ The graphical window and terminal are separate output surfaces in the current im
 ## 15. Describe shutdown as a user action
 
 The script reaches `screen.exitonclick()` after the race path or the cancelled-input path. Examples should say that a click closes the graphics window; do not describe an automatic timeout, keyboard shortcut, or restart flow unless the source later implements and verifies it.
+
+## 16. Make environment assumptions explicit
+
+A run-through involving the GUI requires Python with Tk support and a desktop session able to display the turtle window. A headless shell, remote session without display forwarding, or missing Tk installation may prevent the example from running as written. Label these as environment prerequisites, not game rules.
