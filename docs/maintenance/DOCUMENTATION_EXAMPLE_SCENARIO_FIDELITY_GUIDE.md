@@ -35,3 +35,7 @@ A code fragment should be checked against the current source before publication.
 ## 7. Preserve statement ordering
 
 Examples of the race loop must preserve the order of the threshold check, result handling, and forward movement. Reordering these operations changes the explanation: the threshold is evaluated before that turtle's movement call, and the movement call still occurs after a qualifying check.
+
+## 8. Describe same-pass behavior precisely
+
+A scenario involving multiple turtles near the threshold should explain that the inner loop continues processing the remaining turtles in list order after `race_on` becomes false. Do not describe the first detected winner as an immediate break from the loop; the outer loop condition is tested after the current inner pass completes.
