@@ -19,3 +19,7 @@ Every scenario should identify the conditions that matter before the first descr
 ## 3. Separate input cases
 
 Keep cancellation, empty input, supported color input, unsupported non-empty input, mixed case, and surrounding whitespace as distinct cases. The current code uses the truthiness of the dialog result to enable the race and calls `.lower()` for comparison. It does not strip whitespace or validate the value against the color list.
+
+## 4. Explain randomness without inventing outcomes
+
+When documenting movement, describe the configured range and when it is sampled. Do not predict which turtle wins, how many turns a race takes, or the exact sequence of distances unless a recorded run is explicitly identified as an observation. A plausible outcome is not a guaranteed outcome.
