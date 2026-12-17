@@ -83,3 +83,7 @@ An expected result must be tied to a defined condition. For example, a supported
 ## 19. Separate examples from acceptance criteria
 
 A story-like example can help a reader understand the flow, but it is not automatically a verification checklist. If a page is intended to define acceptance criteria, make each criterion observable and independently checkable, then point to the appropriate manual verification reference.
+
+## 20. Cover boundary values explicitly
+
+When explaining movement, include the lower and upper values of the configured random range and note that zero is possible. When explaining the finish condition, preserve the strict greater-than comparison. Do not rewrite `> 370` as `>= 370` in prose, pseudocode, or diagrams.
