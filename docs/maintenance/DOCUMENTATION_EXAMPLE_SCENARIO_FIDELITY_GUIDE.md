@@ -71,3 +71,7 @@ The script reaches `screen.exitonclick()` after the race path or the cancelled-i
 ## 16. Make environment assumptions explicit
 
 A run-through involving the GUI requires Python with Tk support and a desktop session able to display the turtle window. A headless shell, remote session without display forwarding, or missing Tk installation may prevent the example from running as written. Label these as environment prerequisites, not game rules.
+
+## 17. Keep command examples safe to copy
+
+Commands should state the expected working directory and use the repository's actual entry point. Prefer a short clone, directory-change, and run sequence. Do not include destructive shell commands, unexplained environment edits, or platform-specific package commands without identifying the target platform.
