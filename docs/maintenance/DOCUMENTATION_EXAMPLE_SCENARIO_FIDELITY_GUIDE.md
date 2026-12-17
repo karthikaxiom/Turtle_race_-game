@@ -119,3 +119,7 @@ Before publishing, verify that every relative link resolves on the target branch
 ## 28. Keep private data out of examples
 
 Use generic local paths and fictional sample environments. Do not paste personal usernames, machine identifiers, access tokens, private directory listings, or unrelated client data into documentation examples or screenshots.
+
+## 29. Final publication checklist
+
+Before merging a documentation example, confirm that its purpose and audience are clear; preconditions and environment assumptions are stated; source-derived claims match the current revision; input, random movement, loop ordering, threshold semantics, output, and shutdown are represented accurately where relevant; illustrative output is labelled; limitations are visible; links resolve; and no private information or unsupported feature claims remain. Record unresolved uncertainty explicitly instead of filling gaps with assumptions.
