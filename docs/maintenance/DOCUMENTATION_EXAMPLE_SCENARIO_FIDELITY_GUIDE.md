@@ -75,3 +75,7 @@ A run-through involving the GUI requires Python with Tk support and a desktop se
 ## 17. Keep command examples safe to copy
 
 Commands should state the expected working directory and use the repository's actual entry point. Prefer a short clone, directory-change, and run sequence. Do not include destructive shell commands, unexplained environment edits, or platform-specific package commands without identifying the target platform.
+
+## 18. Use expected-result language carefully
+
+An expected result must be tied to a defined condition. For example, a supported bet matches only when its lowercased text equals the detected turtle's pen color. Avoid stating that a particular color will win in a normal run, because random movement determines the progression.
