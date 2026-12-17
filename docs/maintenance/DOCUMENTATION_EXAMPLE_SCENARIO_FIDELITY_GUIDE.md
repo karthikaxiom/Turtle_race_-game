@@ -99,3 +99,7 @@ Do not add imaginary keyboard controls, pause buttons, restart buttons, speed se
 ## 23. Keep screenshots contextual
 
 A screenshot should identify what it demonstrates and what it cannot demonstrate. A static frame can show layout and turtle appearance, but it cannot by itself prove random movement ranges, loop ordering, input normalization, or terminal output. Pair visual evidence with source references or recorded observations when needed.
+
+## 24. Use diagrams that match control flow
+
+A flowchart should show the input gate, turtle creation, outer race condition, inner per-turtle iteration, threshold decision, result branch, movement call, and final click-to-close stage in the correct order. If a diagram omits a detail, label it as a simplified overview.
