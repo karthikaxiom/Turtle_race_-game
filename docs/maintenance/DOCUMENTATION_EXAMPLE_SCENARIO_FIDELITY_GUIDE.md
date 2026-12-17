@@ -31,3 +31,7 @@ If a guide includes terminal output from a real run, label it as captured output
 ## 6. Keep code snippets revision-aware
 
 A code fragment should be checked against the current source before publication. Include only the lines needed to explain the point, preserve meaningful ordering, and identify omitted context. If the implementation changes, search for copied fragments and revalidate each one rather than assuming an old snippet remains accurate.
+
+## 7. Preserve statement ordering
+
+Examples of the race loop must preserve the order of the threshold check, result handling, and forward movement. Reordering these operations changes the explanation: the threshold is evaluated before that turtle's movement call, and the movement call still occurs after a qualifying check.
