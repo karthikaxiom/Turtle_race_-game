@@ -107,3 +107,7 @@ A flowchart should show the input gate, turtle creation, outer race condition, i
 ## 25. Record limitations beside the example
 
 State relevant limitations close to the example rather than hiding them in a distant note. If a scenario is not automated, say it is a manual walkthrough. If a platform was not exercised, say so. Do not imply cross-platform validation from a single environment.
+
+## 26. Review copied examples after source changes
+
+When a source change affects a documented concept, search for duplicated examples, command fragments, expected messages, coordinates, colors, and threshold values. Update or remove stale copies and prefer linking to one canonical explanation over maintaining multiple slightly different versions.
