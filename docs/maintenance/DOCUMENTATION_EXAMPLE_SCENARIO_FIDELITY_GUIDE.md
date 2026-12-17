@@ -103,3 +103,7 @@ A screenshot should identify what it demonstrates and what it cannot demonstrate
 ## 24. Use diagrams that match control flow
 
 A flowchart should show the input gate, turtle creation, outer race condition, inner per-turtle iteration, threshold decision, result branch, movement call, and final click-to-close stage in the correct order. If a diagram omits a detail, label it as a simplified overview.
+
+## 25. Record limitations beside the example
+
+State relevant limitations close to the example rather than hiding them in a distant note. If a scenario is not automated, say it is a manual walkthrough. If a platform was not exercised, say so. Do not imply cross-platform validation from a single environment.
