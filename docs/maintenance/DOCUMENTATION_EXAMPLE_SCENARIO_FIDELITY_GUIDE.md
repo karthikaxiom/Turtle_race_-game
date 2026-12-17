@@ -43,3 +43,7 @@ A scenario involving multiple turtles near the threshold should explain that the
 ## 9. Avoid implying a visible finish line
 
 The logical threshold is an x-coordinate comparison in code. Unless a visible finish-line graphic is added and verified, examples should not depict or describe a drawn finish line as an existing game feature. Distinguish conceptual race language from actual rendered elements.
+
+## 10. State coordinate context
+
+When examples mention positions, identify the coordinate system and the relevant stage of execution. The six starting x-coordinates are configured before the race loop, and their y-coordinates are paired with the configured color order. Do not mix screen pixels with turtle coordinates or imply that a logical threshold is a pixel measurement.
