@@ -59,3 +59,7 @@ Describe exactly what normalization occurs. The bet is lowercased at comparison 
 ## 13. Treat cancellation as its own path
 
 A cancelled startup dialog is not a failed race result. The race flag is falsey when the dialog returns no value, turtle objects are still created, and the final click-to-close call remains reachable. Scenarios should not invent a winner or loss message for this path.
+
+## 14. Keep output channels distinct
+
+The graphical window and terminal are separate output surfaces in the current implementation. The turtle objects move in the graphics window, while the win/loss messages are printed to standard output. A screenshot of the window alone cannot establish what terminal message appeared.
