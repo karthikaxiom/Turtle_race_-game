@@ -115,3 +115,7 @@ When a source change affects a documented concept, search for duplicated example
 ## 27. Check links and terminology
 
 Before publishing, verify that every relative link resolves on the target branch and that terminology matches the linked page. Use consistent names for the startup dialog, turtle list, race flag, threshold check, terminal output, and click-to-close behavior.
+
+## 28. Keep private data out of examples
+
+Use generic local paths and fictional sample environments. Do not paste personal usernames, machine identifiers, access tokens, private directory listings, or unrelated client data into documentation examples or screenshots.
