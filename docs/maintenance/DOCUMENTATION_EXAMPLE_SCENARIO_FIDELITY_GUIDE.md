@@ -63,3 +63,7 @@ A cancelled startup dialog is not a failed race result. The race flag is falsey 
 ## 14. Keep output channels distinct
 
 The graphical window and terminal are separate output surfaces in the current implementation. The turtle objects move in the graphics window, while the win/loss messages are printed to standard output. A screenshot of the window alone cannot establish what terminal message appeared.
+
+## 15. Describe shutdown as a user action
+
+The script reaches `screen.exitonclick()` after the race path or the cancelled-input path. Examples should say that a click closes the graphics window; do not describe an automatic timeout, keyboard shortcut, or restart flow unless the source later implements and verifies it.
