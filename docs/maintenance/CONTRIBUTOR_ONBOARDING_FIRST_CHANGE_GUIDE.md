@@ -99,3 +99,7 @@ Before creating a new Markdown file, search the index and relevant pages for an 
 ## 25. Define the intended outcome
 
 State what the contribution should make clearer or safer to review. For documentation work, describe the intended reader outcome; for code work, describe the intended observable behavior and any preserved invariants.
+
+## 26. Keep runtime scope explicit
+
+Say whether the change modifies `main.py` or runtime behavior. Documentation-only work should not imply that the game has been tested or changed. Code changes should identify the affected execution path.
