@@ -137,3 +137,7 @@ After indexing, fetch the index again and confirm the new entry appears exactly 
 ## 34. Supersede rather than silently erase
 
 When a page is no longer current, prefer an explicit supersession note and a link to its replacement when that history helps readers. Do not leave an obsolete page looking authoritative or delete context without considering inbound links.
+
+## 35. Archive with context
+
+An archived document should explain why it was archived, what period or purpose it represents, and where current guidance lives. Retain useful historical evidence without allowing it to masquerade as current instructions.
