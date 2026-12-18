@@ -125,3 +125,7 @@ GUI behavior depends on Python Tk support and a desktop environment able to disp
 ## 31. Do not overstate verification
 
 Distinguish a link check, source inspection, manual GUI run, and automated test. Claim only the checks actually performed; do not imply an automated suite or CI workflow without evidence.
+
+## 32. Publish through the index
+
+After creating or renaming a maintained page, add or update its entry in `docs/README.md`. Keep the description concise and accurate, and ensure the destination path matches the committed filename.
