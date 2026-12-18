@@ -61,3 +61,7 @@ When documenting the bet, preserve the distinction between a falsey dialog resul
 ## 15. Preserve the movement rule
 
 Descriptions of movement should retain the `random.randint(0, 10)` range, including the possibility of zero. Do not imply deterministic movement or a guaranteed winner.
+
+## 16. Preserve the finish comparison
+
+The source checks whether `xcor()` is strictly greater than 370. Do not change this to an inclusive comparison in prose, examples, pseudocode, or diagrams.
