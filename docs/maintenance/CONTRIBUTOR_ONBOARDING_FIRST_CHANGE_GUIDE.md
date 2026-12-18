@@ -79,3 +79,7 @@ A terminal launch makes standard-output messages visible. If the script is launc
 ## 20. Explore documentation by topic
 
 Use the docs index to choose the narrowest page relevant to the question: input, movement, threshold timing, output, or shutdown. Prefer updating an existing canonical page when it already owns the topic.
+
+## 21. Distinguish current behavior from proposals
+
+The README lists possible extensions separately from current features. Do not present restart controls, sound, persistent scores, or speed boosts as implemented behavior unless source changes establish them.
