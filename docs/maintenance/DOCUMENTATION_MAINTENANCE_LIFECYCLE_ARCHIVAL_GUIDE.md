@@ -129,3 +129,7 @@ Distinguish a link check, source inspection, manual GUI run, and automated test.
 ## 32. Publish through the index
 
 After creating or renaming a maintained page, add or update its entry in `docs/README.md`. Keep the description concise and accurate, and ensure the destination path matches the committed filename.
+
+## 33. Review the published navigation
+
+After indexing, fetch the index again and confirm the new entry appears exactly once. Check that it is placed in a sensible section and does not displace or duplicate an existing canonical reference.
