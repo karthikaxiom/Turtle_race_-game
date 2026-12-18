@@ -107,3 +107,7 @@ Say whether the change modifies `main.py` or runtime behavior. Documentation-onl
 ## 27. Preserve project simplicity
 
 The project is a small single-file exercise. Keep additions proportionate, avoid unnecessary frameworks, and explain any proposed dependency in terms of a concrete requirement.
+
+## 28. Avoid unrelated refactoring
+
+Do not reformat or reorganize unrelated code while making a focused change. A small diff makes cause and effect easier to inspect and reduces accidental behavioral changes.
