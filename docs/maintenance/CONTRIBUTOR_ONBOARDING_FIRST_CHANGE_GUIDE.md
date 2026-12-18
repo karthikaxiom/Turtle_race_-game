@@ -139,3 +139,7 @@ Verify the movement rule and boundary behavior rather than expecting a specific 
 ## 35. Check cancellation separately
 
 A cancelled dialog is a distinct startup path. Confirm that no race pass begins and that the window remains available for the final click-to-close behavior.
+
+## 36. Check supported and unsupported guesses
+
+Exercise a supported color and an unsupported non-empty value when reviewing input behavior. Remember that comparison lowercases the bet but does not trim surrounding whitespace.
