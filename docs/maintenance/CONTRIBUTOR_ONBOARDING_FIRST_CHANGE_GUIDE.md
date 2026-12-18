@@ -15,3 +15,7 @@ Read `main.py` directly before making a behavioral statement. Treat README prose
 ## 4. Learn the startup sequence
 
 Trace screen creation, dimensions, title, configuration lists, and the input dialog in source order. This sequence gives context for later object creation and race activation. Do not reorder it in a walkthrough merely to make the narrative shorter.
+
+## 5. Understand the input gate
+
+The dialog result is stored before turtle creation, and the race flag is set from its truthiness afterward. A cancelled or empty result leaves the race inactive; a non-empty value enables it even when it is not a supported color.
