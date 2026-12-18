@@ -41,3 +41,7 @@ Decide whether the task is a correction, clarification, navigation change, new r
 ## 10. Check whether a page already exists
 
 Search the index and relevant canonical pages before creating another document. If the existing page owns the topic, improve it there unless a distinct audience or purpose justifies a new page.
+
+## 11. Record the reason for a new page
+
+A new page should have a distinct purpose that cannot be served clearly by an existing page. Its introduction should explain its scope and relationship to neighboring references.
