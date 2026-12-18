@@ -109,3 +109,7 @@ Before copying a paragraph into another page, ask whether a short summary and li
 ## 27. Review neighboring pages for conflicts
 
 A new or revised page should not contradict the lifecycle overview, behavior checklist, or another canonical topic page. If an inconsistency is found, decide which page owns the correction and update dependent summaries.
+
+## 28. Verify code fragments manually
+
+Compare snippets with the current source, including indentation, comparison operators, arguments, and ordering. Mark pseudocode explicitly and do not imply that an altered fragment is copied verbatim.
