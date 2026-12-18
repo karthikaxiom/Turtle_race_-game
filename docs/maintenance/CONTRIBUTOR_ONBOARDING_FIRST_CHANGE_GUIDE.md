@@ -135,3 +135,7 @@ For runtime changes, identify the specific input path and visible behavior to in
 ## 34. Handle randomness appropriately
 
 Verify the movement rule and boundary behavior rather than expecting a specific participant to win. If a captured run is included, label it as one observation, not a deterministic expected result.
+
+## 35. Check cancellation separately
+
+A cancelled dialog is a distinct startup path. Confirm that no race pass begins and that the window remains available for the final click-to-close behavior.
