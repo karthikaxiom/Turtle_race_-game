@@ -85,3 +85,7 @@ Use short paragraphs, descriptive headings, and concrete wording. Introduce spec
 ## 21. Keep examples proportionate
 
 Include only examples that clarify a real task. Label illustrative transcripts, distinguish them from captured observations, and avoid large snippets that duplicate the source without explaining it.
+
+## 22. Use accessible structure
+
+Use headings in a logical hierarchy and descriptive link text. Do not rely on color alone to convey meaning, and keep paragraphs and lists readable when rendered on narrow screens.
