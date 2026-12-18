@@ -141,3 +141,7 @@ When a page is no longer current, prefer an explicit supersession note and a lin
 ## 35. Archive with context
 
 An archived document should explain why it was archived, what period or purpose it represents, and where current guidance lives. Retain useful historical evidence without allowing it to masquerade as current instructions.
+
+## 36. Remove stale navigation carefully
+
+Before removing an index entry, search for references that point to the page. Redirect readers to a maintained replacement where possible and verify that no remaining navigation path implies the retired page is current.
