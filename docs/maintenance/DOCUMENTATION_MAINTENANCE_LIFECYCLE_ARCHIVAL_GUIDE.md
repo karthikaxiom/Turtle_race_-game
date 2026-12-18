@@ -37,3 +37,7 @@ Before changing behavior descriptions, inspect the current `main.py` and identif
 ## 9. Classify the proposed edit
 
 Decide whether the task is a correction, clarification, navigation change, new reference, or archival action. This classification helps select the smallest suitable change.
+
+## 10. Check whether a page already exists
+
+Search the index and relevant canonical pages before creating another document. If the existing page owns the topic, improve it there unless a distinct audience or purpose justifies a new page.
