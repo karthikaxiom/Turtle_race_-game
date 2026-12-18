@@ -71,3 +71,7 @@ Run the game in an environment capable of opening a desktop window. A headless e
 ## 18. Run from the repository root
 
 Use the root README's clone and run instructions. Running from the repository root makes the documented relative paths and entry-point command straightforward.
+
+## 19. Launch from a terminal
+
+A terminal launch makes standard-output messages visible. If the script is launched in a way that hides the terminal, the graphics window may appear without an obvious place to see the result text.
