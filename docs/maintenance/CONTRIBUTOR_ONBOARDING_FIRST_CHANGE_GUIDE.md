@@ -47,3 +47,7 @@ Each movement call uses `random.randint(0, 10)`. Both endpoints are possible, in
 ## 12. Follow the result branch
 
 When a participant qualifies, the code sets the race flag false, reads its pen color, compares it with the lowercased bet, and prints a win or loss message. Keep this sequence intact in explanations.
+
+## 13. Know why the inner pass continues
+
+Setting the outer-loop flag false does not break the inner `for` loop. Remaining participants in that pass are still visited and moved before the outer condition is checked again.
