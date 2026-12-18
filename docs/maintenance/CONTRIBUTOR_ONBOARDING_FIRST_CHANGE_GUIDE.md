@@ -11,3 +11,7 @@ Begin with the root README, then inspect the documentation index and contributio
 ## 3. Confirm the source of truth
 
 Read `main.py` directly before making a behavioral statement. Treat README prose and older maintenance notes as explanatory material that may need reconciliation. If a source detail is unclear, record the uncertainty and inspect the relevant statements rather than inferring intent.
+
+## 4. Learn the startup sequence
+
+Trace screen creation, dimensions, title, configuration lists, and the input dialog in source order. This sequence gives context for later object creation and race activation. Do not reorder it in a walkthrough merely to make the narrative shorter.
