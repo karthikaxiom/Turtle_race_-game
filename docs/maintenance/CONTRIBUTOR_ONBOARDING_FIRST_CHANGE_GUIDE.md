@@ -111,3 +111,7 @@ The project is a small single-file exercise. Keep additions proportionate, avoid
 ## 28. Avoid unrelated refactoring
 
 Do not reformat or reorganize unrelated code while making a focused change. A small diff makes cause and effect easier to inspect and reduces accidental behavioral changes.
+
+## 29. Use source-backed terminology
+
+Use consistent terms for the input dialog, turtle list, race flag, threshold check, random movement, terminal result, graphics window, and click-to-close action. Avoid introducing alternate names that obscure the implementation.
