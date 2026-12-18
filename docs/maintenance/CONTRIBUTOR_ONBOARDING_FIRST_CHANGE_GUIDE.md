@@ -35,3 +35,7 @@ Read the outer `while race_on` and inner traversal as nested control flow. The o
 ## 9. Read the finish condition literally
 
 The source tests whether a turtle's x-coordinate is strictly greater than 370. Do not simplify this to greater-than-or-equal or describe it as a drawn finish line.
+
+## 10. Preserve check-before-move ordering
+
+The threshold check happens before that turtle's movement call. A turtle that crosses the threshold during movement is not recognized until a later turn. This ordering is important when describing timing.
