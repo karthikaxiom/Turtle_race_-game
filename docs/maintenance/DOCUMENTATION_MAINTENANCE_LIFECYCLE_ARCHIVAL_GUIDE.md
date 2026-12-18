@@ -13,3 +13,7 @@ Use `docs/README.md` to understand the maintained documentation map. A page that
 ## 3. Assign a clear page purpose
 
 Each maintained page should answer a recognizable reader question. State its scope early and avoid combining unrelated operational, behavioral, and historical topics merely because they share a keyword.
+
+## 4. Prefer one canonical owner
+
+Choose one page as the canonical home for each detailed topic. Other pages should link to it or summarize only what their own audience needs, rather than duplicating full explanations.
