@@ -7,3 +7,7 @@ This guide helps a new contributor move from repository orientation to one small
 ## 2. Start with repository orientation
 
 Begin with the root README, then inspect the documentation index and contribution guide. Identify the entry point, the focused behavior references, and the scope of the project before proposing a change. Avoid assuming that a familiar feature from another race game exists here.
+
+## 3. Confirm the source of truth
+
+Read `main.py` directly before making a behavioral statement. Treat README prose and older maintenance notes as explanatory material that may need reconciliation. If a source detail is unclear, record the uncertainty and inspect the relevant statements rather than inferring intent.
