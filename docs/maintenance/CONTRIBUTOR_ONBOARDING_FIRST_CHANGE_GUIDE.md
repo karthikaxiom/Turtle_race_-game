@@ -123,3 +123,7 @@ Check relative Markdown links against the target branch before submitting. Confi
 ## 31. Review code examples
 
 Compare every copied code fragment with the current source. Preserve indentation, condition operators, call arguments, and statement order. Mark pseudocode as pseudocode rather than presenting it as executable source.
+
+## 32. Review claims about tests
+
+The project contribution guide describes manual checks. Do not claim automated tests, CI, coverage, or cross-platform verification unless those facilities exist and have actually been run.
