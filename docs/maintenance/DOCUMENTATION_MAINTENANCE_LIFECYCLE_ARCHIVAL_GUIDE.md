@@ -45,3 +45,7 @@ Search the index and relevant canonical pages before creating another document. 
 ## 11. Record the reason for a new page
 
 A new page should have a distinct purpose that cannot be served clearly by an existing page. Its introduction should explain its scope and relationship to neighboring references.
+
+## 12. Keep maintenance notes historical
+
+Dated maintenance records describe work performed at a point in time. They should not be treated as current behavioral specifications unless the current source and maintained references independently support the claim.
