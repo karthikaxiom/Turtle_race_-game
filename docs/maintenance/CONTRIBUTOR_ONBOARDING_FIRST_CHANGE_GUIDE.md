@@ -91,3 +91,7 @@ Choose one narrowly scoped correction, clarification, or missing explanation. Av
 ## 23. Write a clear problem statement
 
 Explain what a reader or maintainer cannot currently understand, where the confusion occurs, and what evidence shows the documentation or behavior needs attention. Keep assumptions separate from observed facts.
+
+## 24. Check for an existing owner page
+
+Before creating a new Markdown file, search the index and relevant pages for an existing canonical home. A focused addition to an established page is usually easier to maintain than another overlapping guide.
