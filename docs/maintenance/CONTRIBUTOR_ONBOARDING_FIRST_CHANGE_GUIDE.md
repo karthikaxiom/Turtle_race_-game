@@ -87,3 +87,7 @@ The README lists possible extensions separately from current features. Do not pr
 ## 22. Make the first contribution small
 
 Choose one narrowly scoped correction, clarification, or missing explanation. Avoid combining unrelated cleanup, feature requests, formatting changes, and behavior changes in a first contribution.
+
+## 23. Write a clear problem statement
+
+Explain what a reader or maintainer cannot currently understand, where the confusion occurs, and what evidence shows the documentation or behavior needs attention. Keep assumptions separate from observed facts.
