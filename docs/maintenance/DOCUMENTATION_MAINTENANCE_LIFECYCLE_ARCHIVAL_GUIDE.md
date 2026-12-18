@@ -97,3 +97,7 @@ Link text should identify the destination or explain why it is useful. Avoid gen
 ## 24. Verify relative paths
 
 Check every relative link from the location of the Markdown file that contains it. A path that works from the repository root may be wrong when resolved from a nested maintenance directory.
+
+## 25. Check anchors and filenames
+
+When linking to a heading, verify its generated anchor and exact spelling. Keep filenames stable, descriptive, and consistent with the repository's uppercase underscore naming convention where that convention is used.
