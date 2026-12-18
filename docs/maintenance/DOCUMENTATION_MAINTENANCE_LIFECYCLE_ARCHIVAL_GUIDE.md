@@ -21,3 +21,7 @@ Choose one page as the canonical home for each detailed topic. Other pages shoul
 ## 5. Define the intended audience
 
 Identify whether a page serves a player, contributor, reviewer, or maintainer. Use terminology and detail appropriate to that audience, and avoid making every page repeat the full repository introduction.
+
+## 6. Capture maintenance requests
+
+Record the requested correction, the page or claim involved, and the reason it matters. Separate a reported documentation defect from a proposed runtime change.
