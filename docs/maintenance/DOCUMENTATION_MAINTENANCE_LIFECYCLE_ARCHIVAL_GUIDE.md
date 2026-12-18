@@ -5,3 +5,7 @@
 This guide defines a lightweight lifecycle for maintaining the repository's documentation over time: intake, ownership, drafting, verification, publication, review, supersession, and archival. It is intended for maintainers who need to keep explanations useful without allowing historical notes to become accidental specifications.
 
 The project is a compact Python Turtle game. `main.py` remains the authority for runtime behavior; this guide governs documentation maintenance and does not authorize application-code changes.
+
+## 2. Treat the index as the entry point
+
+Use `docs/README.md` to understand the maintained documentation map. A page that is useful but absent from the index is difficult to discover; an indexed page that no longer exists is a broken navigation promise.
