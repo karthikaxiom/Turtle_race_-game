@@ -43,3 +43,7 @@ The threshold check happens before that turtle's movement call. A turtle that cr
 ## 11. Understand the random range
 
 Each movement call uses `random.randint(0, 10)`. Both endpoints are possible, including a zero-distance turn. Do not predict a fixed winner or duration from this rule.
+
+## 12. Follow the result branch
+
+When a participant qualifies, the code sets the race flag false, reads its pen color, compares it with the lowercased bet, and prints a win or loss message. Keep this sequence intact in explanations.
