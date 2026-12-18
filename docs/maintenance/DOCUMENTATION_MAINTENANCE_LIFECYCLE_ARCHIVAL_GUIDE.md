@@ -93,3 +93,7 @@ Use headings in a logical hierarchy and descriptive link text. Do not rely on co
 ## 23. Write useful link labels
 
 Link text should identify the destination or explain why it is useful. Avoid generic labels such as 'here' when a reader needs to understand the destination before opening it.
+
+## 24. Verify relative paths
+
+Check every relative link from the location of the Markdown file that contains it. A path that works from the repository root may be wrong when resolved from a nested maintenance directory.
