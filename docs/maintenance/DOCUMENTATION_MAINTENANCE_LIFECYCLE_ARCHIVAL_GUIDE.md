@@ -53,3 +53,7 @@ Dated maintenance records describe work performed at a point in time. They shoul
 ## 13. Separate facts from recommendations
 
 Label source-derived behavior, manual observations, recommendations, and future proposals distinctly. Readers should be able to tell what the game does from what a maintainer suggests.
+
+## 14. Use precise language for input
+
+When documenting the bet, preserve the distinction between a falsey dialog result and a non-empty string. The current code lowercases the value for comparison but does not trim whitespace or validate it against the configured colors.
