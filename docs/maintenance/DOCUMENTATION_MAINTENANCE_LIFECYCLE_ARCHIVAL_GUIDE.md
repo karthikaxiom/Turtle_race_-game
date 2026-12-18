@@ -33,3 +33,7 @@ Prioritize inaccuracies that could mislead a user about setup, input, execution,
 ## 8. Confirm the current source revision
 
 Before changing behavior descriptions, inspect the current `main.py` and identify the relevant statements. Do not rely solely on a previous guide or an old commit's explanation.
+
+## 9. Classify the proposed edit
+
+Decide whether the task is a correction, clarification, navigation change, new reference, or archival action. This classification helps select the smallest suitable change.
