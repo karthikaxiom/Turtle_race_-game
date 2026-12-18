@@ -89,3 +89,7 @@ Include only examples that clarify a real task. Label illustrative transcripts, 
 ## 22. Use accessible structure
 
 Use headings in a logical hierarchy and descriptive link text. Do not rely on color alone to convey meaning, and keep paragraphs and lists readable when rendered on narrow screens.
+
+## 23. Write useful link labels
+
+Link text should identify the destination or explain why it is useful. Avoid generic labels such as 'here' when a reader needs to understand the destination before opening it.
