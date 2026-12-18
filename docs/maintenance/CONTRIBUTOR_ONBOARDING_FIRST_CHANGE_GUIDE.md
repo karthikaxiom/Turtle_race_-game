@@ -63,3 +63,7 @@ The final `screen.exitonclick()` call follows the race logic. The window closes 
 ## 16. Set up Python
 
 Use a Python 3 installation with the standard-library `turtle` and `random` modules available. The GUI also depends on Tk support supplied by the Python environment.
+
+## 17. Use a graphical desktop
+
+Run the game in an environment capable of opening a desktop window. A headless environment may not support the interactive Turtle window, even if Python itself is installed correctly.
