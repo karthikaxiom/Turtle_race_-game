@@ -155,3 +155,7 @@ State the purpose, files affected, runtime impact, verification performed, and k
 ## 39. Respond to review with evidence
 
 When a reviewer identifies an issue, answer with the exact correction or a concise explanation grounded in source or observed behavior. Re-run relevant checks after changing the contribution.
+
+## 40. Leave a maintainable handoff
+
+Ensure the final documentation is indexed, links resolve, canonical ownership is clear, and unresolved limitations are visible. A future maintainer should be able to understand why the change exists and how it was checked.
