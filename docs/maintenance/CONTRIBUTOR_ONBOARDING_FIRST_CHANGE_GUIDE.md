@@ -19,3 +19,7 @@ Trace screen creation, dimensions, title, configuration lists, and the input dia
 ## 5. Understand the input gate
 
 The dialog result is stored before turtle creation, and the race flag is set from its truthiness afterward. A cancelled or empty result leaves the race inactive; a non-empty value enables it even when it is not a supported color.
+
+## 6. Inspect the participant configuration
+
+Review the color and vertical-position lists together. Their shared index associates each participant color with one lane. Preserve their pairing and ordering when explaining the current setup.
