@@ -105,3 +105,7 @@ When linking to a heading, verify its generated anchor and exact spelling. Keep 
 ## 26. Avoid unnecessary duplication
 
 Before copying a paragraph into another page, ask whether a short summary and link would serve the reader better. Duplicated detail creates multiple places that can drift after a source change.
+
+## 27. Review neighboring pages for conflicts
+
+A new or revised page should not contradict the lifecycle overview, behavior checklist, or another canonical topic page. If an inconsistency is found, decide which page owns the correction and update dependent summaries.
