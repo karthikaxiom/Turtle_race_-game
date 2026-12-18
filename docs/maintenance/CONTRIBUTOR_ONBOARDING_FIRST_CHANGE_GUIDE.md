@@ -127,3 +127,7 @@ Compare every copied code fragment with the current source. Preserve indentation
 ## 32. Review claims about tests
 
 The project contribution guide describes manual checks. Do not claim automated tests, CI, coverage, or cross-platform verification unless those facilities exist and have actually been run.
+
+## 33. Plan manual verification
+
+For runtime changes, identify the specific input path and visible behavior to inspect. Include the graphics window and terminal where relevant, and note the environment used.
