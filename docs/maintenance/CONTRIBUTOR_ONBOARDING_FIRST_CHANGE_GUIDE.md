@@ -131,3 +131,7 @@ The project contribution guide describes manual checks. Do not claim automated t
 ## 33. Plan manual verification
 
 For runtime changes, identify the specific input path and visible behavior to inspect. Include the graphics window and terminal where relevant, and note the environment used.
+
+## 34. Handle randomness appropriately
+
+Verify the movement rule and boundary behavior rather than expecting a specific participant to win. If a captured run is included, label it as one observation, not a deterministic expected result.
