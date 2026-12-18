@@ -69,3 +69,7 @@ The source checks whether `xcor()` is strictly greater than 370. Do not change t
 ## 17. Preserve loop ordering
 
 The threshold check precedes that turtle's forward movement. The inner participant loop continues after the race flag is set false; explain same-pass behavior without suggesting an immediate break.
+
+## 18. Distinguish output channels
+
+The turtles move in the graphics window, while result messages are printed to the terminal. Keep screenshots and text descriptions clear about which output surface they demonstrate.
