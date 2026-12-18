@@ -77,3 +77,7 @@ The turtles move in the graphics window, while result messages are printed to th
 ## 19. Describe shutdown accurately
 
 The program reaches `screen.exitonclick()` after the race logic, including the cancelled-input path. Do not document an automatic close, restart, or keyboard shortcut that the source does not implement.
+
+## 20. Draft for direct comprehension
+
+Use short paragraphs, descriptive headings, and concrete wording. Introduce specialized terms before relying on them, and avoid vague phrases such as 'the system handles it' when the actual behavior can be named.
