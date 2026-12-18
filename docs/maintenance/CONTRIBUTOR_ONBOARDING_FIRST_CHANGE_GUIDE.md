@@ -115,3 +115,7 @@ Do not reformat or reorganize unrelated code while making a focused change. A sm
 ## 29. Use source-backed terminology
 
 Use consistent terms for the input dialog, turtle list, race flag, threshold check, random movement, terminal result, graphics window, and click-to-close action. Avoid introducing alternate names that obscure the implementation.
+
+## 30. Verify documentation links
+
+Check relative Markdown links against the target branch before submitting. Confirm both the path and the destination's relevance; a link that resolves to an unrelated page is still a documentation defect.
