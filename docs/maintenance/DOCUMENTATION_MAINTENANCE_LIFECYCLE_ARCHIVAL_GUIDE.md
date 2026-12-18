@@ -117,3 +117,7 @@ Compare snippets with the current source, including indentation, comparison oper
 ## 29. Verify command instructions
 
 Check that commands use the actual repository name, entry-point filename, and expected working directory. Avoid platform-specific installation commands unless the operating system is stated.
+
+## 30. State environment limits
+
+GUI behavior depends on Python Tk support and a desktop environment able to display the Turtle window. Make these prerequisites visible in setup and troubleshooting material.
