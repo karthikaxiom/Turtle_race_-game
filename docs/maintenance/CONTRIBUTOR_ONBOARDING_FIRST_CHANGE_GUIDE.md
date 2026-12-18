@@ -23,3 +23,7 @@ The dialog result is stored before turtle creation, and the race flag is set fro
 ## 6. Inspect the participant configuration
 
 Review the color and vertical-position lists together. Their shared index associates each participant color with one lane. Preserve their pairing and ordering when explaining the current setup.
+
+## 7. Trace object construction
+
+Follow the loop that creates six turtle objects, applies each configured color, lifts the pen, positions the object, and appends it to the list. Each step contributes to the initial state used by the race loop.
