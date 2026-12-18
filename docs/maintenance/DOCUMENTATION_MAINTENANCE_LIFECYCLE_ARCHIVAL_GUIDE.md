@@ -65,3 +65,7 @@ Descriptions of movement should retain the `random.randint(0, 10)` range, includ
 ## 16. Preserve the finish comparison
 
 The source checks whether `xcor()` is strictly greater than 370. Do not change this to an inclusive comparison in prose, examples, pseudocode, or diagrams.
+
+## 17. Preserve loop ordering
+
+The threshold check precedes that turtle's forward movement. The inner participant loop continues after the race flag is set false; explain same-pass behavior without suggesting an immediate break.
