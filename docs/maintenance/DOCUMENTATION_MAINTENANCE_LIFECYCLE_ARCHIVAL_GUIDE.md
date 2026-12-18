@@ -81,3 +81,7 @@ The program reaches `screen.exitonclick()` after the race logic, including the c
 ## 20. Draft for direct comprehension
 
 Use short paragraphs, descriptive headings, and concrete wording. Introduce specialized terms before relying on them, and avoid vague phrases such as 'the system handles it' when the actual behavior can be named.
+
+## 21. Keep examples proportionate
+
+Include only examples that clarify a real task. Label illustrative transcripts, distinguish them from captured observations, and avoid large snippets that duplicate the source without explaining it.
