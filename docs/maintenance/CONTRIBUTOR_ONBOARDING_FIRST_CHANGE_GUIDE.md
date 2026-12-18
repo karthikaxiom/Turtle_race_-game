@@ -55,3 +55,7 @@ Setting the outer-loop flag false does not break the inner `for` loop. Remaining
 ## 14. Identify output surfaces
 
 Movement appears in the Turtle graphics window; result messages are printed to the terminal. A complete manual observation should account for both surfaces.
+
+## 15. Understand shutdown
+
+The final `screen.exitonclick()` call follows the race logic. The window closes on a click; do not claim a timer-based or keyboard-based close action.
