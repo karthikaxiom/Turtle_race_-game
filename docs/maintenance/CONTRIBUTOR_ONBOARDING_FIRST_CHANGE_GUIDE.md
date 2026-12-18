@@ -31,3 +31,7 @@ Follow the loop that creates six turtle objects, applies each configured color, 
 ## 8. Understand the main loop
 
 Read the outer `while race_on` and inner traversal as nested control flow. The outer condition controls whether another pass begins; the inner loop processes the current participant collection.
+
+## 9. Read the finish condition literally
+
+The source tests whether a turtle's x-coordinate is strictly greater than 370. Do not simplify this to greater-than-or-equal or describe it as a drawn finish line.
