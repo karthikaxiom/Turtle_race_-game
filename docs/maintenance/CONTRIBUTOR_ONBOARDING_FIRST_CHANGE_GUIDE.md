@@ -75,3 +75,7 @@ Use the root README's clone and run instructions. Running from the repository ro
 ## 19. Launch from a terminal
 
 A terminal launch makes standard-output messages visible. If the script is launched in a way that hides the terminal, the graphics window may appear without an obvious place to see the result text.
+
+## 20. Explore documentation by topic
+
+Use the docs index to choose the narrowest page relevant to the question: input, movement, threshold timing, output, or shutdown. Prefer updating an existing canonical page when it already owns the topic.
