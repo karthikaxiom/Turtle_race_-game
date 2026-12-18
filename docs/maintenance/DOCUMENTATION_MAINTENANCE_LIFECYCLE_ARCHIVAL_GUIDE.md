@@ -25,3 +25,7 @@ Identify whether a page serves a player, contributor, reviewer, or maintainer. U
 ## 6. Capture maintenance requests
 
 Record the requested correction, the page or claim involved, and the reason it matters. Separate a reported documentation defect from a proposed runtime change.
+
+## 7. Triage by impact
+
+Prioritize inaccuracies that could mislead a user about setup, input, execution, results, or shutdown. Cosmetic improvements can be scheduled after correctness and discoverability issues.
