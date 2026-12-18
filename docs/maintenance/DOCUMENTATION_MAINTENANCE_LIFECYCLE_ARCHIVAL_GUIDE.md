@@ -9,3 +9,7 @@ The project is a compact Python Turtle game. `main.py` remains the authority for
 ## 2. Treat the index as the entry point
 
 Use `docs/README.md` to understand the maintained documentation map. A page that is useful but absent from the index is difficult to discover; an indexed page that no longer exists is a broken navigation promise.
+
+## 3. Assign a clear page purpose
+
+Each maintained page should answer a recognizable reader question. State its scope early and avoid combining unrelated operational, behavioral, and historical topics merely because they share a keyword.
