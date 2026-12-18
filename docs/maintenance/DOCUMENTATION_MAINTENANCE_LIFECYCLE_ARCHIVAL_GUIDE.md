@@ -113,3 +113,7 @@ A new or revised page should not contradict the lifecycle overview, behavior che
 ## 28. Verify code fragments manually
 
 Compare snippets with the current source, including indentation, comparison operators, arguments, and ordering. Mark pseudocode explicitly and do not imply that an altered fragment is copied verbatim.
+
+## 29. Verify command instructions
+
+Check that commands use the actual repository name, entry-point filename, and expected working directory. Avoid platform-specific installation commands unless the operating system is stated.
