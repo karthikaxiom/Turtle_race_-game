@@ -27,3 +27,7 @@ Review the color and vertical-position lists together. Their shared index associ
 ## 7. Trace object construction
 
 Follow the loop that creates six turtle objects, applies each configured color, lifts the pen, positions the object, and appends it to the list. Each step contributes to the initial state used by the race loop.
+
+## 8. Understand the main loop
+
+Read the outer `while race_on` and inner traversal as nested control flow. The outer condition controls whether another pass begins; the inner loop processes the current participant collection.
