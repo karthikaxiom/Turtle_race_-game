@@ -103,3 +103,7 @@ State what the contribution should make clearer or safer to review. For document
 ## 26. Keep runtime scope explicit
 
 Say whether the change modifies `main.py` or runtime behavior. Documentation-only work should not imply that the game has been tested or changed. Code changes should identify the affected execution path.
+
+## 27. Preserve project simplicity
+
+The project is a small single-file exercise. Keep additions proportionate, avoid unnecessary frameworks, and explain any proposed dependency in terms of a concrete requirement.
