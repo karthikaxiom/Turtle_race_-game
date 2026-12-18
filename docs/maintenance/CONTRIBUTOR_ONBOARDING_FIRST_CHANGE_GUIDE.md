@@ -39,3 +39,7 @@ The source tests whether a turtle's x-coordinate is strictly greater than 370. D
 ## 10. Preserve check-before-move ordering
 
 The threshold check happens before that turtle's movement call. A turtle that crosses the threshold during movement is not recognized until a later turn. This ordering is important when describing timing.
+
+## 11. Understand the random range
+
+Each movement call uses `random.randint(0, 10)`. Both endpoints are possible, including a zero-distance turn. Do not predict a fixed winner or duration from this rule.
