@@ -159,3 +159,7 @@ When a reviewer identifies an issue, answer with the exact correction or a conci
 ## 40. Leave a maintainable handoff
 
 Ensure the final documentation is indexed, links resolve, canonical ownership is clear, and unresolved limitations are visible. A future maintainer should be able to understand why the change exists and how it was checked.
+
+## 41. First-change completion checklist
+
+Before calling a first contribution ready, confirm that the repository and source were inspected; the issue and intended outcome are clear; scope is narrow; current behavior is distinguished from proposals; documentation links and snippets are checked; runtime verification is proportionate to the change; random outcomes are not overclaimed; the diff contains no unrelated or private material; and the contribution summary records evidence and limitations.
