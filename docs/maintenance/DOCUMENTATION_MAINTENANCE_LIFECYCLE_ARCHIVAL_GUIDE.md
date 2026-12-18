@@ -49,3 +49,7 @@ A new page should have a distinct purpose that cannot be served clearly by an ex
 ## 12. Keep maintenance notes historical
 
 Dated maintenance records describe work performed at a point in time. They should not be treated as current behavioral specifications unless the current source and maintained references independently support the claim.
+
+## 13. Separate facts from recommendations
+
+Label source-derived behavior, manual observations, recommendations, and future proposals distinctly. Readers should be able to tell what the game does from what a maintainer suggests.
