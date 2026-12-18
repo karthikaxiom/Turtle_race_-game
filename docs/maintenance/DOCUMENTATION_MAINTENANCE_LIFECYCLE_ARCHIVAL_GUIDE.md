@@ -29,3 +29,7 @@ Record the requested correction, the page or claim involved, and the reason it m
 ## 7. Triage by impact
 
 Prioritize inaccuracies that could mislead a user about setup, input, execution, results, or shutdown. Cosmetic improvements can be scheduled after correctness and discoverability issues.
+
+## 8. Confirm the current source revision
+
+Before changing behavior descriptions, inspect the current `main.py` and identify the relevant statements. Do not rely solely on a previous guide or an old commit's explanation.
