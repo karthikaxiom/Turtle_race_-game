@@ -121,3 +121,7 @@ Check that commands use the actual repository name, entry-point filename, and ex
 ## 30. State environment limits
 
 GUI behavior depends on Python Tk support and a desktop environment able to display the Turtle window. Make these prerequisites visible in setup and troubleshooting material.
+
+## 31. Do not overstate verification
+
+Distinguish a link check, source inspection, manual GUI run, and automated test. Claim only the checks actually performed; do not imply an automated suite or CI workflow without evidence.
