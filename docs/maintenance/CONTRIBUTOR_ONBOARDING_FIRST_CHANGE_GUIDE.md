@@ -95,3 +95,7 @@ Explain what a reader or maintainer cannot currently understand, where the confu
 ## 24. Check for an existing owner page
 
 Before creating a new Markdown file, search the index and relevant pages for an existing canonical home. A focused addition to an established page is usually easier to maintain than another overlapping guide.
+
+## 25. Define the intended outcome
+
+State what the contribution should make clearer or safer to review. For documentation work, describe the intended reader outcome; for code work, describe the intended observable behavior and any preserved invariants.
