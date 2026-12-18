@@ -17,3 +17,7 @@ Each maintained page should answer a recognizable reader question. State its sco
 ## 4. Prefer one canonical owner
 
 Choose one page as the canonical home for each detailed topic. Other pages should link to it or summarize only what their own audience needs, rather than duplicating full explanations.
+
+## 5. Define the intended audience
+
+Identify whether a page serves a player, contributor, reviewer, or maintainer. Use terminology and detail appropriate to that audience, and avoid making every page repeat the full repository introduction.
