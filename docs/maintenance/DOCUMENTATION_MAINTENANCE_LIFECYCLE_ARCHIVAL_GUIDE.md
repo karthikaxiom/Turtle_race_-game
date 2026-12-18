@@ -145,3 +145,7 @@ An archived document should explain why it was archived, what period or purpose 
 ## 36. Remove stale navigation carefully
 
 Before removing an index entry, search for references that point to the page. Redirect readers to a maintained replacement where possible and verify that no remaining navigation path implies the retired page is current.
+
+## 37. Complete the maintenance record
+
+A finished documentation change should leave a clear page purpose, accurate source references, checked links, appropriate index navigation, and an honest statement of verification and limitations. Revisit the page when later source changes affect its claims.
