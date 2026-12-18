@@ -73,3 +73,7 @@ The threshold check precedes that turtle's forward movement. The inner participa
 ## 18. Distinguish output channels
 
 The turtles move in the graphics window, while result messages are printed to the terminal. Keep screenshots and text descriptions clear about which output surface they demonstrate.
+
+## 19. Describe shutdown accurately
+
+The program reaches `screen.exitonclick()` after the race logic, including the cancelled-input path. Do not document an automatic close, restart, or keyboard shortcut that the source does not implement.
