@@ -57,3 +57,7 @@ Label source-derived behavior, manual observations, recommendations, and future 
 ## 14. Use precise language for input
 
 When documenting the bet, preserve the distinction between a falsey dialog result and a non-empty string. The current code lowercases the value for comparison but does not trim whitespace or validate it against the configured colors.
+
+## 15. Preserve the movement rule
+
+Descriptions of movement should retain the `random.randint(0, 10)` range, including the possibility of zero. Do not imply deterministic movement or a guaranteed winner.
