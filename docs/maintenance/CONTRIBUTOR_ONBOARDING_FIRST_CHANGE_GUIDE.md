@@ -51,3 +51,7 @@ When a participant qualifies, the code sets the race flag false, reads its pen c
 ## 13. Know why the inner pass continues
 
 Setting the outer-loop flag false does not break the inner `for` loop. Remaining participants in that pass are still visited and moved before the outer condition is checked again.
+
+## 14. Identify output surfaces
+
+Movement appears in the Turtle graphics window; result messages are printed to the terminal. A complete manual observation should account for both surfaces.
