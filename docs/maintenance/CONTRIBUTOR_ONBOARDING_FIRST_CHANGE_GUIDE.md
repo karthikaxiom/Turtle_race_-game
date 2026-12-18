@@ -119,3 +119,7 @@ Use consistent terms for the input dialog, turtle list, race flag, threshold che
 ## 30. Verify documentation links
 
 Check relative Markdown links against the target branch before submitting. Confirm both the path and the destination's relevance; a link that resolves to an unrelated page is still a documentation defect.
+
+## 31. Review code examples
+
+Compare every copied code fragment with the current source. Preserve indentation, condition operators, call arguments, and statement order. Mark pseudocode as pseudocode rather than presenting it as executable source.
