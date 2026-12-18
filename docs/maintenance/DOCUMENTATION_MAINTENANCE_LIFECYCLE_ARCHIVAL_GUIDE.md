@@ -133,3 +133,7 @@ After creating or renaming a maintained page, add or update its entry in `docs/R
 ## 33. Review the published navigation
 
 After indexing, fetch the index again and confirm the new entry appears exactly once. Check that it is placed in a sensible section and does not displace or duplicate an existing canonical reference.
+
+## 34. Supersede rather than silently erase
+
+When a page is no longer current, prefer an explicit supersession note and a link to its replacement when that history helps readers. Do not leave an obsolete page looking authoritative or delete context without considering inbound links.
