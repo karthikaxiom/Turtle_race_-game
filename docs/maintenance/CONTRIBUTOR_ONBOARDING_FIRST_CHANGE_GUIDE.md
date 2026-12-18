@@ -147,3 +147,7 @@ Exercise a supported color and an unsupported non-empty value when reviewing inp
 ## 37. Review the diff before submission
 
 Inspect changed files, line-level scope, accidental generated files, and any unexpected edits. Confirm that only intended files changed and that no personal machine paths or secrets were included.
+
+## 38. Write a useful contribution summary
+
+State the purpose, files affected, runtime impact, verification performed, and known limitations. Keep claims proportional to the evidence actually collected.
