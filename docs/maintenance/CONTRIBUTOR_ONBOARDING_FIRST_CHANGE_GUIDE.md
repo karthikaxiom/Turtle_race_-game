@@ -151,3 +151,7 @@ Inspect changed files, line-level scope, accidental generated files, and any une
 ## 38. Write a useful contribution summary
 
 State the purpose, files affected, runtime impact, verification performed, and known limitations. Keep claims proportional to the evidence actually collected.
+
+## 39. Respond to review with evidence
+
+When a reviewer identifies an issue, answer with the exact correction or a concise explanation grounded in source or observed behavior. Re-run relevant checks after changing the contribution.
