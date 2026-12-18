@@ -83,3 +83,7 @@ Use the docs index to choose the narrowest page relevant to the question: input,
 ## 21. Distinguish current behavior from proposals
 
 The README lists possible extensions separately from current features. Do not present restart controls, sound, persistent scores, or speed boosts as implemented behavior unless source changes establish them.
+
+## 22. Make the first contribution small
+
+Choose one narrowly scoped correction, clarification, or missing explanation. Avoid combining unrelated cleanup, feature requests, formatting changes, and behavior changes in a first contribution.
