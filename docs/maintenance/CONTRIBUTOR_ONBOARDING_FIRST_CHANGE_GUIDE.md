@@ -59,3 +59,7 @@ Movement appears in the Turtle graphics window; result messages are printed to t
 ## 15. Understand shutdown
 
 The final `screen.exitonclick()` call follows the race logic. The window closes on a click; do not claim a timer-based or keyboard-based close action.
+
+## 16. Set up Python
+
+Use a Python 3 installation with the standard-library `turtle` and `random` modules available. The GUI also depends on Tk support supplied by the Python environment.
