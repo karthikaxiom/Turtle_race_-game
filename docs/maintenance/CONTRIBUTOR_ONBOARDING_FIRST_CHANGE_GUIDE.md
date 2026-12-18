@@ -67,3 +67,7 @@ Use a Python 3 installation with the standard-library `turtle` and `random` modu
 ## 17. Use a graphical desktop
 
 Run the game in an environment capable of opening a desktop window. A headless environment may not support the interactive Turtle window, even if Python itself is installed correctly.
+
+## 18. Run from the repository root
+
+Use the root README's clone and run instructions. Running from the repository root makes the documented relative paths and entry-point command straightforward.
