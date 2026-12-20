@@ -60,3 +60,7 @@ A single successful execution demonstrates that one path worked under one set of
 
 Before treating a result as meaningful, check that the intended revision, dependencies, input, and runtime conditions were actually used. A missing display server or unavailable GUI can prevent a turtle window from opening even when the source logic is unchanged. Record setup failures separately from behavior under test. If a prerequisite is absent, mark the check blocked or not run rather than failed.
 
+## 15. Keep manual checks repeatable
+
+Manual verification is more useful when actions and observations are written consistently. Reuse stable step names, identify the input values, and describe the visible or printed result. Avoid relying on memory after the session. If a manual step is subjective, define the criterion that makes it pass or fail and note any reviewer judgement involved.
+
