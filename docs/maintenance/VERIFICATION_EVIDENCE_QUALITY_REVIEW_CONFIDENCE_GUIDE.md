@@ -48,3 +48,7 @@ Prefer a focused excerpt that contains the relevant context over a large undiffe
 
 A screenshot records a visible state at one moment. It may support claims about displayed text, layout, or a visible dialog, but it cannot establish hidden state, timing outside the captured frame, or behavior across repeated runs. Include a short caption explaining what the image demonstrates and what it does not. Do not present a screenshot as a substitute for source inspection or a complete reproduction record.
 
+## 12. Record unsuccessful attempts
+
+Failed or inconclusive attempts are part of the evidence history when they affect confidence. Note what was attempted, the error or obstacle encountered, and whether the attempt was relevant to the review question. Do not silently discard failures and report only a successful retry if the earlier result reveals an environmental or intermittent issue. Separate an invalid test setup from a genuine product failure.
+
