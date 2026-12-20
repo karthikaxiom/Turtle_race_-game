@@ -116,3 +116,7 @@ The absence of a reported issue may mean that no issue exists, that the check di
 
 A conclusion should point to the evidence items, identify the revision, and state the reasoning that connects them. Another maintainer should be able to retrace the judgement without reconstructing an undocumented conversation. Keep the conclusion short, but include any caveat that materially changes its meaning. If the conclusion depends on an assumption, name that assumption.
 
+## 29. Record decisions and follow-up owners
+
+When evidence leads to a decision, record the outcome, rationale, and any follow-up action. Assign an owner and a practical trigger or due point where possible. Unassigned follow-ups tend to disappear, while a decision without rationale is difficult to revisit. If no action is required, state why the evidence is sufficient for closure.
+
