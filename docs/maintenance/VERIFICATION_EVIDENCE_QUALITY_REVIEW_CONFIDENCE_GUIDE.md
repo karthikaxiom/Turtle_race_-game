@@ -80,3 +80,7 @@ Link each material conclusion to the requirement, issue, source construct, or do
 
 A negative result should say what was checked and what was not found. For example, “no error appeared in this run” is narrower and more accurate than “there are no errors.” Define the observation window and conditions so the statement cannot be mistaken for a guarantee. Negative evidence is useful only when the search or check was capable of detecting the condition.
 
+## 20. Record scope exclusions
+
+List relevant paths or scenarios that were not exercised, especially when a review is intentionally narrow. Explain whether they were excluded because they were unaffected, unavailable, too costly, or outside the agreed scope. A concise exclusion record prevents readers from assuming that untested areas were implicitly covered.
+
