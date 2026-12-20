@@ -20,3 +20,7 @@ Source facts are statements directly supported by the current code or configurat
 
 Capture only environment details that could affect the reviewed behavior, such as Python version, operating system, desktop session, display availability, and relevant dependency versions. Avoid collecting unrelated machine identifiers or personal information. When an environmental detail is unknown, say so rather than filling the gap with a default assumption. The purpose is to help another reviewer interpret or reproduce the observation.
 
+## 5. Match evidence to the claim
+
+Choose evidence that directly addresses the claim. A source excerpt can support a statement about control flow; a runtime observation can support a statement about what appeared during a particular execution; a dependency check can support a setup claim. Do not use a screenshot of a window to prove a random movement property or a successful import to prove the entire race completes. Evidence should be relevant, not merely available.
+
