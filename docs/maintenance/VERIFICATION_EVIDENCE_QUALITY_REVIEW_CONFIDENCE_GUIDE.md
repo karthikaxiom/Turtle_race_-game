@@ -100,3 +100,7 @@ The amount of verification should reflect the change's reach and risk. A link co
 
 Evidence can become stale when source code, dependencies, operating systems, or documentation change. Before reusing an older result, compare its revision and environment with the current review. Re-run checks when the underlying assumptions no longer hold. If evidence is retained only as historical context, label it as such and avoid using it as current verification.
 
+## 25. Preserve privacy in evidence
+
+Remove credentials, access tokens, private contact details, and unrelated personal data before sharing evidence. Keep enough technical context to support the finding while minimizing exposure. If sensitive content is discovered in a repository artifact, avoid reproducing it in issue text or screenshots and follow the appropriate remediation process. Privacy redaction should be documented without copying the secret into the record.
+
