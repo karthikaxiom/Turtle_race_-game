@@ -112,3 +112,7 @@ If a tool, environment, or connector cannot perform a requested check, record th
 
 The absence of a reported issue may mean that no issue exists, that the check did not cover it, or that the evidence was incomplete. Describe the actual search boundary and avoid turning silence into assurance. For example, a clean short run does not establish that all input values or all desktop environments are supported.
 
+## 28. Make review conclusions auditable
+
+A conclusion should point to the evidence items, identify the revision, and state the reasoning that connects them. Another maintainer should be able to retrace the judgement without reconstructing an undocumented conversation. Keep the conclusion short, but include any caveat that materially changes its meaning. If the conclusion depends on an assumption, name that assumption.
+
