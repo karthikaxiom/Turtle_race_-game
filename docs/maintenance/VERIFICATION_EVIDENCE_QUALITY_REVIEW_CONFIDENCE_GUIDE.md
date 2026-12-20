@@ -28,3 +28,7 @@ Choose evidence that directly addresses the claim. A source excerpt can support 
 
 Keep the original log, screenshot, or command result unchanged when it is being used to support a review conclusion. If annotations or redactions are necessary, retain a clearly identified working copy and explain the transformation. Do not edit output to make it appear cleaner or more conclusive. A reviewer should be able to distinguish the original observation from commentary added afterward.
 
+## 7. Use timestamps with context
+
+Record when an observation was made and the timezone used. A timestamp without a timezone can be misread when contributors work across locations. For a sequence of events, preserve their order and note any clock uncertainty. Timestamps help correlate evidence with revisions and actions, but they do not by themselves establish causation.
+
