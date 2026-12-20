@@ -76,3 +76,7 @@ Confirm that files are readable, links resolve to the intended artifact, and exc
 
 Link each material conclusion to the requirement, issue, source construct, or documented behavior it addresses. Traceability helps reviewers see why an artifact was collected and whether an important claim remains unsupported. If no requirement exists, state that the check is exploratory or diagnostic. Do not invent a formal acceptance criterion after the fact.
 
+## 19. Make negative results explicit
+
+A negative result should say what was checked and what was not found. For example, “no error appeared in this run” is narrower and more accurate than “there are no errors.” Define the observation window and conditions so the statement cannot be mistaken for a guarantee. Negative evidence is useful only when the search or check was capable of detecting the condition.
+
