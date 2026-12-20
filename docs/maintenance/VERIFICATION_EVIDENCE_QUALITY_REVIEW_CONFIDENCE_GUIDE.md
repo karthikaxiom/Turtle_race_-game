@@ -16,3 +16,7 @@ Identify the exact commit or branch state that the evidence concerns. A result f
 
 Source facts are statements directly supported by the current code or configuration. Observations are outcomes seen while running or inspecting the program in a particular environment. Keep the two categories distinct: reading a conditional does not demonstrate a GUI interaction, and seeing one successful run does not prove every possible input path. Label each claim so a later reader can understand what kind of evidence supports it.
 
+## 4. Record the environment that matters
+
+Capture only environment details that could affect the reviewed behavior, such as Python version, operating system, desktop session, display availability, and relevant dependency versions. Avoid collecting unrelated machine identifiers or personal information. When an environmental detail is unknown, say so rather than filling the gap with a default assumption. The purpose is to help another reviewer interpret or reproduce the observation.
+
