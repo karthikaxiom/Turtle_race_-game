@@ -40,3 +40,7 @@ A reproducible report states the starting state, the actions taken, the input su
 
 Write the expected result separately from the observed result. The expected result should come from an identified requirement or source-backed behavior, not from what the reviewer hopes will happen. The observed result should describe what actually occurred, including partial completion, delay, or missing output. This separation makes mismatches visible and avoids rewriting expectations after seeing a result.
 
+## 10. Capture the smallest useful excerpt
+
+Prefer a focused excerpt that contains the relevant context over a large undifferentiated log. Preserve enough surrounding lines to show the event sequence and avoid removing warnings that change interpretation. If the excerpt is shortened, note the source and the selection boundary. Large evidence bundles can obscure the important detail and make review slower.
+
