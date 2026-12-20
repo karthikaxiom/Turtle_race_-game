@@ -132,3 +132,7 @@ A short summary helps readers understand a bundle, but it should not replace the
 
 For this repository, verify behavioral statements against the current `main.py` before publishing them. A historical maintenance note may explain why a decision was made, but it is not authoritative for present runtime behavior. When the source does not establish a claim, label it as an assumption, user-facing expectation, or unverified observation instead of stating it as fact.
 
+## 33. Avoid evidence duplication
+
+Do not store multiple identical copies of the same artifact unless there is a clear archival or distribution reason. Link to a canonical record and note any transformed version. Duplication creates uncertainty about which copy is authoritative and makes later corrections harder to propagate.
+
