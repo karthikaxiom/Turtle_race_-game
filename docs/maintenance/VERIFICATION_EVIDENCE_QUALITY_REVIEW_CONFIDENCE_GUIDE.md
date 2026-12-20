@@ -140,3 +140,7 @@ Do not store multiple identical copies of the same artifact unless there is a cl
 
 Before closing a review, confirm that each material finding has a disposition, unresolved limitations are visible, and follow-up actions have owners. Mark checks as passed, failed, blocked, or not run using their actual outcomes. Do not convert blocked checks into passes merely because the review deadline has arrived. A deliberate closeout preserves the difference between verified behavior and remaining uncertainty.
 
+## 35. Reassess confidence when context changes
+
+Confidence is not permanent. A new reproduction, source change, environment report, or contradictory observation may strengthen or weaken an earlier conclusion. Reopen the evidence record when new information materially changes the reasoning, and preserve the prior conclusion as history rather than silently rewriting it. The goal is a traceable judgement that evolves with evidence.
+
