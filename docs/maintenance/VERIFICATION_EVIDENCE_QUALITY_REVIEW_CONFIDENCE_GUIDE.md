@@ -24,3 +24,7 @@ Capture only environment details that could affect the reviewed behavior, such a
 
 Choose evidence that directly addresses the claim. A source excerpt can support a statement about control flow; a runtime observation can support a statement about what appeared during a particular execution; a dependency check can support a setup claim. Do not use a screenshot of a window to prove a random movement property or a successful import to prove the entire race completes. Evidence should be relevant, not merely available.
 
+## 6. Preserve the original evidence
+
+Keep the original log, screenshot, or command result unchanged when it is being used to support a review conclusion. If annotations or redactions are necessary, retain a clearly identified working copy and explain the transformation. Do not edit output to make it appear cleaner or more conclusive. A reviewer should be able to distinguish the original observation from commentary added afterward.
+
