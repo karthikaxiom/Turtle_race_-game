@@ -56,3 +56,7 @@ Failed or inconclusive attempts are part of the evidence history when they affec
 
 A single successful execution demonstrates that one path worked under one set of conditions. It does not prove reliability, universal compatibility, or correctness for every input. State the number of attempts and the conditions exercised. Where repetition is important, use a small documented sample and report the observed variation rather than implying statistical certainty.
 
+## 14. Verify the test setup before interpreting results
+
+Before treating a result as meaningful, check that the intended revision, dependencies, input, and runtime conditions were actually used. A missing display server or unavailable GUI can prevent a turtle window from opening even when the source logic is unchanged. Record setup failures separately from behavior under test. If a prerequisite is absent, mark the check blocked or not run rather than failed.
+
