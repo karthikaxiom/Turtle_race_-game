@@ -76,3 +76,5 @@ When pages overlap, prefer the maintained overview linked above and check `main.
 - [Documentation example and scenario fidelity guide](maintenance/DOCUMENTATION_EXAMPLE_SCENARIO_FIDELITY_GUIDE.md) — a practical standard for source-faithful walkthroughs, examples, expected outputs, command snippets, screenshots, and scenario assumptions.
 - [Contributor onboarding and first-change guide](maintenance/CONTRIBUTOR_ONBOARDING_FIRST_CHANGE_GUIDE.md) — a practical path from repository orientation and source reading to a small, verified, reviewable first contribution.
 - [Documentation maintenance lifecycle and archival guide](maintenance/DOCUMENTATION_MAINTENANCE_LIFECYCLE_ARCHIVAL_GUIDE.md) — a lightweight workflow for documentation intake, ownership, drafting, verification, publication, supersession, and archival.
+
+- [Verification evidence quality and review confidence guide](maintenance/VERIFICATION_EVIDENCE_QUALITY_REVIEW_CONFIDENCE_GUIDE.md) — a practical standard for revision-pinned evidence, reproducible observations, source traceability, privacy, confidence limits, and auditable review conclusions.
