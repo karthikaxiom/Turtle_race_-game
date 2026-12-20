@@ -136,3 +136,7 @@ For this repository, verify behavioral statements against the current `main.py` 
 
 Do not store multiple identical copies of the same artifact unless there is a clear archival or distribution reason. Link to a canonical record and note any transformed version. Duplication creates uncertainty about which copy is authoritative and makes later corrections harder to propagate.
 
+## 34. Close the evidence record deliberately
+
+Before closing a review, confirm that each material finding has a disposition, unresolved limitations are visible, and follow-up actions have owners. Mark checks as passed, failed, blocked, or not run using their actual outcomes. Do not convert blocked checks into passes merely because the review deadline has arrived. A deliberate closeout preserves the difference between verified behavior and remaining uncertainty.
+
