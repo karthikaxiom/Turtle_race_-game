@@ -120,3 +120,7 @@ A conclusion should point to the evidence items, identify the revision, and stat
 
 When evidence leads to a decision, record the outcome, rationale, and any follow-up action. Assign an owner and a practical trigger or due point where possible. Unassigned follow-ups tend to disappear, while a decision without rationale is difficult to revisit. If no action is required, state why the evidence is sufficient for closure.
 
+## 30. Keep evidence naming consistent
+
+Use descriptive file names that identify the subject, revision or date, and evidence type without becoming excessively long. Avoid ambiguous names such as `final2.png` or `test-output-new.txt`. Consistent naming helps maintainers locate the correct artifact and reduces the risk of attaching evidence from a different review.
+
