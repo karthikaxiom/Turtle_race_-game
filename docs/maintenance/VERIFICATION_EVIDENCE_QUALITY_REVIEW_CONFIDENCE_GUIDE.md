@@ -68,3 +68,7 @@ Manual verification is more useful when actions and observations are written con
 
 For each important evidence item, identify who collected it or which automated process produced it. Ownership allows a reviewer to ask about setup details and understand whether the record is first-hand. If evidence is copied from another report, preserve its origin and do not imply that the current reviewer personally reproduced it.
 
+## 17. Check evidence integrity
+
+Confirm that files are readable, links resolve to the intended artifact, and excerpts have not been accidentally truncated. Where a digest or revision identifier is available, retain it to detect later substitution. Integrity checks do not prove that the evidence is correct, but they help establish that the reviewed artifact is the one originally recorded.
+
