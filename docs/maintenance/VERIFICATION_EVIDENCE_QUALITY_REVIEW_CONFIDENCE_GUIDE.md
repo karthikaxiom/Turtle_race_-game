@@ -72,3 +72,7 @@ For each important evidence item, identify who collected it or which automated p
 
 Confirm that files are readable, links resolve to the intended artifact, and excerpts have not been accidentally truncated. Where a digest or revision identifier is available, retain it to detect later substitution. Integrity checks do not prove that the evidence is correct, but they help establish that the reviewed artifact is the one originally recorded.
 
+## 18. Trace evidence to a requirement or source
+
+Link each material conclusion to the requirement, issue, source construct, or documented behavior it addresses. Traceability helps reviewers see why an artifact was collected and whether an important claim remains unsupported. If no requirement exists, state that the check is exploratory or diagnostic. Do not invent a formal acceptance criterion after the fact.
+
