@@ -12,3 +12,7 @@ A useful evidence record begins with a question that can be answered. Examples i
 
 Identify the exact commit or branch state that the evidence concerns. A result from an earlier revision cannot automatically validate a later change, even when the visible file name is unchanged. Include the commit identifier in review notes and retain it alongside screenshots or command output. If the review moves to a new revision, repeat checks affected by that change or explain why existing evidence remains applicable.
 
+## 3. Separate source facts from observations
+
+Source facts are statements directly supported by the current code or configuration. Observations are outcomes seen while running or inspecting the program in a particular environment. Keep the two categories distinct: reading a conditional does not demonstrate a GUI interaction, and seeing one successful run does not prove every possible input path. Label each claim so a later reader can understand what kind of evidence supports it.
+
