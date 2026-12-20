@@ -104,3 +104,7 @@ Evidence can become stale when source code, dependencies, operating systems, or 
 
 Remove credentials, access tokens, private contact details, and unrelated personal data before sharing evidence. Keep enough technical context to support the finding while minimizing exposure. If sensitive content is discovered in a repository artifact, avoid reproducing it in issue text or screenshots and follow the appropriate remediation process. Privacy redaction should be documented without copying the secret into the record.
 
+## 26. Explain tool limitations
+
+If a tool, environment, or connector cannot perform a requested check, record the limitation and its effect on the conclusion. A command that was unavailable is not a failed test, and a partial API response is not a complete inventory. State what was accessible, what remained unchecked, and whether an alternative method was used. Never imply that an unavailable check passed.
+
