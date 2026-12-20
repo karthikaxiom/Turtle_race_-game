@@ -44,3 +44,7 @@ Write the expected result separately from the observed result. The expected resu
 
 Prefer a focused excerpt that contains the relevant context over a large undifferentiated log. Preserve enough surrounding lines to show the event sequence and avoid removing warnings that change interpretation. If the excerpt is shortened, note the source and the selection boundary. Large evidence bundles can obscure the important detail and make review slower.
 
+## 11. Treat screenshots as limited evidence
+
+A screenshot records a visible state at one moment. It may support claims about displayed text, layout, or a visible dialog, but it cannot establish hidden state, timing outside the captured frame, or behavior across repeated runs. Include a short caption explaining what the image demonstrates and what it does not. Do not present a screenshot as a substitute for source inspection or a complete reproduction record.
+
