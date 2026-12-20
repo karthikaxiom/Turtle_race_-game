@@ -92,3 +92,7 @@ When two evidence items disagree, preserve both and investigate differences in r
 
 Severity describes the consequence if a finding is real; confidence describes how strongly the evidence supports that finding. A potentially serious issue can have low confidence when reproduction is incomplete. A minor wording mismatch can have high confidence when directly visible in source. Report both dimensions separately so urgency does not distort the strength of the evidence.
 
+## 23. Use proportionate verification
+
+The amount of verification should reflect the change's reach and risk. A link correction may need a focused destination check, while a change to execution flow requires source review and relevant runtime scenarios. Avoid both extremes: an elaborate test suite for a trivial edit and a cursory glance for a change with broad effects. Explain why the selected checks are proportionate.
+
