@@ -124,3 +124,7 @@ When evidence leads to a decision, record the outcome, rationale, and any follow
 
 Use descriptive file names that identify the subject, revision or date, and evidence type without becoming excessively long. Avoid ambiguous names such as `final2.png` or `test-output-new.txt`. Consistent naming helps maintainers locate the correct artifact and reduces the risk of attaching evidence from a different review.
 
+## 31. Summarize evidence without replacing it
+
+A short summary helps readers understand a bundle, but it should not replace the underlying evidence when that evidence is needed to verify a claim. Include links or paths to the original artifacts and describe any omitted details. Summaries should preserve uncertainty and scope limits rather than compressing them away.
+
