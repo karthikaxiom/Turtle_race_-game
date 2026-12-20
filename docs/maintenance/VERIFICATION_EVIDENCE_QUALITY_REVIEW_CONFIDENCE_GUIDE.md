@@ -128,3 +128,7 @@ Use descriptive file names that identify the subject, revision or date, and evid
 
 A short summary helps readers understand a bundle, but it should not replace the underlying evidence when that evidence is needed to verify a claim. Include links or paths to the original artifacts and describe any omitted details. Summaries should preserve uncertainty and scope limits rather than compressing them away.
 
+## 32. Review documentation claims against current code
+
+For this repository, verify behavioral statements against the current `main.py` before publishing them. A historical maintenance note may explain why a decision was made, but it is not authoritative for present runtime behavior. When the source does not establish a claim, label it as an assumption, user-facing expectation, or unverified observation instead of stating it as fact.
+
