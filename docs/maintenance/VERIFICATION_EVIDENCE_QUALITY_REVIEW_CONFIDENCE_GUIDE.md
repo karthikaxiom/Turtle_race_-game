@@ -108,3 +108,7 @@ Remove credentials, access tokens, private contact details, and unrelated person
 
 If a tool, environment, or connector cannot perform a requested check, record the limitation and its effect on the conclusion. A command that was unavailable is not a failed test, and a partial API response is not a complete inventory. State what was accessible, what remained unchecked, and whether an alternative method was used. Never imply that an unavailable check passed.
 
+## 27. Avoid confusing absence with proof
+
+The absence of a reported issue may mean that no issue exists, that the check did not cover it, or that the evidence was incomplete. Describe the actual search boundary and avoid turning silence into assurance. For example, a clean short run does not establish that all input values or all desktop environments are supported.
+
