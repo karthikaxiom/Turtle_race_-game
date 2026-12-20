@@ -96,3 +96,7 @@ Severity describes the consequence if a finding is real; confidence describes ho
 
 The amount of verification should reflect the change's reach and risk. A link correction may need a focused destination check, while a change to execution flow requires source review and relevant runtime scenarios. Avoid both extremes: an elaborate test suite for a trivial edit and a cursory glance for a change with broad effects. Explain why the selected checks are proportionate.
 
+## 24. Review evidence freshness
+
+Evidence can become stale when source code, dependencies, operating systems, or documentation change. Before reusing an older result, compare its revision and environment with the current review. Re-run checks when the underlying assumptions no longer hold. If evidence is retained only as historical context, label it as such and avoid using it as current verification.
+
