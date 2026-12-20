@@ -88,3 +88,7 @@ List relevant paths or scenarios that were not exercised, especially when a revi
 
 When two evidence items disagree, preserve both and investigate differences in revision, environment, input, timing, and method. Do not select the more convenient result without explanation. If the contradiction cannot be resolved, lower the confidence of the conclusion and record the unresolved question. A transparent uncertainty is more useful than an unsupported definitive statement.
 
+## 22. Separate severity from confidence
+
+Severity describes the consequence if a finding is real; confidence describes how strongly the evidence supports that finding. A potentially serious issue can have low confidence when reproduction is incomplete. A minor wording mismatch can have high confidence when directly visible in source. Report both dimensions separately so urgency does not distort the strength of the evidence.
+
