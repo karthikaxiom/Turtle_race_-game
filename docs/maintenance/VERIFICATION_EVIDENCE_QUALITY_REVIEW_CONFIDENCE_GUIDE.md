@@ -64,3 +64,7 @@ Before treating a result as meaningful, check that the intended revision, depend
 
 Manual verification is more useful when actions and observations are written consistently. Reuse stable step names, identify the input values, and describe the visible or printed result. Avoid relying on memory after the session. If a manual step is subjective, define the criterion that makes it pass or fail and note any reviewer judgement involved.
 
+## 16. Identify the evidence owner
+
+For each important evidence item, identify who collected it or which automated process produced it. Ownership allows a reviewer to ask about setup details and understand whether the record is first-hand. If evidence is copied from another report, preserve its origin and do not imply that the current reviewer personally reproduced it.
+
