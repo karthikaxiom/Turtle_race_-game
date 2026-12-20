@@ -52,3 +52,7 @@ A screenshot records a visible state at one moment. It may support claims about 
 
 Failed or inconclusive attempts are part of the evidence history when they affect confidence. Note what was attempted, the error or obstacle encountered, and whether the attempt was relevant to the review question. Do not silently discard failures and report only a successful retry if the earlier result reveals an environmental or intermittent issue. Separate an invalid test setup from a genuine product failure.
 
+## 13. Avoid overclaiming from one run
+
+A single successful execution demonstrates that one path worked under one set of conditions. It does not prove reliability, universal compatibility, or correctness for every input. State the number of attempts and the conditions exercised. Where repetition is important, use a small documented sample and report the observed variation rather than implying statistical certainty.
+
