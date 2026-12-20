@@ -32,3 +32,7 @@ Keep the original log, screenshot, or command result unchanged when it is being 
 
 Record when an observation was made and the timezone used. A timestamp without a timezone can be misread when contributors work across locations. For a sequence of events, preserve their order and note any clock uncertainty. Timestamps help correlate evidence with revisions and actions, but they do not by themselves establish causation.
 
+## 8. Describe reproduction steps precisely
+
+A reproducible report states the starting state, the actions taken, the input supplied, and the expected and observed outcomes. Use numbered steps when order matters. Avoid phrases such as “run normally” or “try again” unless the exact action is already defined elsewhere. A second person should be able to follow the steps without relying on undocumented knowledge.
+
