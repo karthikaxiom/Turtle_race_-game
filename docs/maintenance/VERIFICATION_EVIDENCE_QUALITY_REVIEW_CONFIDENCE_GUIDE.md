@@ -36,3 +36,7 @@ Record when an observation was made and the timezone used. A timestamp without a
 
 A reproducible report states the starting state, the actions taken, the input supplied, and the expected and observed outcomes. Use numbered steps when order matters. Avoid phrases such as “run normally” or “try again” unless the exact action is already defined elsewhere. A second person should be able to follow the steps without relying on undocumented knowledge.
 
+## 9. Distinguish expected and observed results
+
+Write the expected result separately from the observed result. The expected result should come from an identified requirement or source-backed behavior, not from what the reviewer hopes will happen. The observed result should describe what actually occurred, including partial completion, delay, or missing output. This separation makes mismatches visible and avoids rewriting expectations after seeing a result.
+
