@@ -144,3 +144,7 @@ Conclude with whether the impact is understood well enough to proceed, whether a
 
 Revisit this guide when repository structure or review practice changes. Keep examples aligned with the current source and remove instructions that no longer apply. Use the sections as prompts for reasoning, not as boxes to tick mechanically: a high-quality assessment explains the relevant dependencies and evidence for the particular change.
 
+
+## 36. Use a concise impact summary
+
+A completed assessment can be summarized with five fields: proposed outcome, direct change surface, highest-risk dependency paths, verification evidence, and unresolved limitations. Keep the summary brief enough to scan while linking to the detailed reasoning. This format makes impact reviews comparable across changes without forcing every proposal into an identical level of analysis.
