@@ -36,3 +36,7 @@ List externally visible effects associated with the proposed change, such as ter
 
 Direct impact is the behavior or artifact changed by the edit itself. Indirect impact includes downstream behavior, user expectations, tests, examples, and documentation that rely on it. Mark these categories separately and explain the dependency path. This avoids both underestimating consequences and treating every nearby file as automatically affected.
 
+## 9. Identify invariants to preserve
+
+Write down the properties that should remain true after the change. Examples may include the six configured turtle colors, their lane ordering, the source-defined finish comparison, or the final click-to-close interaction. Confirm each invariant against the baseline source. An invariant is useful only when it is specific enough to verify.
+
