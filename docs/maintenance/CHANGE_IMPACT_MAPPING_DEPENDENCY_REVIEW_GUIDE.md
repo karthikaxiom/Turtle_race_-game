@@ -96,3 +96,7 @@ Review how the affected code behaves when an operation fails, input is absent, o
 
 Consider whether the change alters creation or release of windows, files, connections, or other resources. Check that shutdown and cleanup remain reachable under the relevant execution paths. For GUI behavior, verify that a failure during startup does not lead documentation to promise a window or interaction that never became available.
 
+## 24. Review security and privacy implications
+
+Check whether the proposal introduces new input surfaces, file access, external communication, credentials, or personal data into logs and artifacts. Minimize collection and exposure. For a documentation-only change, ensure examples do not accidentally publish secrets or encourage unsafe handling. State when no new security-sensitive surface is introduced only after reviewing the actual diff.
+
