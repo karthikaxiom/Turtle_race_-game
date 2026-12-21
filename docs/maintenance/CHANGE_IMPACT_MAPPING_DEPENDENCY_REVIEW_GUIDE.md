@@ -52,3 +52,7 @@ Trace how user input enters the program and what validation or normalization occ
 
 Identify all outputs that a user or external process can observe, including printed messages, window title, visual state, and interaction prompts. Determine whether the proposal changes wording, timing, ordering, or the conditions under which output appears. A small change to a branch can alter which message is shown or whether a user sees it at all.
 
+## 13. Consider lifecycle effects
+
+Map the change against startup, initialization, active execution, termination, and shutdown. A modification that is safe during the race may still affect initialization or the final screen interaction. Use the actual program lifecycle to identify relevant checkpoints and avoid treating the application as a single undifferentiated operation.
+
