@@ -120,3 +120,7 @@ List assumptions that influence the impact assessment, such as an expected runti
 
 If impact analysis reveals a dependency outside the original proposal, pause and decide whether to expand scope, split the work, or document the additional risk. Record who agreed to the change in scope and why. Do not silently add unrelated fixes simply because they are discovered during review.
 
+## 30. Keep changes minimal and traceable
+
+Make the smallest set of edits that satisfies the agreed outcome while preserving identified invariants. Each changed file should have a clear relationship to the proposal. If a file is touched only for formatting or cleanup, explain why it belongs in the same change or move it to a separate review.
+
