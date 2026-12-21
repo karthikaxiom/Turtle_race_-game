@@ -56,3 +56,7 @@ Identify all outputs that a user or external process can observe, including prin
 
 Map the change against startup, initialization, active execution, termination, and shutdown. A modification that is safe during the race may still affect initialization or the final screen interaction. Use the actual program lifecycle to identify relevant checkpoints and avoid treating the application as a single undifferentiated operation.
 
+## 14. Review dependency declarations
+
+If a change adds, removes, or alters an import or external package, inspect how that dependency is installed and used. Distinguish standard-library modules from third-party requirements and GUI/runtime prerequisites. Do not add a dependency merely because a development tool uses it, and do not remove one without checking every use in the current source.
+
