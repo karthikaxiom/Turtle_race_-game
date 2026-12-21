@@ -72,3 +72,7 @@ When changing setup or usage instructions, verify commands against the repositor
 
 Search the documentation index and relevant pages for references to the changed behavior, file, or interface. Identify canonical explanations, supplementary notes, maintenance records, and examples. Update only pages whose claims are affected; do not mechanically edit every page that mentions a nearby concept.
 
+## 18. Review tests and verification assets
+
+Locate tests, manual checklists, expected-output examples, and reproduction notes that cover the affected behavior. Determine whether existing checks remain valid or need adjustment. A test file is not automatically comprehensive: compare its assertions and scenarios with the specific impact path. Record gaps instead of implying that the presence of tests proves coverage.
+
