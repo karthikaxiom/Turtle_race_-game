@@ -24,3 +24,7 @@ For each changed function, value, or documented interface, identify where it is 
 
 When a change touches execution order, identify the surrounding conditions, loops, early exits, and subsequent statements. In the turtle race, for example, finish detection occurs during traversal and movement follows the check for the current turtle. A change to that ordering can affect more than the line being edited. Describe the actual sequence from source rather than relying on a generalized explanation.
 
+## 6. Map data dependencies
+
+Track values from their origin through normalization, storage, use, and output. Note which values are fixed, user-provided, generated, or derived. For every changed value, ask whether another stage expects its current type, format, range, or meaning. Data dependencies can cross file boundaries and may not be obvious from names alone.
+
