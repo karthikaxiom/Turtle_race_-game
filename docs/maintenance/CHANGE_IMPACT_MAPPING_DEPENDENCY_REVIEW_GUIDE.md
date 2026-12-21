@@ -132,3 +132,7 @@ Once the implementation is complete, compare the actual diff with the initial im
 
 Inspect the complete diff, not just individual commits or edited sections. Check for accidental file changes, duplicated documentation, broken relative links, stale statements, and unintentional changes to runtime source. Confirm that every edit is explainable by the agreed scope and that no unrelated repository has been modified.
 
+## 33. Communicate impact to reviewers
+
+Provide reviewers with a concise summary of the intended change, affected areas, preserved invariants, verification performed, and remaining uncertainty. Link to detailed evidence rather than copying large logs into the summary. A useful handoff helps reviewers focus on the highest-risk paths without hiding the limitations of the assessment.
+
