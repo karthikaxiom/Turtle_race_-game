@@ -12,3 +12,7 @@ Begin with a concise description of the intended outcome, the reason for the cha
 
 Record the exact commit from which the proposed work begins. Review the relevant files at that revision rather than relying on an old local copy or remembered structure. The baseline lets maintainers distinguish pre-existing behavior from effects introduced by the change. If the working branch already contains unrelated edits, identify them before estimating impact so they are not accidentally attributed to the proposal.
 
+## 3. Identify the primary change surface
+
+List the files, functions, configuration values, and documentation pages directly involved. This is the primary change surface, not the complete impact area. Keep direct edits separate from files that may only need review or verification. A precise list makes the proposal easier to inspect and helps prevent broad, speculative edits.
+
