@@ -68,3 +68,7 @@ Determine whether the change depends on a particular operating system, desktop e
 
 When changing setup or usage instructions, verify commands against the repository layout and actual prerequisites. Check paths, filenames, shell assumptions, and whether the command is intended for a project root or a subdirectory. A correct command in the wrong working directory is still misleading.
 
+## 17. Find documentation dependents
+
+Search the documentation index and relevant pages for references to the changed behavior, file, or interface. Identify canonical explanations, supplementary notes, maintenance records, and examples. Update only pages whose claims are affected; do not mechanically edit every page that mentions a nearby concept.
+
