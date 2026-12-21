@@ -64,3 +64,7 @@ If a change adds, removes, or alters an import or external package, inspect how 
 
 Determine whether the change depends on a particular operating system, desktop environment, display server, or input device. The turtle graphics interface requires a usable graphical environment; a headless failure may be environmental rather than a regression in program logic. Record assumptions and avoid making broad compatibility claims from one machine.
 
+## 16. Assess compatibility of documented commands
+
+When changing setup or usage instructions, verify commands against the repository layout and actual prerequisites. Check paths, filenames, shell assumptions, and whether the command is intended for a project root or a subdirectory. A correct command in the wrong working directory is still misleading.
+
