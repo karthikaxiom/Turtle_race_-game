@@ -124,3 +124,7 @@ If impact analysis reveals a dependency outside the original proposal, pause and
 
 Make the smallest set of edits that satisfies the agreed outcome while preserving identified invariants. Each changed file should have a clear relationship to the proposal. If a file is touched only for formatting or cleanup, explain why it belongs in the same change or move it to a separate review.
 
+## 31. Update the dependency map after implementation
+
+Once the implementation is complete, compare the actual diff with the initial impact map. Add newly discovered dependencies and remove paths that evidence shows were not affected. This comparison reveals whether the original assessment missed anything and improves future estimates for similar changes.
+
