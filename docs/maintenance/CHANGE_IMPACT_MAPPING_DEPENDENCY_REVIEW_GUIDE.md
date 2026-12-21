@@ -116,3 +116,7 @@ Review first the dependencies that could cause broad or difficult-to-detect regr
 
 List assumptions that influence the impact assessment, such as an expected runtime environment or a caller that is believed not to exist. Mark assumptions as unverified until evidence supports them. Unknowns should remain visible in the review rather than being converted into confident statements for the sake of completeness.
 
+## 29. Handle scope expansion explicitly
+
+If impact analysis reveals a dependency outside the original proposal, pause and decide whether to expand scope, split the work, or document the additional risk. Record who agreed to the change in scope and why. Do not silently add unrelated fixes simply because they are discovered during review.
+
