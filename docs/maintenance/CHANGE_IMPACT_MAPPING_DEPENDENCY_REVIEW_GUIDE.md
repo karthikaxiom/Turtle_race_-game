@@ -76,3 +76,7 @@ Search the documentation index and relevant pages for references to the changed 
 
 Locate tests, manual checklists, expected-output examples, and reproduction notes that cover the affected behavior. Determine whether existing checks remain valid or need adjustment. A test file is not automatically comprehensive: compare its assertions and scenarios with the specific impact path. Record gaps instead of implying that the presence of tests proves coverage.
 
+## 19. Evaluate public-facing interfaces
+
+Consider whether the change affects names, prompts, commands, file paths, outputs, or other details that users or downstream tools may rely on. Even an internal refactor can have interface impact if observable behavior changes. State whether compatibility is preserved, intentionally changed, or not assessed.
+
