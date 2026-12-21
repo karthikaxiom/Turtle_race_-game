@@ -100,3 +100,7 @@ Consider whether the change alters creation or release of windows, files, connec
 
 Check whether the proposal introduces new input surfaces, file access, external communication, credentials, or personal data into logs and artifacts. Minimize collection and exposure. For a documentation-only change, ensure examples do not accidentally publish secrets or encourage unsafe handling. State when no new security-sensitive surface is introduced only after reviewing the actual diff.
 
+## 25. Estimate the blast radius
+
+Summarize the plausible affected areas and rank them by likelihood and consequence. Keep the estimate grounded in identified dependency paths rather than the number of files nearby. A small change to a shared condition can have a wide effect, while a large isolated guide may have a narrow runtime impact. Explain the basis for the estimate.
+
