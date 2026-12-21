@@ -128,3 +128,7 @@ Make the smallest set of edits that satisfies the agreed outcome while preservin
 
 Once the implementation is complete, compare the actual diff with the initial impact map. Add newly discovered dependencies and remove paths that evidence shows were not affected. This comparison reveals whether the original assessment missed anything and improves future estimates for similar changes.
 
+## 32. Review the final diff as a whole
+
+Inspect the complete diff, not just individual commits or edited sections. Check for accidental file changes, duplicated documentation, broken relative links, stale statements, and unintentional changes to runtime source. Confirm that every edit is explainable by the agreed scope and that no unrelated repository has been modified.
+
