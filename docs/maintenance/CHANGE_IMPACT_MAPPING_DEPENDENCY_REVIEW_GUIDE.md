@@ -104,3 +104,7 @@ Check whether the proposal introduces new input surfaces, file access, external 
 
 Summarize the plausible affected areas and rank them by likelihood and consequence. Keep the estimate grounded in identified dependency paths rather than the number of files nearby. A small change to a shared condition can have a wide effect, while a large isolated guide may have a narrow runtime impact. Explain the basis for the estimate.
 
+## 26. Define verification for each impact path
+
+For every material impact path, name a check that can provide evidence about it. Source inspection may be sufficient for a documentation claim, while changed runtime behavior may require a controlled execution. Avoid a generic “tested” label that hides which paths were exercised. Link each check to the expected result and the revision being reviewed.
+
