@@ -112,3 +112,7 @@ For every material impact path, name a check that can provide evidence about it.
 
 Review first the dependencies that could cause broad or difficult-to-detect regressions: shared state, loop termination, input interpretation, external interfaces, and startup or shutdown paths. Prioritization should reflect the consequence of failure and how difficult it would be to detect, not merely the apparent complexity of the code.
 
+## 28. Record assumptions and unknowns
+
+List assumptions that influence the impact assessment, such as an expected runtime environment or a caller that is believed not to exist. Mark assumptions as unverified until evidence supports them. Unknowns should remain visible in the review rather than being converted into confident statements for the sake of completeness.
+
