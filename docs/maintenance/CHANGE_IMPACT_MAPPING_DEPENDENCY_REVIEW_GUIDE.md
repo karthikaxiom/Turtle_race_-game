@@ -140,3 +140,7 @@ Provide reviewers with a concise summary of the intended change, affected areas,
 
 Conclude with whether the impact is understood well enough to proceed, whether additional evidence is needed, or whether the proposal should be revised. Record unresolved risks and their owners. A disposition is not a substitute for approval or testing; it is a clear statement of what the impact analysis established.
 
+## 35. Maintain the guide as a method, not a checklist substitute
+
+Revisit this guide when repository structure or review practice changes. Keep examples aligned with the current source and remove instructions that no longer apply. Use the sections as prompts for reasoning, not as boxes to tick mechanically: a high-quality assessment explains the relevant dependencies and evidence for the particular change.
+
