@@ -40,3 +40,7 @@ Direct impact is the behavior or artifact changed by the edit itself. Indirect i
 
 Write down the properties that should remain true after the change. Examples may include the six configured turtle colors, their lane ordering, the source-defined finish comparison, or the final click-to-close interaction. Confirm each invariant against the baseline source. An invariant is useful only when it is specific enough to verify.
 
+## 10. Inspect configuration dependencies
+
+Review constants, lists, thresholds, dimensions, and environment-dependent settings that influence the changed behavior. Determine whether the proposal changes a configured value or the logic that consumes it. Avoid duplicating a value in documentation or examples when the source already defines the canonical setting. If a configuration is intentionally fixed, state that boundary clearly.
+
