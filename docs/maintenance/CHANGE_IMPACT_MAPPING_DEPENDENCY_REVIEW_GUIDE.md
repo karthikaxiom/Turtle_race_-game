@@ -8,3 +8,7 @@ This guide provides a practical method for understanding what a proposed reposit
 
 Begin with a concise description of the intended outcome, the reason for the change, and the files or behaviors believed to be involved. Separate the problem from the proposed solution: a report that a user cannot start the program does not automatically justify changing the race loop. A clear change statement gives reviewers a stable reference for evaluating scope and prevents implementation details from replacing the original need.
 
+## 2. Establish the baseline revision
+
+Record the exact commit from which the proposed work begins. Review the relevant files at that revision rather than relying on an old local copy or remembered structure. The baseline lets maintainers distinguish pre-existing behavior from effects introduced by the change. If the working branch already contains unrelated edits, identify them before estimating impact so they are not accidentally attributed to the proposal.
+
