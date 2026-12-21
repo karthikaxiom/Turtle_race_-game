@@ -60,3 +60,7 @@ Map the change against startup, initialization, active execution, termination, a
 
 If a change adds, removes, or alters an import or external package, inspect how that dependency is installed and used. Distinguish standard-library modules from third-party requirements and GUI/runtime prerequisites. Do not add a dependency merely because a development tool uses it, and do not remove one without checking every use in the current source.
 
+## 15. Check platform assumptions
+
+Determine whether the change depends on a particular operating system, desktop environment, display server, or input device. The turtle graphics interface requires a usable graphical environment; a headless failure may be environmental rather than a regression in program logic. Record assumptions and avoid making broad compatibility claims from one machine.
+
