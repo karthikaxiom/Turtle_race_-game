@@ -16,3 +16,7 @@ Record the exact commit from which the proposed work begins. Review the relevant
 
 List the files, functions, configuration values, and documentation pages directly involved. This is the primary change surface, not the complete impact area. Keep direct edits separate from files that may only need review or verification. A precise list makes the proposal easier to inspect and helps prevent broad, speculative edits.
 
+## 4. Trace callers and consumers
+
+For each changed function, value, or documented interface, identify where it is called, read, or relied upon. Follow references in both directions when practical: upstream callers can constrain inputs, while downstream consumers can depend on outputs or side effects. Do not assume a symbol is isolated simply because its definition appears in one file.
+
