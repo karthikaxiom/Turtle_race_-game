@@ -92,3 +92,7 @@ If a change touches random behavior, distinguish the random input from determini
 
 Review how the affected code behaves when an operation fails, input is absent, or a dependency is unavailable. Determine whether errors are surfaced, swallowed, or converted into a different outcome. Avoid assuming robust error handling from a successful normal path. Document unhandled cases when they materially constrain the change.
 
+## 23. Evaluate resource and cleanup effects
+
+Consider whether the change alters creation or release of windows, files, connections, or other resources. Check that shutdown and cleanup remain reachable under the relevant execution paths. For GUI behavior, verify that a failure during startup does not lead documentation to promise a window or interaction that never became available.
+
