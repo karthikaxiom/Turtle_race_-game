@@ -78,3 +78,5 @@ When pages overlap, prefer the maintained overview linked above and check `main.
 - [Documentation maintenance lifecycle and archival guide](maintenance/DOCUMENTATION_MAINTENANCE_LIFECYCLE_ARCHIVAL_GUIDE.md) — a lightweight workflow for documentation intake, ownership, drafting, verification, publication, supersession, and archival.
 
 - [Verification evidence quality and review confidence guide](maintenance/VERIFICATION_EVIDENCE_QUALITY_REVIEW_CONFIDENCE_GUIDE.md) — a practical standard for revision-pinned evidence, reproducible observations, source traceability, privacy, confidence limits, and auditable review conclusions.
+
+- [Change impact mapping and dependency review guide](maintenance/CHANGE_IMPACT_MAPPING_DEPENDENCY_REVIEW_GUIDE.md) — a practical method for tracing callers, data and control flow, side effects, documentation dependents, risk, and verification scope before changing the repository.
