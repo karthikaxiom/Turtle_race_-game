@@ -136,3 +136,7 @@ Inspect the complete diff, not just individual commits or edited sections. Check
 
 Provide reviewers with a concise summary of the intended change, affected areas, preserved invariants, verification performed, and remaining uncertainty. Link to detailed evidence rather than copying large logs into the summary. A useful handoff helps reviewers focus on the highest-risk paths without hiding the limitations of the assessment.
 
+## 34. Close the assessment with a disposition
+
+Conclude with whether the impact is understood well enough to proceed, whether additional evidence is needed, or whether the proposal should be revised. Record unresolved risks and their owners. A disposition is not a substitute for approval or testing; it is a clear statement of what the impact analysis established.
+
