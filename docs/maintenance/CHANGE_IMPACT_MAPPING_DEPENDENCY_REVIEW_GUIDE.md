@@ -28,3 +28,7 @@ When a change touches execution order, identify the surrounding conditions, loop
 
 Track values from their origin through normalization, storage, use, and output. Note which values are fixed, user-provided, generated, or derived. For every changed value, ask whether another stage expects its current type, format, range, or meaning. Data dependencies can cross file boundaries and may not be obvious from names alone.
 
+## 7. Identify side effects
+
+List externally visible effects associated with the proposed change, such as terminal output, GUI creation, input dialogs, file writes, or shutdown behavior. A function that appears to calculate a value may also alter state or trigger an interaction. Side-effect mapping helps reviewers identify tests and documentation that would otherwise be overlooked.
+
