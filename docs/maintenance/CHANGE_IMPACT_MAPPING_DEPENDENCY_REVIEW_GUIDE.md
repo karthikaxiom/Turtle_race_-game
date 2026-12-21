@@ -20,3 +20,7 @@ List the files, functions, configuration values, and documentation pages directl
 
 For each changed function, value, or documented interface, identify where it is called, read, or relied upon. Follow references in both directions when practical: upstream callers can constrain inputs, while downstream consumers can depend on outputs or side effects. Do not assume a symbol is isolated simply because its definition appears in one file.
 
+## 5. Map control-flow dependencies
+
+When a change touches execution order, identify the surrounding conditions, loops, early exits, and subsequent statements. In the turtle race, for example, finish detection occurs during traversal and movement follows the check for the current turtle. A change to that ordering can affect more than the line being edited. Describe the actual sequence from source rather than relying on a generalized explanation.
+
