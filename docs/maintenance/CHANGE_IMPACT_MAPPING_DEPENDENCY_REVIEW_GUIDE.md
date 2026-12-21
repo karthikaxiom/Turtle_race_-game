@@ -108,3 +108,7 @@ Summarize the plausible affected areas and rank them by likelihood and consequen
 
 For every material impact path, name a check that can provide evidence about it. Source inspection may be sufficient for a documentation claim, while changed runtime behavior may require a controlled execution. Avoid a generic “tested” label that hides which paths were exercised. Link each check to the expected result and the revision being reviewed.
 
+## 27. Prioritize high-risk dependencies
+
+Review first the dependencies that could cause broad or difficult-to-detect regressions: shared state, loop termination, input interpretation, external interfaces, and startup or shutdown paths. Prioritization should reflect the consequence of failure and how difficult it would be to detect, not merely the apparent complexity of the code.
+
