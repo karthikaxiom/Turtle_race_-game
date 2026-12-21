@@ -48,3 +48,7 @@ Review constants, lists, thresholds, dimensions, and environment-dependent setti
 
 Trace how user input enters the program and what validation or normalization occurs before it is used. Consider empty input, whitespace, casing, unsupported values, and cancellation only where the current source or proposal makes them relevant. Do not assume a validation layer exists when the code simply consumes a value. Record the actual boundary and its limitations.
 
+## 12. Review output dependencies
+
+Identify all outputs that a user or external process can observe, including printed messages, window title, visual state, and interaction prompts. Determine whether the proposal changes wording, timing, ordering, or the conditions under which output appears. A small change to a branch can alter which message is shown or whether a user sees it at all.
+
