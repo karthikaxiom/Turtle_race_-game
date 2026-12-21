@@ -84,3 +84,7 @@ Consider whether the change affects names, prompts, commands, file paths, output
 
 For changes involving loops, callbacks, GUI events, or asynchronous work, determine whether order and timing are part of the behavior. A check before a movement, for example, is not equivalent to a check after it. Document the relevant ordering and choose verification that can observe the difference.
 
+## 21. Assess randomness and repeatability
+
+If a change touches random behavior, distinguish the random input from deterministic setup and output handling. Decide whether a test should assert an exact sequence, a range, or a broader property. Do not claim reproducibility when random outcomes are uncontrolled, and do not add a fixed seed to production behavior unless that is explicitly intended.
+
