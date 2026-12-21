@@ -88,3 +88,7 @@ For changes involving loops, callbacks, GUI events, or asynchronous work, determ
 
 If a change touches random behavior, distinguish the random input from deterministic setup and output handling. Decide whether a test should assert an exact sequence, a range, or a broader property. Do not claim reproducibility when random outcomes are uncontrolled, and do not add a fixed seed to production behavior unless that is explicitly intended.
 
+## 22. Check error and exceptional paths
+
+Review how the affected code behaves when an operation fails, input is absent, or a dependency is unavailable. Determine whether errors are surfaced, swallowed, or converted into a different outcome. Avoid assuming robust error handling from a successful normal path. Document unhandled cases when they materially constrain the change.
+
