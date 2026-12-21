@@ -80,3 +80,7 @@ Locate tests, manual checklists, expected-output examples, and reproduction note
 
 Consider whether the change affects names, prompts, commands, file paths, outputs, or other details that users or downstream tools may rely on. Even an internal refactor can have interface impact if observable behavior changes. State whether compatibility is preserved, intentionally changed, or not assessed.
 
+## 20. Identify timing and ordering sensitivity
+
+For changes involving loops, callbacks, GUI events, or asynchronous work, determine whether order and timing are part of the behavior. A check before a movement, for example, is not equivalent to a check after it. Document the relevant ordering and choose verification that can observe the difference.
+
