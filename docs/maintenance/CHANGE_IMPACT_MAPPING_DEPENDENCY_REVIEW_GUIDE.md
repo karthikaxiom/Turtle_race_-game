@@ -32,3 +32,7 @@ Track values from their origin through normalization, storage, use, and output. 
 
 List externally visible effects associated with the proposed change, such as terminal output, GUI creation, input dialogs, file writes, or shutdown behavior. A function that appears to calculate a value may also alter state or trigger an interaction. Side-effect mapping helps reviewers identify tests and documentation that would otherwise be overlooked.
 
+## 8. Separate direct and indirect impact
+
+Direct impact is the behavior or artifact changed by the edit itself. Indirect impact includes downstream behavior, user expectations, tests, examples, and documentation that rely on it. Mark these categories separately and explain the dependency path. This avoids both underestimating consequences and treating every nearby file as automatically affected.
+
