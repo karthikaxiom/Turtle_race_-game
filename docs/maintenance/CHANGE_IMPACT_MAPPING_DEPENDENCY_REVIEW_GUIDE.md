@@ -44,3 +44,7 @@ Write down the properties that should remain true after the change. Examples may
 
 Review constants, lists, thresholds, dimensions, and environment-dependent settings that influence the changed behavior. Determine whether the proposal changes a configured value or the logic that consumes it. Avoid duplicating a value in documentation or examples when the source already defines the canonical setting. If a configuration is intentionally fixed, state that boundary clearly.
 
+## 11. Check input and validation boundaries
+
+Trace how user input enters the program and what validation or normalization occurs before it is used. Consider empty input, whitespace, casing, unsupported values, and cancellation only where the current source or proposal makes them relevant. Do not assume a validation layer exists when the code simply consumes a value. Record the actual boundary and its limitations.
+
