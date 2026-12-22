@@ -131,3 +131,7 @@ A concise report should include revision, environment, launch method, input cate
 ## 33. Reviewing contradictory evidence
 
 When screenshots, console output, and observer notes disagree, preserve each item and check whether they refer to the same run and revision. Re-run under controlled conditions where possible; do not selectively discard inconvenient evidence.
+
+## 34. Maintainer handoff
+
+A useful handoff states the user-visible symptom, reproduction status, source location or behavior involved, evidence, environmental dependencies, impact, and next verification step. Separate confirmed facts from hypotheses and proposed changes.
