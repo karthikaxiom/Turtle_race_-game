@@ -91,3 +91,7 @@ After the loop ends, the source calls the click-to-exit screen behavior. Record 
 ## 23. Observation timeline
 
 Use a compact timeline with event, observation time, evidence source, and confidence. If exact times are unavailable, use ordered labels such as launch, prompt, movement, result, and close rather than inventing timestamps.
+
+## 24. Expected-versus-observed record
+
+For each check, state the source-based expectation and the actual observation separately. Use statuses such as matched, differed, not observed, or not applicable; explain the evidence behind each status.
