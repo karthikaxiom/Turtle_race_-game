@@ -119,3 +119,7 @@ Describe impact in terms of whether a user can start, participate in, understand
 ## 30. Known implementation limitations
 
 The current source does not persist session records, expose structured telemetry, seed randomness, or implement a dedicated tie policy. Treat any spreadsheet or report created by an observer as an external review artifact, not a built-in application feature.
+
+## 31. Privacy and retention
+
+Keep evidence limited to what is necessary to explain behavior. Avoid storing names, unrelated desktop content, or private input. Define who can access session records and remove temporary captures when the review no longer needs them.
