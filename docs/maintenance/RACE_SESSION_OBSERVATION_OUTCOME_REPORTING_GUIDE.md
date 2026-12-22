@@ -59,3 +59,7 @@ Do not expect identical movement traces across runs. The program uses random mov
 ## 15. Boundary observation
 
 The winner check uses a strict greater-than comparison against the right-side threshold. Record the first observed crossing and the check order; do not silently rewrite the condition as greater-than-or-equal.
+
+## 16. Winner determination
+
+The first turtle encountered by the loop whose horizontal coordinate is beyond the threshold ends the race. Record the reported winning color and the order in which the condition was observed, without inferring a separate finish-line system.
