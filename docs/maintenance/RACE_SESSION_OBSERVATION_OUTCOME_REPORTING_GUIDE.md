@@ -35,3 +35,7 @@ Compare the entered value with the six configured color names and the lowercasin
 ## 9. Window and participant setup
 
 Observe the configured window dimensions and title, then note whether six turtle objects were visibly created. Record visual deviations without assuming they indicate a source defect; display scaling and platform rendering may affect appearance.
+
+## 10. Lane placement
+
+The source assigns six fixed vertical coordinates and starts each turtle at the same horizontal coordinate. Compare visible placement with those configured values, allowing for screen-coordinate conventions and rendering differences.
