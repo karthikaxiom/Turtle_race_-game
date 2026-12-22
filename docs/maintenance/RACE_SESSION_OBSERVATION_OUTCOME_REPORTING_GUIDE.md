@@ -55,3 +55,7 @@ Each active iteration visits turtles in list order and advances the current turt
 ## 14. Iteration variability
 
 Do not expect identical movement traces across runs. The program uses random movement and does not set a fixed random seed in the current source; compare behavior ranges and outcomes rather than exact frame-by-frame paths.
+
+## 15. Boundary observation
+
+The winner check uses a strict greater-than comparison against the right-side threshold. Record the first observed crossing and the check order; do not silently rewrite the condition as greater-than-or-equal.
