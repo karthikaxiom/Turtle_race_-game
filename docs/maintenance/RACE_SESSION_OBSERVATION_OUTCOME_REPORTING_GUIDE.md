@@ -63,3 +63,7 @@ The winner check uses a strict greater-than comparison against the right-side th
 ## 16. Winner determination
 
 The first turtle encountered by the loop whose horizontal coordinate is beyond the threshold ends the race. Record the reported winning color and the order in which the condition was observed, without inferring a separate finish-line system.
+
+## 17. Outcome message
+
+The program prints a win or loss message based on comparison between the winning color and the lowercased input. Capture the exact console text when available and distinguish it from an observer's paraphrase.
