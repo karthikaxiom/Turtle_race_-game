@@ -79,3 +79,7 @@ An empty or dismissed text-input result is falsy in the current flow, so the rac
 ## 20. Unexpected input
 
 An unlisted but non-empty input still permits the race loop to run. The comparison is made against the eventual winning color, so describe the result as a mismatch rather than claiming input validation rejected the value.
+
+## 21. Console evidence
+
+Record whether output appeared in the launching terminal or IDE console, and preserve the exact message and any traceback. A visible race window does not establish that console output was captured.
