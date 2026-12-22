@@ -103,3 +103,7 @@ Prefer concise screenshots of relevant UI states and exact console text where pe
 ## 26. Reproduction steps
 
 Write steps in the order needed to reproduce the session: select the revision, prepare the environment, launch, respond to the prompt, observe movement, record the outcome, and close the window. Include only actions actually required by the source.
+
+## 27. Repeat-run comparison
+
+When comparing multiple sessions, hold the revision and environment as constant as practical. Vary one input category at a time and acknowledge that random movement prevents exact path matching.
