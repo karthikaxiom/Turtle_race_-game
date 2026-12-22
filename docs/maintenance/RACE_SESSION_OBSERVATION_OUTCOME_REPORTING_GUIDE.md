@@ -11,3 +11,7 @@ Record the repository, branch, commit identifier, execution date, and observer. 
 ## 3. Environment snapshot
 
 Note the operating system, Python version, turtle/Tk availability, display environment, and launch method when known. Mark unknown values as unknown rather than filling them from memory.
+
+## 4. Pre-run readiness
+
+Before launch, confirm the intended checkout, readable source, available Python interpreter, and a usable graphical display. Distinguish an environment check from proof that the race itself works.
