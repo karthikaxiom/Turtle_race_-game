@@ -71,3 +71,7 @@ The program prints a win or loss message based on comparison between the winning
 ## 18. Tie and simultaneous crossing
 
 The implementation does not define a tie-resolution rule. Because turtles are checked sequentially, avoid reporting a simultaneous finish unless independent observation supports it; describe the first detected crossing instead.
+
+## 19. Empty and dismissed prompt
+
+An empty or dismissed text-input result is falsy in the current flow, so the race loop is skipped. Record the dialog action and whether the window remained available for the click-to-exit interaction.
