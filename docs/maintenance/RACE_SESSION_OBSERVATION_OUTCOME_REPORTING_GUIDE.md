@@ -51,3 +51,7 @@ The race loop is enabled when the input value is truthy. Record whether the loop
 ## 13. Movement observation
 
 Each active iteration visits turtles in list order and advances the current turtle by a random integer from zero through ten. A single turtle may therefore appear stationary during an iteration; that observation alone is not evidence of a hang.
+
+## 14. Iteration variability
+
+Do not expect identical movement traces across runs. The program uses random movement and does not set a fixed random seed in the current source; compare behavior ranges and outcomes rather than exact frame-by-frame paths.
