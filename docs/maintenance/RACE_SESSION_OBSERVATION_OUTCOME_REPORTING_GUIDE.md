@@ -111,3 +111,7 @@ When comparing multiple sessions, hold the revision and environment as constant 
 ## 28. Failure classification
 
 Separate launch failure, prompt/display issue, unexpected input handling, movement anomaly, outcome-reporting issue, and shutdown issue. Do not label a symptom as a root cause without supporting evidence.
+
+## 29. Severity and impact
+
+Describe impact in terms of whether a user can start, participate in, understand, or close a race. Keep severity proportional to reproducibility and consequence; avoid escalating a one-off visual artifact without corroboration.
