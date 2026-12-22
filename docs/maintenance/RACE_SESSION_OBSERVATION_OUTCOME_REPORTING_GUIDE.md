@@ -123,3 +123,7 @@ The current source does not persist session records, expose structured telemetry
 ## 31. Privacy and retention
 
 Keep evidence limited to what is necessary to explain behavior. Avoid storing names, unrelated desktop content, or private input. Define who can access session records and remove temporary captures when the review no longer needs them.
+
+## 32. Reporting template
+
+A concise report should include revision, environment, launch method, input category, observed lane/color setup, movement notes, detected winner, console result, close behavior, evidence references, and limitations. Mark fields not observed instead of leaving ambiguous blanks.
