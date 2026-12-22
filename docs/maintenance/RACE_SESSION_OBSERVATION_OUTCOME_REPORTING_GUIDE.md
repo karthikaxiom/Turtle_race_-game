@@ -23,3 +23,7 @@ Record the exact command or IDE action used to start the program. Note whether t
 ## 6. Prompt capture
 
 The program requests a color through a text-input dialog. Record whether the dialog appeared and the wording presented at the observed revision; do not assume a prompt was accepted merely because the window opened.
+
+## 7. Input classification
+
+Classify the input as a listed color, a differently cased listed color, an unlisted value, an empty value, or a dismissed dialog. Preserve the actual input privately only when appropriate; summaries usually need the category, not personal data.
