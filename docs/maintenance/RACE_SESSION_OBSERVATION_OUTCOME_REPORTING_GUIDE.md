@@ -75,3 +75,7 @@ The implementation does not define a tie-resolution rule. Because turtles are ch
 ## 19. Empty and dismissed prompt
 
 An empty or dismissed text-input result is falsy in the current flow, so the race loop is skipped. Record the dialog action and whether the window remained available for the click-to-exit interaction.
+
+## 20. Unexpected input
+
+An unlisted but non-empty input still permits the race loop to run. The comparison is made against the eventual winning color, so describe the result as a mismatch rather than claiming input validation rejected the value.
