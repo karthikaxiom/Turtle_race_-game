@@ -115,3 +115,7 @@ Separate launch failure, prompt/display issue, unexpected input handling, moveme
 ## 29. Severity and impact
 
 Describe impact in terms of whether a user can start, participate in, understand, or close a race. Keep severity proportional to reproducibility and consequence; avoid escalating a one-off visual artifact without corroboration.
+
+## 30. Known implementation limitations
+
+The current source does not persist session records, expose structured telemetry, seed randomness, or implement a dedicated tie policy. Treat any spreadsheet or report created by an observer as an external review artifact, not a built-in application feature.
