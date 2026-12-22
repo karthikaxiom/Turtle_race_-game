@@ -127,3 +127,7 @@ Keep evidence limited to what is necessary to explain behavior. Avoid storing na
 ## 32. Reporting template
 
 A concise report should include revision, environment, launch method, input category, observed lane/color setup, movement notes, detected winner, console result, close behavior, evidence references, and limitations. Mark fields not observed instead of leaving ambiguous blanks.
+
+## 33. Reviewing contradictory evidence
+
+When screenshots, console output, and observer notes disagree, preserve each item and check whether they refer to the same run and revision. Re-run under controlled conditions where possible; do not selectively discard inconvenient evidence.
