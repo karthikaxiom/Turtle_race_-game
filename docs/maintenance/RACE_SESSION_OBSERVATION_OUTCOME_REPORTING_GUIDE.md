@@ -67,3 +67,7 @@ The first turtle encountered by the loop whose horizontal coordinate is beyond t
 ## 17. Outcome message
 
 The program prints a win or loss message based on comparison between the winning color and the lowercased input. Capture the exact console text when available and distinguish it from an observer's paraphrase.
+
+## 18. Tie and simultaneous crossing
+
+The implementation does not define a tie-resolution rule. Because turtles are checked sequentially, avoid reporting a simultaneous finish unless independent observation supports it; describe the first detected crossing instead.
