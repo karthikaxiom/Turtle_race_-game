@@ -87,3 +87,7 @@ Record whether output appeared in the launching terminal or IDE console, and pre
 ## 22. Completion and window close
 
 After the loop ends, the source calls the click-to-exit screen behavior. Record whether the window awaited a click and whether it closed cleanly; do not conflate race completion with application-process termination.
+
+## 23. Observation timeline
+
+Use a compact timeline with event, observation time, evidence source, and confidence. If exact times are unavailable, use ordered labels such as launch, prompt, movement, result, and close rather than inventing timestamps.
