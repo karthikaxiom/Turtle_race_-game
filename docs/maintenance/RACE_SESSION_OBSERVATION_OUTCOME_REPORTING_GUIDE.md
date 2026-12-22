@@ -1,0 +1,5 @@
+# Race Session Observation and Outcome Reporting Guide
+
+## Purpose and source boundary
+
+This guide defines a repeatable way to observe, describe, and review one execution of the Turtle Race program. It is a documentation aid, not a claim that the application already records structured telemetry or persists session history. The current implementation in `main.py` is the behavioral authority; verify the checked-out revision before relying on this guide. Keep observations separate from source-derived facts, and do not change runtime code as part of a documentation-only review.
