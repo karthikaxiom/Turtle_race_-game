@@ -43,3 +43,7 @@ The source assigns six fixed vertical coordinates and starts each turtle at the 
 ## 11. Color and identity
 
 Record the configured color sequence and associate each visible turtle with its color. Avoid identifying a turtle by visual position alone if lanes overlap, are clipped, or cannot be distinguished.
+
+## 12. Race activation
+
+The race loop is enabled when the input value is truthy. Record whether the loop began or was skipped, and keep the observed input category alongside this result to make the relationship understandable.
