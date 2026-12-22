@@ -39,3 +39,7 @@ Observe the configured window dimensions and title, then note whether six turtle
 ## 10. Lane placement
 
 The source assigns six fixed vertical coordinates and starts each turtle at the same horizontal coordinate. Compare visible placement with those configured values, allowing for screen-coordinate conventions and rendering differences.
+
+## 11. Color and identity
+
+Record the configured color sequence and associate each visible turtle with its color. Avoid identifying a turtle by visual position alone if lanes overlap, are clipped, or cannot be distinguished.
