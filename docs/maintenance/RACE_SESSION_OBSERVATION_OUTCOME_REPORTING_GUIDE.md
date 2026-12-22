@@ -7,3 +7,7 @@ This guide defines a repeatable way to observe, describe, and review one executi
 ## 2. Session identity
 
 Record the repository, branch, commit identifier, execution date, and observer. A session description without a revision is difficult to reproduce because even a small source change can alter the sequence or output.
+
+## 3. Environment snapshot
+
+Note the operating system, Python version, turtle/Tk availability, display environment, and launch method when known. Mark unknown values as unknown rather than filling them from memory.
