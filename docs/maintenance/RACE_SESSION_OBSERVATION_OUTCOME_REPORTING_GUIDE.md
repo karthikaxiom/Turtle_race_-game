@@ -83,3 +83,7 @@ An unlisted but non-empty input still permits the race loop to run. The comparis
 ## 21. Console evidence
 
 Record whether output appeared in the launching terminal or IDE console, and preserve the exact message and any traceback. A visible race window does not establish that console output was captured.
+
+## 22. Completion and window close
+
+After the loop ends, the source calls the click-to-exit screen behavior. Record whether the window awaited a click and whether it closed cleanly; do not conflate race completion with application-process termination.
