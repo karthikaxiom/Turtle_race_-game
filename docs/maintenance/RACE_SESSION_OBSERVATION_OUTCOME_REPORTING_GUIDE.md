@@ -95,3 +95,7 @@ Use a compact timeline with event, observation time, evidence source, and confid
 ## 24. Expected-versus-observed record
 
 For each check, state the source-based expectation and the actual observation separately. Use statuses such as matched, differed, not observed, or not applicable; explain the evidence behind each status.
+
+## 25. Evidence capture
+
+Prefer concise screenshots of relevant UI states and exact console text where permitted. Include revision and environment context, and avoid capturing unrelated personal information or open applications.
