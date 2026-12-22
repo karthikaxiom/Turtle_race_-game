@@ -15,3 +15,7 @@ Note the operating system, Python version, turtle/Tk availability, display envir
 ## 4. Pre-run readiness
 
 Before launch, confirm the intended checkout, readable source, available Python interpreter, and a usable graphical display. Distinguish an environment check from proof that the race itself works.
+
+## 5. Launch observation
+
+Record the exact command or IDE action used to start the program. Note whether the window appeared, whether a prompt was shown, and any startup error verbatim.
