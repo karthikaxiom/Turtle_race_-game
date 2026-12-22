@@ -27,3 +27,7 @@ The program requests a color through a text-input dialog. Record whether the dia
 ## 7. Input classification
 
 Classify the input as a listed color, a differently cased listed color, an unlisted value, an empty value, or a dismissed dialog. Preserve the actual input privately only when appropriate; summaries usually need the category, not personal data.
+
+## 8. Input-to-source comparison
+
+Compare the entered value with the six configured color names and the lowercasing performed in the winner comparison. Do not describe trimming, validation, or normalization that the source does not implement.
