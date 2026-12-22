@@ -135,3 +135,7 @@ When screenshots, console output, and observer notes disagree, preserve each ite
 ## 34. Maintainer handoff
 
 A useful handoff states the user-visible symptom, reproduction status, source location or behavior involved, evidence, environmental dependencies, impact, and next verification step. Separate confirmed facts from hypotheses and proposed changes.
+
+## 35. Maintaining this guide
+
+Recheck every source-specific statement against the current `main.py` when behavior changes. Update this guide only for a meaningful change in observation or reporting practice, keep examples consistent with verified behavior, and retain historical reports as dated evidence rather than current specifications.
