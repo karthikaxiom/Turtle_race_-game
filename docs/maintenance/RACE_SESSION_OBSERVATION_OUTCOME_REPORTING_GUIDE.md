@@ -107,3 +107,7 @@ Write steps in the order needed to reproduce the session: select the revision, p
 ## 27. Repeat-run comparison
 
 When comparing multiple sessions, hold the revision and environment as constant as practical. Vary one input category at a time and acknowledge that random movement prevents exact path matching.
+
+## 28. Failure classification
+
+Separate launch failure, prompt/display issue, unexpected input handling, movement anomaly, outcome-reporting issue, and shutdown issue. Do not label a symptom as a root cause without supporting evidence.
