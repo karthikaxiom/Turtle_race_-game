@@ -31,3 +31,7 @@ Classify the input as a listed color, a differently cased listed color, an unlis
 ## 8. Input-to-source comparison
 
 Compare the entered value with the six configured color names and the lowercasing performed in the winner comparison. Do not describe trimming, validation, or normalization that the source does not implement.
+
+## 9. Window and participant setup
+
+Observe the configured window dimensions and title, then note whether six turtle objects were visibly created. Record visual deviations without assuming they indicate a source defect; display scaling and platform rendering may affect appearance.
