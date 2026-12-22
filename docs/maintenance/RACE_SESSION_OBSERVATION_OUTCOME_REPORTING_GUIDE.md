@@ -19,3 +19,7 @@ Before launch, confirm the intended checkout, readable source, available Python 
 ## 5. Launch observation
 
 Record the exact command or IDE action used to start the program. Note whether the window appeared, whether a prompt was shown, and any startup error verbatim.
+
+## 6. Prompt capture
+
+The program requests a color through a text-input dialog. Record whether the dialog appeared and the wording presented at the observed revision; do not assume a prompt was accepted merely because the window opened.
