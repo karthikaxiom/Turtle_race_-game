@@ -27,3 +27,7 @@ Label each journey step as user-initiated, program-initiated, or environment-dep
 ## 7. Launch discoverability
 
 Check whether the launch method and prerequisites are clear to the intended audience. Record missing instructions separately from runtime failures; a usability gap in setup documentation is not necessarily a defect in race logic.
+
+## 8. Startup feedback
+
+Observe what appears after launch and whether the user can tell that the application has started. Note delays, blank intervals, error dialogs, or an absent window with exact reproduction details.
