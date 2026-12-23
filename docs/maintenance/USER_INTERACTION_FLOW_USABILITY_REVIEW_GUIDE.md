@@ -59,3 +59,7 @@ The winner comparison lowercases the entered value. Verify case behavior with a 
 ## 15. Input validation expectations
 
 The current flow does not visibly reject every unlisted non-empty response before the race. Record this as a validation or feedback consideration, not as a claim that an input-selection control exists.
+
+## 16. Empty response behavior
+
+Observe what happens when the prompt is left empty or dismissed. Since the loop is conditional on a truthy response, document the skipped race and any resulting uncertainty about what the user should do next.
