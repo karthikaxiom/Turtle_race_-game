@@ -91,3 +91,7 @@ Observe whether movement is sufficiently visible to follow the race. Because eac
 ## 23. Motion pacing
 
 Record whether the race feels too fast, too slow, or uneven for the tested observer, with run conditions and evidence. Avoid claiming a fixed duration because movement is random and no duration setting is defined in the current source.
+
+## 24. Progress awareness
+
+Assess whether the user can tell that the race remains active before a winner is detected. Note any period in which movement is difficult to perceive, while recognizing that the source does not provide a separate progress indicator.
