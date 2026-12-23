@@ -139,3 +139,7 @@ Verify that the window closes after the expected user action and note any linger
 ## 35. Keyboard and assistive access
 
 Review which interactions can be completed with keyboard, screen reader, or other assistive technology in the tested environment. Do not infer support from the use of a standard dialog or GUI toolkit; record actual checks and limitations.
+
+## 36. Color-independent cues
+
+Consider whether a user can distinguish turtles and the outcome without relying solely on color perception. Record the cues actually available in the interface and propose alternatives separately from current behavior.
