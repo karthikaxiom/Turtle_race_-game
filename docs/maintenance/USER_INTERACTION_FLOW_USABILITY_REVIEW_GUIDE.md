@@ -131,3 +131,7 @@ Check whether users can understand that the race has ended and whether the windo
 ## 33. Exit discoverability
 
 Assess whether the user can discover how to close the completed session. Record whether the click-to-exit behavior is apparent and whether users need extra instructions from the launcher.
+
+## 34. Close behavior
+
+Verify that the window closes after the expected user action and note any lingering process or error. Do not claim graceful cleanup beyond what was actually observed.
