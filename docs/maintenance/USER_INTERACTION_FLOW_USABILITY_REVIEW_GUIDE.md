@@ -71,3 +71,7 @@ Assess whether dismissal is distinguishable from an intentional empty response f
 ## 18. Error prevention
 
 Identify mistakes that can be prevented through clearer wording, examples, or input constraints. Separate low-cost copy improvements from changes that would require altering runtime behavior.
+
+## 19. Turtle-color recognition
+
+Check whether the six colors are visually distinguishable in the actual display environment. Consider color-vision differences and display quality as review factors; do not infer that color is the only available identity cue unless the interface confirms it.
