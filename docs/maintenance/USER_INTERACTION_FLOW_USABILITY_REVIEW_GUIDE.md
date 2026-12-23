@@ -127,3 +127,7 @@ If several turtles appear close to the boundary, record which one is reported an
 ## 32. Post-race state
 
 Check whether users can understand that the race has ended and whether the window remains open awaiting the configured click-to-exit interaction. Distinguish this from a frozen or unresponsive window.
+
+## 33. Exit discoverability
+
+Assess whether the user can discover how to close the completed session. Record whether the click-to-exit behavior is apparent and whether users need extra instructions from the launcher.
