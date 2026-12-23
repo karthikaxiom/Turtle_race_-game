@@ -51,3 +51,7 @@ Review the prompt for a clear task and an unambiguous expected response. The cur
 ## 13. Input vocabulary
 
 Compare the requested color response with the six configured turtle colors. Assess whether the accepted vocabulary is discoverable and whether the prompt communicates that users should enter a color name.
+
+## 14. Input case handling
+
+The winner comparison lowercases the entered value. Verify case behavior with a listed color entered in mixed or upper case, and avoid implying that whitespace or other formatting is normalized.
