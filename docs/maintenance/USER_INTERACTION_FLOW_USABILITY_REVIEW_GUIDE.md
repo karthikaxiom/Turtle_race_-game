@@ -11,3 +11,7 @@ Treat the checked-out `main.py` as the authority for implemented behavior. Recor
 ## Review principle
 
 Assess whether a person can understand what action is requested, provide an appropriate response, follow the race, interpret the outcome, and leave the application. Describe usability issues in terms of observable friction and user impact rather than personal taste alone.
+
+## 4. Identify user goals
+
+Begin by stating the task a person is trying to complete: launch a race, choose a turtle color, watch the contest, understand the winner, and close the window. Keep the review centered on these observable goals.
