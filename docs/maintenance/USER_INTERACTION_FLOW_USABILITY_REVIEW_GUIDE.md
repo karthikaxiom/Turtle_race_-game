@@ -43,3 +43,7 @@ Compare the configured window size with the usable display area. Record clipping
 ## 11. Prompt timing
 
 Check whether the color prompt appears at an understandable point in the launch flow. Record whether the user can see the prompt, identify the requested action, and respond without needing undocumented steps.
+
+## 12. Prompt wording
+
+Review the prompt for a clear task and an unambiguous expected response. The current prompt asks which turtle will win and requests a color; do not claim it provides examples or a selectable list unless the reviewed source does so.
