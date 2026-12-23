@@ -147,3 +147,7 @@ Consider whether a user can distinguish turtles and the outcome without relying 
 ## 37. Text readability
 
 Check prompt and result text for legibility, contrast, scaling, and clipping on the target display. Include platform, resolution, and scaling settings so findings can be interpreted.
+
+## 38. Interaction consistency
+
+Compare the prompt, race behavior, result, and exit interaction for consistent expectations. Identify any transition where the user's mental model may differ from the program's actual behavior.
