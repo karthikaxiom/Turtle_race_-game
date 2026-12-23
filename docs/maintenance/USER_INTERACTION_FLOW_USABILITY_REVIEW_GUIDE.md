@@ -63,3 +63,7 @@ The current flow does not visibly reject every unlisted non-empty response befor
 ## 16. Empty response behavior
 
 Observe what happens when the prompt is left empty or dismissed. Since the loop is conditional on a truthy response, document the skipped race and any resulting uncertainty about what the user should do next.
+
+## 17. Prompt dismissal clarity
+
+Assess whether dismissal is distinguishable from an intentional empty response from the user's perspective. Record the actual dialog behavior on the tested platform rather than assuming all dialog implementations behave identically.
