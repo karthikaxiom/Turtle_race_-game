@@ -39,3 +39,7 @@ Review whether the window title communicates the application's purpose and wheth
 ## 10. Window dimensions
 
 Compare the configured window size with the usable display area. Record clipping, scaling, or overlap observed on the tested display; do not assume all systems render identical dimensions.
+
+## 11. Prompt timing
+
+Check whether the color prompt appears at an understandable point in the launch flow. Record whether the user can see the prompt, identify the requested action, and respond without needing undocumented steps.
