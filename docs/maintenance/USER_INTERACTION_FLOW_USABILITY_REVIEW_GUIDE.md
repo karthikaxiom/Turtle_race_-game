@@ -143,3 +143,7 @@ Review which interactions can be completed with keyboard, screen reader, or othe
 ## 36. Color-independent cues
 
 Consider whether a user can distinguish turtles and the outcome without relying solely on color perception. Record the cues actually available in the interface and propose alternatives separately from current behavior.
+
+## 37. Text readability
+
+Check prompt and result text for legibility, contrast, scaling, and clipping on the target display. Include platform, resolution, and scaling settings so findings can be interpreted.
