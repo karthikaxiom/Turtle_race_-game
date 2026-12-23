@@ -35,3 +35,7 @@ Observe what appears after launch and whether the user can tell that the applica
 ## 9. Window identity
 
 Review whether the window title communicates the application's purpose and whether it remains identifiable among other open windows. Report platform-specific title-bar behavior separately from source-defined text.
+
+## 10. Window dimensions
+
+Compare the configured window size with the usable display area. Record clipping, scaling, or overlap observed on the tested display; do not assume all systems render identical dimensions.
