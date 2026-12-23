@@ -79,3 +79,7 @@ Check whether the six colors are visually distinguishable in the actual display 
 ## 20. Lane comprehension
 
 Observe whether users can associate each turtle with a distinct lane and follow its progress. Record overlapping sprites, clipped lanes, or confusing vertical placement with screenshots when permitted.
+
+## 21. Initial race state
+
+Review the initial positions and whether the starting arrangement communicates that the race has not yet begun or is ready to proceed. Distinguish source-defined placement from any platform rendering effects.
