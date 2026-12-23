@@ -103,3 +103,7 @@ Check whether the winning turtle can be identified at the end of movement and wh
 ## 26. Result comprehension
 
 Evaluate whether the printed result clearly communicates whether the user's selected color won or lost. Capture the exact output and assess whether it can be seen by the intended user in the launch environment.
+
+## 27. Console dependency
+
+The result is printed to standard output. Verify that the intended launch method leaves the output accessible; a graphical window alone may not make terminal feedback visible to a user who launched the script indirectly.
