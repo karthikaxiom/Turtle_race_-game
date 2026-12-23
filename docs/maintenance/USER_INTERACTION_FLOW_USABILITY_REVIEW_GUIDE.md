@@ -83,3 +83,7 @@ Observe whether users can associate each turtle with a distinct lane and follow 
 ## 21. Initial race state
 
 Review the initial positions and whether the starting arrangement communicates that the race has not yet begun or is ready to proceed. Distinguish source-defined placement from any platform rendering effects.
+
+## 22. Movement legibility
+
+Observe whether movement is sufficiently visible to follow the race. Because each turtle advances by a random amount, do not treat variable speed or a zero-distance step as inconsistent behavior by itself.
