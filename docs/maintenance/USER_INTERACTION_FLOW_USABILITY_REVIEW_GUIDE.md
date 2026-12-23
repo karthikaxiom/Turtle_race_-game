@@ -31,3 +31,7 @@ Check whether the launch method and prerequisites are clear to the intended audi
 ## 8. Startup feedback
 
 Observe what appears after launch and whether the user can tell that the application has started. Note delays, blank intervals, error dialogs, or an absent window with exact reproduction details.
+
+## 9. Window identity
+
+Review whether the window title communicates the application's purpose and whether it remains identifiable among other open windows. Report platform-specific title-bar behavior separately from source-defined text.
