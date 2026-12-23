@@ -87,3 +87,7 @@ Review the initial positions and whether the starting arrangement communicates t
 ## 22. Movement legibility
 
 Observe whether movement is sufficiently visible to follow the race. Because each turtle advances by a random amount, do not treat variable speed or a zero-distance step as inconsistent behavior by itself.
+
+## 23. Motion pacing
+
+Record whether the race feels too fast, too slow, or uneven for the tested observer, with run conditions and evidence. Avoid claiming a fixed duration because movement is random and no duration setting is defined in the current source.
