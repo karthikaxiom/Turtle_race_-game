@@ -151,3 +151,7 @@ Check prompt and result text for legibility, contrast, scaling, and clipping on 
 ## 38. Interaction consistency
 
 Compare the prompt, race behavior, result, and exit interaction for consistent expectations. Identify any transition where the user's mental model may differ from the program's actual behavior.
+
+## 39. Recovery after mistakes
+
+Assess whether the user has a clear path after entering an unsupported value, dismissing the prompt, or encountering a launch problem. Do not claim that retry or reset controls exist unless verified.
