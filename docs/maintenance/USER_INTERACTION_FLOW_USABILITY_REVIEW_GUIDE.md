@@ -75,3 +75,7 @@ Identify mistakes that can be prevented through clearer wording, examples, or in
 ## 19. Turtle-color recognition
 
 Check whether the six colors are visually distinguishable in the actual display environment. Consider color-vision differences and display quality as review factors; do not infer that color is the only available identity cue unless the interface confirms it.
+
+## 20. Lane comprehension
+
+Observe whether users can associate each turtle with a distinct lane and follow its progress. Record overlapping sprites, clipped lanes, or confusing vertical placement with screenshots when permitted.
