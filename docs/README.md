@@ -82,3 +82,4 @@ When pages overlap, prefer the maintained overview linked above and check `main.
 - [Change impact mapping and dependency review guide](maintenance/CHANGE_IMPACT_MAPPING_DEPENDENCY_REVIEW_GUIDE.md) — a practical method for tracing callers, data and control flow, side effects, documentation dependents, risk, and verification scope before changing the repository.
 
 - [Race session observation and outcome reporting guide](maintenance/RACE_SESSION_OBSERVATION_OUTCOME_REPORTING_GUIDE.md) — a source-led method for recording prompt handling, race progression, winner detection, console output, environment context, evidence, and session limitations.
+- [User interaction flow and usability review guide](maintenance/USER_INTERACTION_FLOW_USABILITY_REVIEW_GUIDE.md) — a source-led review of the launch-to-exit journey, prompt clarity, input expectations, race visibility, result comprehension, accessibility considerations, and user-facing friction.
