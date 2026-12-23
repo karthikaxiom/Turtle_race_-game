@@ -23,3 +23,7 @@ Draw or list the interaction sequence from program launch to final window closur
 ## 6. Separate user and system actions
 
 Label each journey step as user-initiated, program-initiated, or environment-dependent. This makes it easier to identify where the user is expected to act and where the application should respond.
+
+## 7. Launch discoverability
+
+Check whether the launch method and prerequisites are clear to the intended audience. Record missing instructions separately from runtime failures; a usability gap in setup documentation is not necessarily a defect in race logic.
