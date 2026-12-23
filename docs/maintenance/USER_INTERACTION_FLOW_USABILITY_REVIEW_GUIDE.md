@@ -155,3 +155,7 @@ Compare the prompt, race behavior, result, and exit interaction for consistent e
 ## 39. Recovery after mistakes
 
 Assess whether the user has a clear path after entering an unsupported value, dismissing the prompt, or encountering a launch problem. Do not claim that retry or reset controls exist unless verified.
+
+## 40. First-time user test
+
+Ask a first-time participant to complete the task without coaching, where appropriate. Record hesitation, incorrect assumptions, and questions verbatim with consent; do not convert one participant's experience into a universal claim.
