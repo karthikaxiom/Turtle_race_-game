@@ -135,3 +135,7 @@ Assess whether the user can discover how to close the completed session. Record 
 ## 34. Close behavior
 
 Verify that the window closes after the expected user action and note any lingering process or error. Do not claim graceful cleanup beyond what was actually observed.
+
+## 35. Keyboard and assistive access
+
+Review which interactions can be completed with keyboard, screen reader, or other assistive technology in the tested environment. Do not infer support from the use of a standard dialog or GUI toolkit; record actual checks and limitations.
