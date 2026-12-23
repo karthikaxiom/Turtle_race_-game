@@ -47,3 +47,7 @@ Check whether the color prompt appears at an understandable point in the launch 
 ## 12. Prompt wording
 
 Review the prompt for a clear task and an unambiguous expected response. The current prompt asks which turtle will win and requests a color; do not claim it provides examples or a selectable list unless the reviewed source does so.
+
+## 13. Input vocabulary
+
+Compare the requested color response with the six configured turtle colors. Assess whether the accepted vocabulary is discoverable and whether the prompt communicates that users should enter a color name.
