@@ -115,3 +115,7 @@ Review the difference between the win and loss messages and whether each identif
 ## 29. Outcome timing
 
 Observe when the result appears relative to the final movement and loop termination. Keep the actual sequence grounded in the source's per-turtle checking order.
+
+## 30. Finish-line interpretation
+
+The source tests whether a turtle's horizontal coordinate is greater than the right-side threshold. Review whether the visible finish area aligns with that logic and document any apparent mismatch between visual expectations and the configured boundary.
