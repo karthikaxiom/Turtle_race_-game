@@ -99,3 +99,7 @@ Assess whether the user can tell that the race remains active before a winner is
 ## 25. Winner visibility
 
 Check whether the winning turtle can be identified at the end of movement and whether the visual state remains understandable when the loop stops. Do not claim that the application displays a dedicated winner banner unless one is implemented.
+
+## 26. Result comprehension
+
+Evaluate whether the printed result clearly communicates whether the user's selected color won or lost. Capture the exact output and assess whether it can be seen by the intended user in the launch environment.
