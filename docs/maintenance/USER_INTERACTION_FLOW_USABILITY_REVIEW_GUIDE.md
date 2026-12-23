@@ -107,3 +107,7 @@ Evaluate whether the printed result clearly communicates whether the user's sele
 ## 27. Console dependency
 
 The result is printed to standard output. Verify that the intended launch method leaves the output accessible; a graphical window alone may not make terminal feedback visible to a user who launched the script indirectly.
+
+## 28. Win/loss wording
+
+Review the difference between the win and loss messages and whether each identifies the winning color. Report confusing wording or missing context with the exact observed message.
