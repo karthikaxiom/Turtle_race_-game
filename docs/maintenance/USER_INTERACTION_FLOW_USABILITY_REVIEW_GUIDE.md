@@ -15,3 +15,7 @@ Assess whether a person can understand what action is requested, provide an appr
 ## 4. Identify user goals
 
 Begin by stating the task a person is trying to complete: launch a race, choose a turtle color, watch the contest, understand the winner, and close the window. Keep the review centered on these observable goals.
+
+## 5. Map the complete journey
+
+Draw or list the interaction sequence from program launch to final window closure. Include prompts, visible states, console output, and user actions; do not omit a step simply because it occurs outside the graphical window.
