@@ -163,3 +163,7 @@ Ask a first-time participant to complete the task without coaching, where approp
 ## 41. Task completion criteria
 
 Define completion as a successful launch, understandable prompt response, observable race, interpretable outcome, and successful exit. Mark each criterion independently so a partial success is not reported as full completion.
+
+## 42. Usability finding format
+
+For each finding, include title, affected journey step, user goal, preconditions, reproduction steps, expected experience, observed experience, impact, evidence, and confidence. Keep proposed remediation in a separate field.
