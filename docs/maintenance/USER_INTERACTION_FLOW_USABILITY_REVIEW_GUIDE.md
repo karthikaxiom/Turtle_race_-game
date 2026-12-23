@@ -19,3 +19,7 @@ Begin by stating the task a person is trying to complete: launch a race, choose 
 ## 5. Map the complete journey
 
 Draw or list the interaction sequence from program launch to final window closure. Include prompts, visible states, console output, and user actions; do not omit a step simply because it occurs outside the graphical window.
+
+## 6. Separate user and system actions
+
+Label each journey step as user-initiated, program-initiated, or environment-dependent. This makes it easier to identify where the user is expected to act and where the application should respond.
