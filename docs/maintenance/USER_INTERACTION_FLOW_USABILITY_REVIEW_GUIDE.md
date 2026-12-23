@@ -55,3 +55,7 @@ Compare the requested color response with the six configured turtle colors. Asse
 ## 14. Input case handling
 
 The winner comparison lowercases the entered value. Verify case behavior with a listed color entered in mixed or upper case, and avoid implying that whitespace or other formatting is normalized.
+
+## 15. Input validation expectations
+
+The current flow does not visibly reject every unlisted non-empty response before the race. Record this as a validation or feedback consideration, not as a claim that an input-selection control exists.
