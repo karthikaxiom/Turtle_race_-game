@@ -159,3 +159,7 @@ Assess whether the user has a clear path after entering an unsupported value, di
 ## 40. First-time user test
 
 Ask a first-time participant to complete the task without coaching, where appropriate. Record hesitation, incorrect assumptions, and questions verbatim with consent; do not convert one participant's experience into a universal claim.
+
+## 41. Task completion criteria
+
+Define completion as a successful launch, understandable prompt response, observable race, interpretable outcome, and successful exit. Mark each criterion independently so a partial success is not reported as full completion.
