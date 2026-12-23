@@ -119,3 +119,7 @@ Observe when the result appears relative to the final movement and loop terminat
 ## 30. Finish-line interpretation
 
 The source tests whether a turtle's horizontal coordinate is greater than the right-side threshold. Review whether the visible finish area aligns with that logic and document any apparent mismatch between visual expectations and the configured boundary.
+
+## 31. Multiple near-finish turtles
+
+If several turtles appear close to the boundary, record which one is reported and avoid assuming the interface supports a tie. The current implementation stops after the first detected crossing in loop order.
