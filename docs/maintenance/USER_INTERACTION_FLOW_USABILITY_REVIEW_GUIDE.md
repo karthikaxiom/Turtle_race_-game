@@ -111,3 +111,7 @@ The result is printed to standard output. Verify that the intended launch method
 ## 28. Win/loss wording
 
 Review the difference between the win and loss messages and whether each identifies the winning color. Report confusing wording or missing context with the exact observed message.
+
+## 29. Outcome timing
+
+Observe when the result appears relative to the final movement and loop termination. Keep the actual sequence grounded in the source's per-turtle checking order.
