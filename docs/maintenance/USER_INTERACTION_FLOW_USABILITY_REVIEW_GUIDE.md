@@ -123,3 +123,7 @@ The source tests whether a turtle's horizontal coordinate is greater than the ri
 ## 31. Multiple near-finish turtles
 
 If several turtles appear close to the boundary, record which one is reported and avoid assuming the interface supports a tie. The current implementation stops after the first detected crossing in loop order.
+
+## 32. Post-race state
+
+Check whether users can understand that the race has ended and whether the window remains open awaiting the configured click-to-exit interaction. Distinguish this from a frozen or unresponsive window.
