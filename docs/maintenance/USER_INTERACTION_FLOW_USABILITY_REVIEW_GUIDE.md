@@ -95,3 +95,7 @@ Record whether the race feels too fast, too slow, or uneven for the tested obser
 ## 24. Progress awareness
 
 Assess whether the user can tell that the race remains active before a winner is detected. Note any period in which movement is difficult to perceive, while recognizing that the source does not provide a separate progress indicator.
+
+## 25. Winner visibility
+
+Check whether the winning turtle can be identified at the end of movement and whether the visual state remains understandable when the loop stops. Do not claim that the application displays a dedicated winner banner unless one is implemented.
