@@ -67,3 +67,7 @@ Observe what happens when the prompt is left empty or dismissed. Since the loop 
 ## 17. Prompt dismissal clarity
 
 Assess whether dismissal is distinguishable from an intentional empty response from the user's perspective. Record the actual dialog behavior on the tested platform rather than assuming all dialog implementations behave identically.
+
+## 18. Error prevention
+
+Identify mistakes that can be prevented through clearer wording, examples, or input constraints. Separate low-cost copy improvements from changes that would require altering runtime behavior.
