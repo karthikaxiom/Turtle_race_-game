@@ -27,3 +27,7 @@ List user-visible and externally observable behaviors, including startup, prompt
 ## 5. Define scenario objectives
 
 Give every scenario one primary question it answers. Avoid combining unrelated checks into one long run because a failure then becomes difficult to localize.
+
+## 6. Specify preconditions
+
+Record the environment, launch method, display availability, and any required setup. State assumptions explicitly and mark unknown preconditions rather than silently treating them as satisfied.
