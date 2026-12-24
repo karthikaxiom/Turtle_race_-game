@@ -55,3 +55,7 @@ Start the program using the documented command or launcher and verify whether th
 ## 12. Startup failure scenario
 
 Where safe and practical, exercise a missing or unavailable prerequisite in a controlled environment. Record the exact failure and recovery path; do not alter a user's normal environment merely to manufacture a failure.
+
+## 13. Prompt visibility scenario
+
+Verify that the color-entry dialog is presented during startup and that its request is understandable. Record the platform and display context because dialog appearance can vary.
