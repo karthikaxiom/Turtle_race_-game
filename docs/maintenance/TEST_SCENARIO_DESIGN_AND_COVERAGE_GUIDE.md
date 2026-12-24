@@ -111,3 +111,7 @@ Review the strict greater-than boundary condition using source inspection and co
 ## 26. First detected winner scenario
 
 Record which turtle first satisfies the winner check in the loop and the corresponding reported color. Avoid assuming the application evaluates all finishers and then ranks them.
+
+## 27. Winning outcome scenario
+
+Use a run where the entered color matches the detected winning color and verify the printed win message. Record both the input and actual winner rather than assuming a predetermined race outcome.
