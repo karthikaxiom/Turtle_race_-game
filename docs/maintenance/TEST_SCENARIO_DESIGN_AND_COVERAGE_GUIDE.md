@@ -1,0 +1,17 @@
+# Test Scenario Design and Coverage Guide
+
+## Purpose
+
+This guide describes a practical, source-led approach to designing test scenarios for the Turtle Race application. It helps reviewers translate implemented behavior and user-facing expectations into a clear set of checks, while distinguishing verified coverage from assumptions.
+
+## Scope and authority
+
+Use the checked-out `main.py` as the authority for current runtime behavior. Record the revision, environment, and test method. This guide does not claim that an automated test suite, coverage instrumentation, or a continuous-integration test matrix already exists.
+
+## Coverage principle
+
+A useful scenario has a specific objective, controlled preconditions, reproducible steps, observable expected behavior, and a recorded result. Coverage should be described by behavior exercised and evidence collected, not by the number of scenarios written.
+
+## Source-grounded scenario design
+
+Derive scenarios from actual input paths, state transitions, boundaries, output, and shutdown behavior. Keep proposed future behavior in a separate improvement section so test expectations do not accidentally describe features that have not been implemented.
