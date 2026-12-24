@@ -63,3 +63,7 @@ Verify that the color-entry dialog is presented during startup and that its requ
 ## 14. Listed color scenario
 
 Exercise each configured color as a selected value across separate runs where feasible. Confirm the outcome comparison uses the selected color and record the winner reported by that particular run.
+
+## 15. Case variation scenario
+
+Enter a listed color with different letter casing and observe the comparison result. Keep this distinct from whitespace and spelling tests because the source explicitly lowercases the input but does not perform general input cleanup.
