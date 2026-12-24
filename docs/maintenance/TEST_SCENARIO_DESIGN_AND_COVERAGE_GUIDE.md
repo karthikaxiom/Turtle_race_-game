@@ -47,3 +47,7 @@ Keep the expected result and observed result in different fields. This prevents 
 ## 10. Choose evidence proportionately
 
 Use screenshots, console excerpts, revision identifiers, or observer notes only where they help establish the result. Evidence should support the specific assertion made by the scenario.
+
+## 11. Launch success scenario
+
+Start the program using the documented command or launcher and verify whether the expected turtle window appears. Record startup errors and environment details if it does not.
