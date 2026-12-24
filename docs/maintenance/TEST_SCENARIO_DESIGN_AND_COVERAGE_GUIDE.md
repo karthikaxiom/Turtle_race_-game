@@ -123,3 +123,7 @@ Use a run where the entered color differs from the detected winner and verify th
 ## 29. Console output scenario
 
 Confirm that the result text is available in the console associated with the launch method. Record whether a graphical-only launch hides or redirects standard output.
+
+## 30. Window persistence scenario
+
+After race completion, observe whether the window remains available for the click-to-exit interaction. Distinguish expected waiting from an unresponsive state using a deliberate click.
