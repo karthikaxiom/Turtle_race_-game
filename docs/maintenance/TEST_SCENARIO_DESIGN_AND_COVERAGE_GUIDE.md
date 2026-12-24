@@ -75,3 +75,7 @@ Use a non-empty value that is not one of the configured color names. Observe whe
 ## 17. Empty input scenario
 
 Submit an empty response and observe whether the race loop is skipped. Record what the user sees next and whether the window can still be closed.
+
+## 18. Prompt dismissal scenario
+
+Dismiss the dialog using the platform's available control and record the returned behavior. Treat dismissal separately from entering a non-empty value.
