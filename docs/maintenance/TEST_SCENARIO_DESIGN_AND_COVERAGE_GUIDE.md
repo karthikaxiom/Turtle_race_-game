@@ -131,3 +131,7 @@ After race completion, observe whether the window remains available for the clic
 ## 31. Exit interaction scenario
 
 Click the completed race window as required by the screen-exit behavior and verify whether it closes. Record any exception or process that remains after closure.
+
+## 32. Repeated session scenario
+
+Launch and complete multiple independent sessions to identify setup or shutdown problems that appear only after repetition. Reset the observation record for each run.
