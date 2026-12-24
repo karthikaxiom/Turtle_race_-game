@@ -95,3 +95,7 @@ Compare the visible starting arrangement with the configured common horizontal s
 ## 22. Movement range scenario
 
 Observe several movement iterations and confirm that each active turtle can advance by a variable non-negative amount. A zero-distance step is permitted and should not be misclassified as a defect.
+
+## 23. Randomness scenario
+
+Repeat the same input across multiple runs and compare movement traces. Do not require identical traces; the current program uses random movement without a fixed seed.
