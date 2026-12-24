@@ -139,3 +139,7 @@ Launch and complete multiple independent sessions to identify setup or shutdown 
 ## 33. Boundary and edge inventory
 
 Maintain a list of boundary conditions including empty input, mixed case, unlisted input, zero movement, threshold equality, and first detected crossing. Mark each as source-inspected, runtime-tested, or not tested.
+
+## 34. Negative test discipline
+
+Negative scenarios should challenge one assumption at a time and remain safe to execute. Avoid destructive environment changes or unsupported claims based on a single anomalous run.
