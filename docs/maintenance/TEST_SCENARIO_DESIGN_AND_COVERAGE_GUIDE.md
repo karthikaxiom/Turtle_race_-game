@@ -23,3 +23,7 @@ Capture the commit identifier and branch before designing or executing scenarios
 ## 4. Inventory observable behavior
 
 List user-visible and externally observable behaviors, including startup, prompt presentation, input response, turtle setup, movement, winner detection, printed output, and window closure. Keep internal implementation details separate from observable outcomes.
+
+## 5. Define scenario objectives
+
+Give every scenario one primary question it answers. Avoid combining unrelated checks into one long run because a failure then becomes difficult to localize.
