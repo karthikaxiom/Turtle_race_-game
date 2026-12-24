@@ -79,3 +79,7 @@ Submit an empty response and observe whether the race loop is skipped. Record wh
 ## 18. Prompt dismissal scenario
 
 Dismiss the dialog using the platform's available control and record the returned behavior. Treat dismissal separately from entering a non-empty value.
+
+## 19. Turtle count scenario
+
+Verify that six turtle objects are created and can be distinguished in the rendered race window. Record any clipping or rendering issue separately from object-creation evidence.
