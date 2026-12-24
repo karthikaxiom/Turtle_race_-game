@@ -151,3 +151,7 @@ Map each behavior to its scenarios, execution status, evidence, and known limita
 ## 36. Coverage claims
 
 Use precise terms such as source-reviewed, manually exercised, observed, or automated. Do not report code coverage percentages unless a suitable measurement tool was run against the stated revision.
+
+## 37. Defect reporting
+
+When a scenario fails, capture the reproduction steps, expected and actual results, environment, revision, evidence, and impact. Separate the observed symptom from the suspected cause.
