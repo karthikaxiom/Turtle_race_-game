@@ -71,3 +71,7 @@ Enter a listed color with different letter casing and observe the comparison res
 ## 16. Unlisted value scenario
 
 Use a non-empty value that is not one of the configured color names. Observe whether the race still runs and how the final comparison is reported; do not expect a validation rejection that the source does not implement.
+
+## 17. Empty input scenario
+
+Submit an empty response and observe whether the race loop is skipped. Record what the user sees next and whether the window can still be closed.
