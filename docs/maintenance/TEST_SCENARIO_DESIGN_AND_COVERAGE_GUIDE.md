@@ -51,3 +51,7 @@ Use screenshots, console excerpts, revision identifiers, or observer notes only 
 ## 11. Launch success scenario
 
 Start the program using the documented command or launcher and verify whether the expected turtle window appears. Record startup errors and environment details if it does not.
+
+## 12. Startup failure scenario
+
+Where safe and practical, exercise a missing or unavailable prerequisite in a controlled environment. Record the exact failure and recovery path; do not alter a user's normal environment merely to manufacture a failure.
