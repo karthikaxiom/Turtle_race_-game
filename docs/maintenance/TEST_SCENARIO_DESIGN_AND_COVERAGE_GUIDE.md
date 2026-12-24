@@ -115,3 +115,7 @@ Record which turtle first satisfies the winner check in the loop and the corresp
 ## 27. Winning outcome scenario
 
 Use a run where the entered color matches the detected winning color and verify the printed win message. Record both the input and actual winner rather than assuming a predetermined race outcome.
+
+## 28. Losing outcome scenario
+
+Use a run where the entered color differs from the detected winner and verify the printed loss message. Because movement is random, report the observed winner rather than predicting one.
