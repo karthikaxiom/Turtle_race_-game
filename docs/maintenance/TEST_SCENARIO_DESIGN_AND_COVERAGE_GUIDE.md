@@ -35,3 +35,7 @@ Record the environment, launch method, display availability, and any required se
 ## 7. Write reproducible steps
 
 Use short, ordered actions that another reviewer can follow from a clean launch. Include the exact input category and the point at which observations should be made.
+
+## 8. Define expected observations
+
+Describe what should be visible or printed based on the reviewed source. Avoid vague expectations such as works correctly; state the prompt, movement, outcome, or close behavior that can actually be checked.
