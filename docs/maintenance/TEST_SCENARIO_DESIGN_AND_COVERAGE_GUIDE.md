@@ -103,3 +103,7 @@ Repeat the same input across multiple runs and compare movement traces. Do not r
 ## 24. Iteration order scenario
 
 Observe that turtles are processed in their list order during each loop pass. Use source inspection alongside runtime evidence if visual timing is too fast to distinguish reliably.
+
+## 25. Right-boundary scenario
+
+Review the strict greater-than boundary condition using source inspection and controlled observations where feasible. Do not equate touching the threshold with crossing it.
