@@ -67,3 +67,7 @@ Exercise each configured color as a selected value across separate runs where fe
 ## 15. Case variation scenario
 
 Enter a listed color with different letter casing and observe the comparison result. Keep this distinct from whitespace and spelling tests because the source explicitly lowercases the input but does not perform general input cleanup.
+
+## 16. Unlisted value scenario
+
+Use a non-empty value that is not one of the configured color names. Observe whether the race still runs and how the final comparison is reported; do not expect a validation rejection that the source does not implement.
