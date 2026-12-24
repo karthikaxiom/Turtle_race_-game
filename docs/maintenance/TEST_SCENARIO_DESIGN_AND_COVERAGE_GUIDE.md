@@ -135,3 +135,7 @@ Click the completed race window as required by the screen-exit behavior and veri
 ## 32. Repeated session scenario
 
 Launch and complete multiple independent sessions to identify setup or shutdown problems that appear only after repetition. Reset the observation record for each run.
+
+## 33. Boundary and edge inventory
+
+Maintain a list of boundary conditions including empty input, mixed case, unlisted input, zero movement, threshold equality, and first detected crossing. Mark each as source-inspected, runtime-tested, or not tested.
