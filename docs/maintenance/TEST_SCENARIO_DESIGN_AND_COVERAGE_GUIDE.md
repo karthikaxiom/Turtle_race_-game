@@ -83,3 +83,7 @@ Dismiss the dialog using the platform's available control and record the returne
 ## 19. Turtle count scenario
 
 Verify that six turtle objects are created and can be distinguished in the rendered race window. Record any clipping or rendering issue separately from object-creation evidence.
+
+## 20. Color assignment scenario
+
+Check that each created turtle receives its corresponding configured color. Record the observed association rather than inferring it solely from vertical position.
