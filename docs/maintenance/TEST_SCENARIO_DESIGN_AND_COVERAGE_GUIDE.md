@@ -91,3 +91,7 @@ Check that each created turtle receives its corresponding configured color. Reco
 ## 21. Initial placement scenario
 
 Compare the visible starting arrangement with the configured common horizontal start and individual vertical positions. Note display scaling or clipping that could affect the observation.
+
+## 22. Movement range scenario
+
+Observe several movement iterations and confirm that each active turtle can advance by a variable non-negative amount. A zero-distance step is permitted and should not be misclassified as a defect.
