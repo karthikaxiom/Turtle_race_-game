@@ -107,3 +107,7 @@ Observe that turtles are processed in their list order during each loop pass. Us
 ## 25. Right-boundary scenario
 
 Review the strict greater-than boundary condition using source inspection and controlled observations where feasible. Do not equate touching the threshold with crossing it.
+
+## 26. First detected winner scenario
+
+Record which turtle first satisfies the winner check in the loop and the corresponding reported color. Avoid assuming the application evaluates all finishers and then ranks them.
