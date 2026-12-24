@@ -15,3 +15,7 @@ A useful scenario has a specific objective, controlled preconditions, reproducib
 ## Source-grounded scenario design
 
 Derive scenarios from actual input paths, state transitions, boundaries, output, and shutdown behavior. Keep proposed future behavior in a separate improvement section so test expectations do not accidentally describe features that have not been implemented.
+
+## 3. Record the baseline revision
+
+Capture the commit identifier and branch before designing or executing scenarios. Recheck the revision if the working tree changes; results from different revisions should not be combined as if they describe one build.
