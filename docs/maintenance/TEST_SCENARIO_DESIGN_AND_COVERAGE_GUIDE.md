@@ -143,3 +143,7 @@ Maintain a list of boundary conditions including empty input, mixed case, unlist
 ## 34. Negative test discipline
 
 Negative scenarios should challenge one assumption at a time and remain safe to execute. Avoid destructive environment changes or unsupported claims based on a single anomalous run.
+
+## 35. Coverage matrix
+
+Map each behavior to its scenarios, execution status, evidence, and known limitations. A matrix makes gaps visible but should not imply completeness merely because every row has a label.
