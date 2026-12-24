@@ -31,3 +31,7 @@ Give every scenario one primary question it answers. Avoid combining unrelated c
 ## 6. Specify preconditions
 
 Record the environment, launch method, display availability, and any required setup. State assumptions explicitly and mark unknown preconditions rather than silently treating them as satisfied.
+
+## 7. Write reproducible steps
+
+Use short, ordered actions that another reviewer can follow from a clean launch. Include the exact input category and the point at which observations should be made.
