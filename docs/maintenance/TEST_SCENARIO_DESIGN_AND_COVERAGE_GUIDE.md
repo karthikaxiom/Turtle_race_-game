@@ -87,3 +87,7 @@ Verify that six turtle objects are created and can be distinguished in the rende
 ## 20. Color assignment scenario
 
 Check that each created turtle receives its corresponding configured color. Record the observed association rather than inferring it solely from vertical position.
+
+## 21. Initial placement scenario
+
+Compare the visible starting arrangement with the configured common horizontal start and individual vertical positions. Note display scaling or clipping that could affect the observation.
