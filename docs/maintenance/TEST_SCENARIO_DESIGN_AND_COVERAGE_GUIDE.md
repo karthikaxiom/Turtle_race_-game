@@ -19,3 +19,7 @@ Derive scenarios from actual input paths, state transitions, boundaries, output,
 ## 3. Record the baseline revision
 
 Capture the commit identifier and branch before designing or executing scenarios. Recheck the revision if the working tree changes; results from different revisions should not be combined as if they describe one build.
+
+## 4. Inventory observable behavior
+
+List user-visible and externally observable behaviors, including startup, prompt presentation, input response, turtle setup, movement, winner detection, printed output, and window closure. Keep internal implementation details separate from observable outcomes.
