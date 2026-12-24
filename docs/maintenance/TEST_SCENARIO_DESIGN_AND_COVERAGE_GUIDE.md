@@ -43,3 +43,7 @@ Describe what should be visible or printed based on the reviewed source. Avoid v
 ## 9. Separate expected and actual
 
 Keep the expected result and observed result in different fields. This prevents an observation from being retroactively presented as the original test expectation.
+
+## 10. Choose evidence proportionately
+
+Use screenshots, console excerpts, revision identifiers, or observer notes only where they help establish the result. Evidence should support the specific assertion made by the scenario.
