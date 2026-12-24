@@ -155,3 +155,7 @@ Use precise terms such as source-reviewed, manually exercised, observed, or auto
 ## 37. Defect reporting
 
 When a scenario fails, capture the reproduction steps, expected and actual results, environment, revision, evidence, and impact. Separate the observed symptom from the suspected cause.
+
+## 38. Retest and regression
+
+After a fix, rerun the failing scenario and the most relevant neighboring scenarios. Record the new revision and compare results; never overwrite the original failure evidence.
