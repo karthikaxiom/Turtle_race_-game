@@ -59,3 +59,7 @@ Where safe and practical, exercise a missing or unavailable prerequisite in a co
 ## 13. Prompt visibility scenario
 
 Verify that the color-entry dialog is presented during startup and that its request is understandable. Record the platform and display context because dialog appearance can vary.
+
+## 14. Listed color scenario
+
+Exercise each configured color as a selected value across separate runs where feasible. Confirm the outcome comparison uses the selected color and record the winner reported by that particular run.
