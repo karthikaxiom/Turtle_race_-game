@@ -127,3 +127,7 @@ Confirm that the result text is available in the console associated with the lau
 ## 30. Window persistence scenario
 
 After race completion, observe whether the window remains available for the click-to-exit interaction. Distinguish expected waiting from an unresponsive state using a deliberate click.
+
+## 31. Exit interaction scenario
+
+Click the completed race window as required by the screen-exit behavior and verify whether it closes. Record any exception or process that remains after closure.
