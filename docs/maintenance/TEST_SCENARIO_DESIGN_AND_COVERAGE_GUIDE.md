@@ -159,3 +159,7 @@ When a scenario fails, capture the reproduction steps, expected and actual resul
 ## 38. Retest and regression
 
 After a fix, rerun the failing scenario and the most relevant neighboring scenarios. Record the new revision and compare results; never overwrite the original failure evidence.
+
+## 39. Guide maintenance
+
+Revalidate source-specific scenarios whenever `main.py` changes. Add or revise cases only when they improve behavioral coverage, and keep unimplemented proposals clearly separated from current test expectations.
