@@ -99,3 +99,7 @@ Observe several movement iterations and confirm that each active turtle can adva
 ## 23. Randomness scenario
 
 Repeat the same input across multiple runs and compare movement traces. Do not require identical traces; the current program uses random movement without a fixed seed.
+
+## 24. Iteration order scenario
+
+Observe that turtles are processed in their list order during each loop pass. Use source inspection alongside runtime evidence if visual timing is too fast to distinguish reliably.
