@@ -147,3 +147,7 @@ Negative scenarios should challenge one assumption at a time and remain safe to 
 ## 35. Coverage matrix
 
 Map each behavior to its scenarios, execution status, evidence, and known limitations. A matrix makes gaps visible but should not imply completeness merely because every row has a label.
+
+## 36. Coverage claims
+
+Use precise terms such as source-reviewed, manually exercised, observed, or automated. Do not report code coverage percentages unless a suitable measurement tool was run against the stated revision.
