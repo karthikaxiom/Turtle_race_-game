@@ -67,3 +67,7 @@ Verify the configured window, six turtle objects, their colors, and initial plac
 ## 16. Movement behavior check
 
 Observe movement over a complete run and compare it with the source-defined random step range and iteration behavior. Do not claim deterministic motion.
+
+## 17. Winner detection check
+
+Confirm that the race stops after the first detected boundary crossing and that the reported color corresponds to the detected turtle. Consider loop ordering when interpreting close finishes.
