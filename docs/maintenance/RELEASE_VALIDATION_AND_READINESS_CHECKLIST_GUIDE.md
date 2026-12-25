@@ -27,3 +27,7 @@ Inspect the commits and changed files since the previous candidate. Look for une
 ## 6. Establish source authority
 
 Read the relevant source at the release candidate revision. Use that revision, not a local working copy or an older README, as the basis for statements about current behavior.
+
+## 7. Check repository cleanliness
+
+Inspect the working tree and staging state before creating a release artifact. Record uncommitted changes and decide whether they are intentionally excluded or must be incorporated.
