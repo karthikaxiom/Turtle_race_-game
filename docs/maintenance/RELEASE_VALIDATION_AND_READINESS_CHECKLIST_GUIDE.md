@@ -99,3 +99,7 @@ Open the links needed by a new user or maintainer. Verify that paths resolve at 
 ## 24. Known limitations
 
 List untested platforms, missing automation, display dependencies, random behavior, and any other relevant limitations. Phrase limitations narrowly and avoid presenting an untested condition as a confirmed defect.
+
+## 25. Security and privacy review
+
+Check that no credentials, personal data, private local paths, or unnecessary session captures are included in release materials. Review screenshots and logs before sharing them.
