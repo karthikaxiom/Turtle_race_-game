@@ -147,3 +147,7 @@ After sharing a release, collect reproducible reports and distinguish new releas
 ## 36. Rollback or withdrawal planning
 
 Before distribution, identify how a shared artifact or release announcement can be withdrawn or superseded if a serious issue is found. Do not promise rollback capability where no distribution mechanism exists.
+
+## 37. Evidence retention
+
+Store validation notes and artifacts in an agreed location with revision identity and access controls. Retain only what is needed for traceability and respect applicable privacy or retention requirements.
