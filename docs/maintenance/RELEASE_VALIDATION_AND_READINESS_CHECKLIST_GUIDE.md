@@ -75,3 +75,7 @@ Confirm that the race stops after the first detected boundary crossing and that 
 ## 18. Result communication check
 
 Verify the win or loss message in the launching console and confirm that the intended audience can access that output. A graphical race completing does not by itself verify result visibility.
+
+## 19. Shutdown check
+
+Complete the click-to-exit interaction after a race and verify that the window closes as expected. Record exceptions or a lingering process and do not infer clean shutdown solely from a closed window.
