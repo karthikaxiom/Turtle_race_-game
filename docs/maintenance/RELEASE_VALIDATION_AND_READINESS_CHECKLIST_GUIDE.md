@@ -79,3 +79,7 @@ Verify the win or loss message in the launching console and confirm that the int
 ## 19. Shutdown check
 
 Complete the click-to-exit interaction after a race and verify that the window closes as expected. Record exceptions or a lingering process and do not infer clean shutdown solely from a closed window.
+
+## 20. Repeatability check
+
+Repeat the core launch-to-exit flow in more than one session where practical. Keep separate records and note the random movement variation; repeated success is stronger evidence than a single run but does not establish universal reliability.
