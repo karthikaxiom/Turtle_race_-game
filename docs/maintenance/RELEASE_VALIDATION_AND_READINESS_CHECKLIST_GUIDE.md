@@ -143,3 +143,7 @@ Record who reviewed the candidate, what revision they reviewed, the decision dat
 ## 35. Post-release observation
 
 After sharing a release, collect reproducible reports and distinguish new release issues from environment-specific setup questions. Record the exact release identifier and avoid changing the original validation record.
+
+## 36. Rollback or withdrawal planning
+
+Before distribution, identify how a shared artifact or release announcement can be withdrawn or superseded if a serious issue is found. Do not promise rollback capability where no distribution mechanism exists.
