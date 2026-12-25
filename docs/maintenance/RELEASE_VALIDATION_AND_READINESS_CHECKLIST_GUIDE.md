@@ -95,3 +95,7 @@ Review README and linked guides against the release candidate source. Remove sta
 ## 23. Link and navigation check
 
 Open the links needed by a new user or maintainer. Verify that paths resolve at the candidate revision and that the documentation index points to the intended canonical page.
+
+## 24. Known limitations
+
+List untested platforms, missing automation, display dependencies, random behavior, and any other relevant limitations. Phrase limitations narrowly and avoid presenting an untested condition as a confirmed defect.
