@@ -55,3 +55,7 @@ Verify that the input prompt appears and communicates the required color respons
 ## 13. Valid input check
 
 Exercise a configured color and observe the race and final comparison. Since movement is random, record the observed winner and avoid expecting a predetermined result.
+
+## 14. Input edge checks
+
+Review mixed-case, unlisted, empty, and dismissed input paths according to the current source. State clearly which paths were tested and which were only inspected.
