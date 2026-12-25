@@ -15,3 +15,7 @@ A release decision should be based on explicit criteria and recorded evidence. A
 ## 3. Identify the release candidate
 
 Record the repository, branch, exact commit, and intended release label. Do not use a moving branch name as the only identity for evidence; capture the immutable revision identifier.
+
+## 4. Confirm release scope
+
+List the changes intended for the release and explicitly exclude unrelated work. Verify that the delivered files match the approved scope and that no accidental local artifacts are included.
