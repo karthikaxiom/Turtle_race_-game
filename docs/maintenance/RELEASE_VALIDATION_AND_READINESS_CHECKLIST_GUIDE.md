@@ -131,3 +131,7 @@ Classify each finding as blocking, accepted limitation, deferred improvement, or
 ## 32. Risk acceptance
 
 For each remaining risk, state likelihood, impact, mitigation, and the person or role accepting it. Keep the decision explicit rather than treating silence as approval.
+
+## 33. Go or no-go decision
+
+Make the readiness decision against declared criteria. A no-go should identify the failed criterion and the evidence needed to reconsider; a go should disclose meaningful limitations.
