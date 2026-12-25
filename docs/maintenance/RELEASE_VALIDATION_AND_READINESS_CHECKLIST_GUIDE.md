@@ -87,3 +87,7 @@ Repeat the core launch-to-exit flow in more than one session where practical. Ke
 ## 21. Regression selection
 
 Select relevant scenarios from the test scenario guide based on changed behavior and dependencies. Include adjacent flows that could be affected, not just the exact feature modified.
+
+## 22. Documentation accuracy
+
+Review README and linked guides against the release candidate source. Remove stale commands, unsupported feature claims, ambiguous setup requirements, and statements that confuse proposed behavior with implemented behavior.
