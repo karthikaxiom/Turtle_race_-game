@@ -63,3 +63,7 @@ Review mixed-case, unlisted, empty, and dismissed input paths according to the c
 ## 15. Visual setup check
 
 Verify the configured window, six turtle objects, their colors, and initial placement in the target display environment. Record clipping or rendering limitations.
+
+## 16. Movement behavior check
+
+Observe movement over a complete run and compare it with the source-defined random step range and iteration behavior. Do not claim deterministic motion.
