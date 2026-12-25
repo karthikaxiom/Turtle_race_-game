@@ -51,3 +51,7 @@ Launch the candidate from the documented entry point and confirm whether the app
 ## 12. Prompt readiness
 
 Verify that the input prompt appears and communicates the required color response. Record the actual wording and behavior on the target platform.
+
+## 13. Valid input check
+
+Exercise a configured color and observe the race and final comparison. Since movement is random, record the observed winner and avoid expecting a predetermined result.
