@@ -127,3 +127,7 @@ Provide the candidate revision, validation summary, evidence locations, outstand
 ## 31. Issue disposition
 
 Classify each finding as blocking, accepted limitation, deferred improvement, or resolved. Include rationale and owner where applicable; do not hide unresolved findings in a general notes paragraph.
+
+## 32. Risk acceptance
+
+For each remaining risk, state likelihood, impact, mitigation, and the person or role accepting it. Keep the decision explicit rather than treating silence as approval.
