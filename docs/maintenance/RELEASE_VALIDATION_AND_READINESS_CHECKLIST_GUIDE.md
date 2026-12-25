@@ -83,3 +83,7 @@ Complete the click-to-exit interaction after a race and verify that the window c
 ## 20. Repeatability check
 
 Repeat the core launch-to-exit flow in more than one session where practical. Keep separate records and note the random movement variation; repeated success is stronger evidence than a single run but does not establish universal reliability.
+
+## 21. Regression selection
+
+Select relevant scenarios from the test scenario guide based on changed behavior and dependencies. Include adjacent flows that could be affected, not just the exact feature modified.
