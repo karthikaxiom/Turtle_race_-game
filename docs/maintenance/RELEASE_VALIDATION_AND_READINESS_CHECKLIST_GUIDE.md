@@ -115,3 +115,7 @@ Prepare concise notes describing user-visible changes, fixes, setup impact, and 
 ## 28. Version and naming
 
 Use a release identifier that is consistent across notes and artifacts. If the project has no formal versioning convention, state the chosen label and avoid inventing compatibility guarantees.
+
+## 29. Audience readiness
+
+Check that a first-time user can identify prerequisites, launch the program, understand the input prompt, find the result output, and close the window using the supplied instructions.
