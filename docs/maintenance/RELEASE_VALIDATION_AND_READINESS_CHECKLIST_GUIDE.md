@@ -31,3 +31,7 @@ Read the relevant source at the release candidate revision. Use that revision, n
 ## 7. Check repository cleanliness
 
 Inspect the working tree and staging state before creating a release artifact. Record uncommitted changes and decide whether they are intentionally excluded or must be incorporated.
+
+## 8. Verify project structure
+
+Confirm that expected source, documentation, and supporting files are present at the candidate revision. Compare against the repository's documented structure without assuming undocumented files are mandatory.
