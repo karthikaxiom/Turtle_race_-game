@@ -23,3 +23,7 @@ List the changes intended for the release and explicitly exclude unrelated work.
 ## 5. Review change history
 
 Inspect the commits and changed files since the previous candidate. Look for unexplained modifications, duplicated documentation, unexpected generated files, and changes outside the declared scope.
+
+## 6. Establish source authority
+
+Read the relevant source at the release candidate revision. Use that revision, not a local working copy or an older README, as the basis for statements about current behavior.
