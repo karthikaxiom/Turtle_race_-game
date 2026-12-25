@@ -135,3 +135,7 @@ For each remaining risk, state likelihood, impact, mitigation, and the person or
 ## 33. Go or no-go decision
 
 Make the readiness decision against declared criteria. A no-go should identify the failed criterion and the evidence needed to reconsider; a go should disclose meaningful limitations.
+
+## 34. Approval record
+
+Record who reviewed the candidate, what revision they reviewed, the decision date, and any conditions attached to approval. Do not imply a formal approval process exists unless one has actually been followed.
