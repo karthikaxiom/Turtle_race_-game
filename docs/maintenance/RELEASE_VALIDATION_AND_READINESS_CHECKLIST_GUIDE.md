@@ -47,3 +47,7 @@ Identify the Python interpreter and GUI/display dependencies required by the pro
 ## 11. Fresh launch check
 
 Launch the candidate from the documented entry point and confirm whether the application window appears. Capture startup errors and environment details rather than treating a successful import as proof of a successful GUI launch.
+
+## 12. Prompt readiness
+
+Verify that the input prompt appears and communicates the required color response. Record the actual wording and behavior on the target platform.
