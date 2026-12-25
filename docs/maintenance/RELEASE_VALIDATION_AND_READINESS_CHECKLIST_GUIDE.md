@@ -139,3 +139,7 @@ Make the readiness decision against declared criteria. A no-go should identify t
 ## 34. Approval record
 
 Record who reviewed the candidate, what revision they reviewed, the decision date, and any conditions attached to approval. Do not imply a formal approval process exists unless one has actually been followed.
+
+## 35. Post-release observation
+
+After sharing a release, collect reproducible reports and distinguish new release issues from environment-specific setup questions. Record the exact release identifier and avoid changing the original validation record.
