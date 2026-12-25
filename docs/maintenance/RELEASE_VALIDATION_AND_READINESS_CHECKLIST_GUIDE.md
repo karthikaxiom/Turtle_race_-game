@@ -155,3 +155,7 @@ Store validation notes and artifacts in an agreed location with revision identit
 ## 38. Checklist tailoring
 
 Adapt the checks to the actual change and distribution method. Mark irrelevant checks as not applicable with a reason rather than deleting them in a way that makes the review appear more complete.
+
+## 39. Guide maintenance
+
+Revisit this guide when the project adds packaging, automated tests, supported platforms, or a formal release process. Keep every process claim aligned with what maintainers actually do.
