@@ -107,3 +107,7 @@ Check that no credentials, personal data, private local paths, or unnecessary se
 ## 26. Artifact integrity
 
 If distributing an archive or package, verify its contents, filename, checksum where available, and ability to open or launch it. Do not claim a package was tested if only the source repository was reviewed.
+
+## 27. Release notes
+
+Prepare concise notes describing user-visible changes, fixes, setup impact, and known limitations. Include only changes confirmed in the candidate revision and avoid implying a feature is present when it is merely planned.
