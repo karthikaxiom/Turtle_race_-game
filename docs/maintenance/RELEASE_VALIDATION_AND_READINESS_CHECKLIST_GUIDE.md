@@ -59,3 +59,7 @@ Exercise a configured color and observe the race and final comparison. Since mov
 ## 14. Input edge checks
 
 Review mixed-case, unlisted, empty, and dismissed input paths according to the current source. State clearly which paths were tested and which were only inspected.
+
+## 15. Visual setup check
+
+Verify the configured window, six turtle objects, their colors, and initial placement in the target display environment. Record clipping or rendering limitations.
