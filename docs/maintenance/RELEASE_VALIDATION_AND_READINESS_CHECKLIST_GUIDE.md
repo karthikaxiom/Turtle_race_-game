@@ -35,3 +35,7 @@ Inspect the working tree and staging state before creating a release artifact. R
 ## 8. Verify project structure
 
 Confirm that expected source, documentation, and supporting files are present at the candidate revision. Compare against the repository's documented structure without assuming undocumented files are mandatory.
+
+## 9. Check launch instructions
+
+Follow the documented launch procedure from a clean environment. Record the exact command or IDE action, working directory, and any setup step required.
