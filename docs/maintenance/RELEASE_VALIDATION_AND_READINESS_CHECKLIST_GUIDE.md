@@ -151,3 +151,7 @@ Before distribution, identify how a shared artifact or release announcement can 
 ## 37. Evidence retention
 
 Store validation notes and artifacts in an agreed location with revision identity and access controls. Retain only what is needed for traceability and respect applicable privacy or retention requirements.
+
+## 38. Checklist tailoring
+
+Adapt the checks to the actual change and distribution method. Mark irrelevant checks as not applicable with a reason rather than deleting them in a way that makes the review appear more complete.
