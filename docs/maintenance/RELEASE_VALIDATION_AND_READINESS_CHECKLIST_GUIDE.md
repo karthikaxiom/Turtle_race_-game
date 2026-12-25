@@ -103,3 +103,7 @@ List untested platforms, missing automation, display dependencies, random behavi
 ## 25. Security and privacy review
 
 Check that no credentials, personal data, private local paths, or unnecessary session captures are included in release materials. Review screenshots and logs before sharing them.
+
+## 26. Artifact integrity
+
+If distributing an archive or package, verify its contents, filename, checksum where available, and ability to open or launch it. Do not claim a package was tested if only the source repository was reviewed.
