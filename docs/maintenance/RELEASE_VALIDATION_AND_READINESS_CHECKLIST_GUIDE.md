@@ -39,3 +39,7 @@ Confirm that expected source, documentation, and supporting files are present at
 ## 9. Check launch instructions
 
 Follow the documented launch procedure from a clean environment. Record the exact command or IDE action, working directory, and any setup step required.
+
+## 10. Validate prerequisites
+
+Identify the Python interpreter and GUI/display dependencies required by the program. Record versions and availability where practical, and distinguish required dependencies from optional tooling.
