@@ -71,3 +71,7 @@ Observe movement over a complete run and compare it with the source-defined rand
 ## 17. Winner detection check
 
 Confirm that the race stops after the first detected boundary crossing and that the reported color corresponds to the detected turtle. Consider loop ordering when interpreting close finishes.
+
+## 18. Result communication check
+
+Verify the win or loss message in the launching console and confirm that the intended audience can access that output. A graphical race completing does not by itself verify result visibility.
