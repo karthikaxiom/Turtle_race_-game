@@ -111,3 +111,7 @@ If distributing an archive or package, verify its contents, filename, checksum w
 ## 27. Release notes
 
 Prepare concise notes describing user-visible changes, fixes, setup impact, and known limitations. Include only changes confirmed in the candidate revision and avoid implying a feature is present when it is merely planned.
+
+## 28. Version and naming
+
+Use a release identifier that is consistent across notes and artifacts. If the project has no formal versioning convention, state the chosen label and avoid inventing compatibility guarantees.
