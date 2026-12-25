@@ -91,3 +91,7 @@ Select relevant scenarios from the test scenario guide based on changed behavior
 ## 22. Documentation accuracy
 
 Review README and linked guides against the release candidate source. Remove stale commands, unsupported feature claims, ambiguous setup requirements, and statements that confuse proposed behavior with implemented behavior.
+
+## 23. Link and navigation check
+
+Open the links needed by a new user or maintainer. Verify that paths resolve at the candidate revision and that the documentation index points to the intended canonical page.
