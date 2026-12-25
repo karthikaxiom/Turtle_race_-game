@@ -19,3 +19,7 @@ Record the repository, branch, exact commit, and intended release label. Do not 
 ## 4. Confirm release scope
 
 List the changes intended for the release and explicitly exclude unrelated work. Verify that the delivered files match the approved scope and that no accidental local artifacts are included.
+
+## 5. Review change history
+
+Inspect the commits and changed files since the previous candidate. Look for unexplained modifications, duplicated documentation, unexpected generated files, and changes outside the declared scope.
