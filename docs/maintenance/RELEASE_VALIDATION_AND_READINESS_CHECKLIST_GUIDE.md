@@ -123,3 +123,7 @@ Check that a first-time user can identify prerequisites, launch the program, und
 ## 30. Maintainer handoff
 
 Provide the candidate revision, validation summary, evidence locations, outstanding issues, and next owner. Ensure the receiving maintainer can distinguish completed checks from pending work.
+
+## 31. Issue disposition
+
+Classify each finding as blocking, accepted limitation, deferred improvement, or resolved. Include rationale and owner where applicable; do not hide unresolved findings in a general notes paragraph.
