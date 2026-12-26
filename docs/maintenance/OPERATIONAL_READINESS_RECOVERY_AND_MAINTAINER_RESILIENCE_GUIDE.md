@@ -104,3 +104,8 @@ Console messages, graphical state, and click-to-close behavior are separate obse
 ## 17. Decide when not to repair
 
 A missing GUI session, stale checkout, or documentation gap may not require source changes. Record the limitation and recommend the appropriate next step. A clear unverified status is better than an unsupported success claim.
+
+
+## 18. Keep recovery changes isolated
+
+Do not combine a recovery action with unrelated formatting, refactoring, dependency upgrades, or restructuring. Isolation makes outcomes attributable and rollback easier. Record separately discovered issues and decide whether they are directly dependent on the recovery.
