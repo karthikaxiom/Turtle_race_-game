@@ -74,3 +74,8 @@ A working interpreter does not prove that a turtle application can launch. Check
 ## 11. Verify the launch path from the beginning
 
 Start from the documented entry point and observe screen creation, configuration, participant setup, and the input prompt. Record the revision and environment. Capture the first actionable error and do not claim a full race was validated merely because a window appeared.
+
+
+## 12. Verify input handling with explicit cases
+
+Choose representative valid and invalid inputs based on current source behavior. Record the input category and observed response. Check case and whitespace handling only where implemented; do not infer normalization or rejection rules without evidence.
