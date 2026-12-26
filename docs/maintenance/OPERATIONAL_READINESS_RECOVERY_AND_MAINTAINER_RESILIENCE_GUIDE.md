@@ -84,3 +84,8 @@ Choose representative valid and invalid inputs based on current source behavior.
 ## 13. Verify the race lifecycle proportionately
 
 Observe initialization, movement, finish detection, result output, and shutdown as distinct stages. Random movement means one run cannot prove every possible ordering or outcome. Record what happened rather than claiming exhaustive coverage.
+
+
+## 14. Separate deterministic setup from random progression
+
+Identify which values are fixed by configuration and which outcomes depend on randomness. Repeat runs may differ without a code change. Do not call the program deterministic unless randomness is controlled by implementation or test setup.
