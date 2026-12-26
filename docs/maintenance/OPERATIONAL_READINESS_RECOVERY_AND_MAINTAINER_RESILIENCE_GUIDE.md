@@ -194,3 +194,8 @@ Ask whether a missing prerequisite, ambiguous instruction, or unclear ownership 
 ## 35. Keep improvements small and independently reviewable
 
 Give each resilience improvement a clear problem statement, narrow scope, expected benefit, and proportionate verification. Avoid speculative abstractions or process overhead that exceeds the needs of this educational project.
+
+
+## 36. Review readiness before returning to normal work
+
+Confirm the correct branch and revision, understood working-tree state, runtime prerequisites or limitations, and a clear next task. Check that temporary recovery files and credentials were not left in the repository.
