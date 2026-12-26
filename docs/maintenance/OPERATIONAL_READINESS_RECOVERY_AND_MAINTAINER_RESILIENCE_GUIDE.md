@@ -119,3 +119,8 @@ Inspect the complete diff and confirm that only intended paths changed. Check fo
 ## 20. Use commit messages as recovery clues
 
 Describe the change and its scope without overstating verification. Avoid vague messages such as “fix everything” or unsupported claims such as “fully tested.” Commit history should help a future maintainer understand why the action was taken.
+
+
+## 21. Record verification evidence with boundaries
+
+For each check, record revision, environment, steps, expected observation, actual observation, and result. Name the method accurately: static inspection, syntax validation, or manual GUI execution. Include limitations and skipped checks.
