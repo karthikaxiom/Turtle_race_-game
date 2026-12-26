@@ -209,3 +209,8 @@ Review procedures against current repository structure and tooling. Where safe, 
 ## 38. Measure usefulness through observable outcomes
 
 Assess whether a maintainer can identify the revision, preserve local work, locate authoritative source, reproduce a report, and understand unverified areas. Do not invent numerical recovery-time or service-level targets without measured baselines.
+
+
+## 39. Review the guide when the repository changes
+
+Revisit this guide when the entry point, runtime dependencies, directory structure, branch policy, or contributor workflow changes. Check every instruction against current evidence and remove obsolete assumptions.
