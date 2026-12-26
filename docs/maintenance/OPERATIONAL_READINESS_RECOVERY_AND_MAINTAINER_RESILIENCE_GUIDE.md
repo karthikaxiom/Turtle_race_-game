@@ -64,3 +64,8 @@ Identify the last known-good commit and compare it with the current revision. Pr
 ## 9. Reconstruct a local environment cautiously
 
 Use documented prerequisites and inspect actual imports before installing packages. Confirm Python and graphical toolkit availability. Keep environment recreation separate from source edits so dependency troubleshooting does not become an unexplained code change.
+
+
+## 10. Treat graphical availability as a separate prerequisite
+
+A working interpreter does not prove that a turtle application can launch. Check Tk support and a usable desktop/display session. In headless environments, record that GUI execution was not verified; do not substitute syntax validation for an interactive run.
