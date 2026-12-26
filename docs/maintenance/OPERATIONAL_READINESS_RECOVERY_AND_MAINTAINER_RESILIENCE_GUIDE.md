@@ -124,3 +124,8 @@ Describe the change and its scope without overstating verification. Avoid vague 
 ## 21. Record verification evidence with boundaries
 
 For each check, record revision, environment, steps, expected observation, actual observation, and result. Name the method accurately: static inspection, syntax validation, or manual GUI execution. Include limitations and skipped checks.
+
+
+## 22. Preserve negative and inconclusive results
+
+A failed or inconclusive check is useful evidence. Retain its conditions and next diagnostic question. If a later attempt succeeds, explain what changed rather than erasing the earlier result. Do not assign an unproven cause.
