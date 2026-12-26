@@ -59,3 +59,8 @@ Choose the narrowest action that addresses the classified failure. Define its ex
 ## 8. Restore a known revision deliberately
 
 Identify the last known-good commit and compare it with the current revision. Prefer an auditable revert over rewriting shared history. Do not force-push or reset a shared branch without explicit authorization and a recovery plan.
+
+
+## 9. Reconstruct a local environment cautiously
+
+Use documented prerequisites and inspect actual imports before installing packages. Confirm Python and graphical toolkit availability. Keep environment recreation separate from source edits so dependency troubleshooting does not become an unexplained code change.
