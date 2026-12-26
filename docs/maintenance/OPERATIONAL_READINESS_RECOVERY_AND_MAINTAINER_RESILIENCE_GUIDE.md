@@ -184,3 +184,8 @@ Compare the current state with the baseline after every material action. Check f
 ## 33. Define completion criteria before closing
 
 Close a recovery task only when its objective is met, the resulting revision is known, relevant checks are performed or explicitly waived, and limitations are documented. Otherwise mark it blocked or handed off with a concrete next step.
+
+
+## 34. Review whether the incident reveals a documentation gap
+
+Ask whether a missing prerequisite, ambiguous instruction, or unclear ownership prolonged the interruption. Update canonical documentation only when the improvement is general and source-supported. Keep incident-specific details in the appropriate record.
