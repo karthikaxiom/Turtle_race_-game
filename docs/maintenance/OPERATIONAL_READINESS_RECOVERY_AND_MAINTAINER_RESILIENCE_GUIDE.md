@@ -134,3 +134,8 @@ A failed or inconclusive check is useful evidence. Retain its conditions and nex
 ## 23. Maintain a recovery decision log
 
 For significant interruptions, record the issue, initial evidence, options, selected action, rationale, verification, and remaining risk. Keep it factual and concise so another maintainer can understand why the action was proportionate.
+
+
+## 24. Define a safe stopping point
+
+Stop before destructive actions, permission-sensitive work, loss of uncommitted changes, or steps that depend on unverified assumptions. Preserve the state and hand over the unresolved question. Escalation is safer than uncontrolled experimentation.
