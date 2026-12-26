@@ -109,3 +109,8 @@ A missing GUI session, stale checkout, or documentation gap may not require sour
 ## 18. Keep recovery changes isolated
 
 Do not combine a recovery action with unrelated formatting, refactoring, dependency upgrades, or restructuring. Isolation makes outcomes attributable and rollback easier. Record separately discovered issues and decide whether they are directly dependent on the recovery.
+
+
+## 19. Review the diff before committing
+
+Inspect the complete diff and confirm that only intended paths changed. Check for generated artifacts, local files, and secrets. For documentation, review headings, links, formatting, and source consistency. Pause when any changed line cannot be explained.
