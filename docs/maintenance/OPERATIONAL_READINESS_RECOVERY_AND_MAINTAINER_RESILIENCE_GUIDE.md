@@ -159,3 +159,8 @@ Review logs and screenshots for usernames, local paths, email addresses, machine
 ## 28. Avoid unsupported infrastructure assumptions
 
 Do not assume backups, CI, deployment automation, telemetry, alerting, or on-call processes exist. Confirm configuration before referencing a facility. Where none is verified, describe a manual repository-native approach and its limitations.
+
+
+## 29. Check documentation navigation after recovery
+
+Add a new canonical guide to the documentation index once, in the appropriate subject area. Confirm that its destination exists on the target branch and that link text accurately describes its purpose. Avoid duplicate entries.
