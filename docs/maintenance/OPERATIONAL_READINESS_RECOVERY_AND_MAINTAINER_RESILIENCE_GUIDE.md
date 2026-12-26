@@ -204,3 +204,8 @@ Confirm the correct branch and revision, understood working-tree state, runtime 
 ## 37. Periodically rehearse the written recovery path
 
 Review procedures against current repository structure and tooling. Where safe, rehearse non-destructive steps in a disposable checkout. Do not conduct destructive drills against the working repository or real user data.
+
+
+## 38. Measure usefulness through observable outcomes
+
+Assess whether a maintainer can identify the revision, preserve local work, locate authoritative source, reproduce a report, and understand unverified areas. Do not invent numerical recovery-time or service-level targets without measured baselines.
