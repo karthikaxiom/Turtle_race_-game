@@ -114,3 +114,8 @@ Do not combine a recovery action with unrelated formatting, refactoring, depende
 ## 19. Review the diff before committing
 
 Inspect the complete diff and confirm that only intended paths changed. Check for generated artifacts, local files, and secrets. For documentation, review headings, links, formatting, and source consistency. Pause when any changed line cannot be explained.
+
+
+## 20. Use commit messages as recovery clues
+
+Describe the change and its scope without overstating verification. Avoid vague messages such as “fix everything” or unsupported claims such as “fully tested.” Commit history should help a future maintainer understand why the action was taken.
