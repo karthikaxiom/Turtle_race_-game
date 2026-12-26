@@ -149,3 +149,8 @@ Include repository and revision, current status, issue classification, actions a
 ## 26. Transfer context without transferring secrets
 
 Share only the information needed to continue. Use approved secret-management channels for credentials; never place tokens, passwords, private keys, or recovery codes in commits, issues, screenshots, or ordinary documentation. If exposure is suspected, revoke and rotate the credential through its provider.
+
+
+## 27. Protect contributor privacy in diagnostics
+
+Review logs and screenshots for usernames, local paths, email addresses, machine identifiers, and unrelated application content. Redact details that are unnecessary to explain the issue while preserving enough technical context to reproduce it.
