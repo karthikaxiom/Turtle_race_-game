@@ -29,3 +29,8 @@ A useful baseline is concise and reproducible: repository URL, branch, commit SH
 ## 2. Distinguish repository recovery from runtime recovery
 
 A repository can be recovered while the graphical application remains unable to run. Git history and documentation may be available even when Python, Tk support, or a desktop session is missing. Diagnose these layers separately and report each result independently.
+
+
+## 3. Classify the interruption before acting
+
+Classify the event as a local-environment interruption, accidental file change, uncertain commit, unavailable dependency, graphical-session failure, incomplete handoff, or suspected regression. If the cause is unknown, record it as unknown rather than selecting a convenient explanation.
