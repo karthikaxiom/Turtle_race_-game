@@ -139,3 +139,8 @@ For significant interruptions, record the issue, initial evidence, options, sele
 ## 24. Define a safe stopping point
 
 Stop before destructive actions, permission-sensitive work, loss of uncommitted changes, or steps that depend on unverified assumptions. Preserve the state and hand over the unresolved question. Escalation is safer than uncontrolled experimentation.
+
+
+## 25. Prepare a useful maintainer handoff
+
+Include repository and revision, current status, issue classification, actions attempted, evidence locations, known limitations, and one clear next step. Identify uncommitted work and its owner so the next maintainer need not guess.
