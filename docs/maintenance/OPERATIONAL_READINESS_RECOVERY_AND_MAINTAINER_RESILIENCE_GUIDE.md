@@ -129,3 +129,8 @@ For each check, record revision, environment, steps, expected observation, actua
 ## 22. Preserve negative and inconclusive results
 
 A failed or inconclusive check is useful evidence. Retain its conditions and next diagnostic question. If a later attempt succeeds, explain what changed rather than erasing the earlier result. Do not assign an unproven cause.
+
+
+## 23. Maintain a recovery decision log
+
+For significant interruptions, record the issue, initial evidence, options, selected action, rationale, verification, and remaining risk. Keep it factual and concise so another maintainer can understand why the action was proportionate.
