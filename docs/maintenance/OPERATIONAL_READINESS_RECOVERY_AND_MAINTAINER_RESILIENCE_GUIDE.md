@@ -24,3 +24,8 @@ Use the relevant section as a checklist, record the revision and environment inv
 Before diagnosing a problem or handing work to another person, identify the repository, branch, current revision, working-tree state, and intended task. Confirm that the checkout is the Turtle Race repository rather than another project with a similar local directory name. Record the commit identifier and inspect the changed-file list before editing. If the repository state is already modified, determine whether those changes belong to the current task; do not overwrite or discard them merely to obtain a clean baseline.
 
 A useful baseline is concise and reproducible: repository URL, branch, commit SHA, working-tree status, relevant file paths, and the date of observation. Keep environment details proportionate. Python version and graphical-session availability may matter for runtime work, while unrelated machine identifiers do not. The baseline is a point-in-time record, not a guarantee that the environment will remain unchanged.
+
+
+## 2. Distinguish repository recovery from runtime recovery
+
+A repository can be recovered while the graphical application remains unable to run. Git history and documentation may be available even when Python, Tk support, or a desktop session is missing. Diagnose these layers separately and report each result independently.
