@@ -144,3 +144,8 @@ Stop before destructive actions, permission-sensitive work, loss of uncommitted 
 ## 25. Prepare a useful maintainer handoff
 
 Include repository and revision, current status, issue classification, actions attempted, evidence locations, known limitations, and one clear next step. Identify uncommitted work and its owner so the next maintainer need not guess.
+
+
+## 26. Transfer context without transferring secrets
+
+Share only the information needed to continue. Use approved secret-management channels for credentials; never place tokens, passwords, private keys, or recovery codes in commits, issues, screenshots, or ordinary documentation. If exposure is suspected, revoke and rotate the credential through its provider.
