@@ -49,3 +49,8 @@ Inspect the current default branch and relevant tracked source before relying on
 ## 6. Check working-tree safety
 
 Identify the owner and purpose of every local modification before switching branches, resetting, cleaning, or restoring files. Preserve user work through an agreed commit or patch. Never run destructive cleanup as a generic troubleshooting step.
+
+
+## 7. Select the smallest reversible recovery action
+
+Choose the narrowest action that addresses the classified failure. Define its expected effect and success check before acting. If it fails, retain the evidence and reassess rather than repeating it with broader permissions.
