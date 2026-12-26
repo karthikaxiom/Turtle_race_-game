@@ -154,3 +154,8 @@ Share only the information needed to continue. Use approved secret-management ch
 ## 27. Protect contributor privacy in diagnostics
 
 Review logs and screenshots for usernames, local paths, email addresses, machine identifiers, and unrelated application content. Redact details that are unnecessary to explain the issue while preserving enough technical context to reproduce it.
+
+
+## 28. Avoid unsupported infrastructure assumptions
+
+Do not assume backups, CI, deployment automation, telemetry, alerting, or on-call processes exist. Confirm configuration before referencing a facility. Where none is verified, describe a manual repository-native approach and its limitations.
