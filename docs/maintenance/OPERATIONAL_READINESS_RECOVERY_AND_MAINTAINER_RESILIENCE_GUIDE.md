@@ -89,3 +89,8 @@ Observe initialization, movement, finish detection, result output, and shutdown 
 ## 14. Separate deterministic setup from random progression
 
 Identify which values are fixed by configuration and which outcomes depend on randomness. Repeat runs may differ without a code change. Do not call the program deterministic unless randomness is controlled by implementation or test setup.
+
+
+## 15. Confirm finish and termination behavior
+
+Inspect the exact threshold comparison and where it is evaluated. Account for strict versus inclusive comparisons and whether other participants in the current pass are processed. Avoid simplifying nuanced loop behavior into unsupported claims.
