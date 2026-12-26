@@ -164,3 +164,8 @@ Do not assume backups, CI, deployment automation, telemetry, alerting, or on-cal
 ## 29. Check documentation navigation after recovery
 
 Add a new canonical guide to the documentation index once, in the appropriate subject area. Confirm that its destination exists on the target branch and that link text accurately describes its purpose. Avoid duplicate entries.
+
+
+## 30. Keep historical records distinct from current instructions
+
+Historical notes describe a past event; current operational instructions describe what maintainers should do now. Label dated records clearly and update canonical pages when procedures change. Do not rewrite history to imply that an earlier event followed a later process.
