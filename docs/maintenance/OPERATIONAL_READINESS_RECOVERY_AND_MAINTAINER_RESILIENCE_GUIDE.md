@@ -44,3 +44,8 @@ Capture the current revision, status, relevant error text, and changed-file list
 ## 5. Confirm the source of truth
 
 Inspect the current default branch and relevant tracked source before relying on an old checkout or copied snippet. `main.py` remains authoritative for runtime behavior; documentation is explanatory and may become stale. Compare revisions before interpreting differences.
+
+
+## 6. Check working-tree safety
+
+Identify the owner and purpose of every local modification before switching branches, resetting, cleaning, or restoring files. Preserve user work through an agreed commit or patch. Never run destructive cleanup as a generic troubleshooting step.
