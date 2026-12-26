@@ -54,3 +54,8 @@ Identify the owner and purpose of every local modification before switching bran
 ## 7. Select the smallest reversible recovery action
 
 Choose the narrowest action that addresses the classified failure. Define its expected effect and success check before acting. If it fails, retain the evidence and reassess rather than repeating it with broader permissions.
+
+
+## 8. Restore a known revision deliberately
+
+Identify the last known-good commit and compare it with the current revision. Prefer an auditable revert over rewriting shared history. Do not force-push or reset a shared branch without explicit authorization and a recovery plan.
