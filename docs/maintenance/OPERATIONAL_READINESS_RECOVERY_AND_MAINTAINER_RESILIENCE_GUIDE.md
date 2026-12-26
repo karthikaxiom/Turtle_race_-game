@@ -179,3 +179,8 @@ List completed recovery stages separately from remaining work. Repository synchr
 ## 32. Reassess risk after each recovery action
 
 Compare the current state with the baseline after every material action. Check for unexpected files, configuration changes, or behavior differences. If the result differs from expectation, stop and revise the hypothesis before proceeding.
+
+
+## 33. Define completion criteria before closing
+
+Close a recovery task only when its objective is met, the resulting revision is known, relevant checks are performed or explicitly waived, and limitations are documented. Otherwise mark it blocked or handed off with a concrete next step.
