@@ -189,3 +189,8 @@ Close a recovery task only when its objective is met, the resulting revision is 
 ## 34. Review whether the incident reveals a documentation gap
 
 Ask whether a missing prerequisite, ambiguous instruction, or unclear ownership prolonged the interruption. Update canonical documentation only when the improvement is general and source-supported. Keep incident-specific details in the appropriate record.
+
+
+## 35. Keep improvements small and independently reviewable
+
+Give each resilience improvement a clear problem statement, narrow scope, expected benefit, and proportionate verification. Avoid speculative abstractions or process overhead that exceeds the needs of this educational project.
