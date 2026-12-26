@@ -94,3 +94,8 @@ Identify which values are fixed by configuration and which outcomes depend on ra
 ## 15. Confirm finish and termination behavior
 
 Inspect the exact threshold comparison and where it is evaluated. Account for strict versus inclusive comparisons and whether other participants in the current pass are processed. Avoid simplifying nuanced loop behavior into unsupported claims.
+
+
+## 16. Confirm output and shutdown separately
+
+Console messages, graphical state, and click-to-close behavior are separate observable surfaces. Check each in scope and record skipped checks. A correct result message does not establish correct shutdown behavior.
