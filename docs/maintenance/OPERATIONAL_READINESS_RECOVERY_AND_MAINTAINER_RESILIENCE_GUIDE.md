@@ -99,3 +99,8 @@ Inspect the exact threshold comparison and where it is evaluated. Account for st
 ## 16. Confirm output and shutdown separately
 
 Console messages, graphical state, and click-to-close behavior are separate observable surfaces. Check each in scope and record skipped checks. A correct result message does not establish correct shutdown behavior.
+
+
+## 17. Decide when not to repair
+
+A missing GUI session, stale checkout, or documentation gap may not require source changes. Record the limitation and recommend the appropriate next step. A clear unverified status is better than an unsupported success claim.
