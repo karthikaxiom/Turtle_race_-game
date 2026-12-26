@@ -1,0 +1,26 @@
+# Operational Readiness, Recovery, and Maintainer Resilience Guide
+
+## Purpose
+
+This guide defines a practical, evidence-led approach to keeping the Turtle Race repository understandable, recoverable, and maintainable when routine work is interrupted, a local environment is unavailable, a change is uncertain, or responsibility passes to another maintainer. It complements the source-focused behavior pages and the dated maintenance guides; it does not replace the current implementation as the authority for runtime behavior.
+
+The guide is intentionally conservative. It distinguishes repository recovery from application recovery, documented expectations from verified observations, and a completed action from an assumption that the action succeeded. It does not claim that automated backups, deployment pipelines, monitoring, or test infrastructure exist unless those facilities are independently confirmed.
+
+## How to use this guide
+
+Use the relevant section as a checklist, record the revision and environment involved, and adapt the depth of review to the impact of the situation. For an ordinary documentation edit, a short source and link review may be sufficient. For a change that affects startup, input, movement, result handling, or shutdown, inspect the relevant source path and perform proportionate runtime verification where the required graphical environment is available.
+
+## Operating principles
+
+- Preserve a known-good revision before attempting recovery.
+- Prefer reversible, narrowly scoped actions over broad cleanup.
+- Record what was observed, what was changed, and what remains unknown.
+- Keep credentials, personal data, and private machine details out of repository evidence.
+- Do not describe a manual check as an automated test.
+- Do not infer successful runtime behavior from a successful commit or a clean diff.
+
+## 1. Establish the operating baseline
+
+Before diagnosing a problem or handing work to another person, identify the repository, branch, current revision, working-tree state, and intended task. Confirm that the checkout is the Turtle Race repository rather than another project with a similar local directory name. Record the commit identifier and inspect the changed-file list before editing. If the repository state is already modified, determine whether those changes belong to the current task; do not overwrite or discard them merely to obtain a clean baseline.
+
+A useful baseline is concise and reproducible: repository URL, branch, commit SHA, working-tree status, relevant file paths, and the date of observation. Keep environment details proportionate. Python version and graphical-session availability may matter for runtime work, while unrelated machine identifiers do not. The baseline is a point-in-time record, not a guarantee that the environment will remain unchanged.
