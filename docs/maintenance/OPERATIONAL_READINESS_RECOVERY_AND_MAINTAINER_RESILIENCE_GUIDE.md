@@ -39,3 +39,8 @@ Classify the event as a local-environment interruption, accidental file change, 
 ## 4. Preserve evidence before repair
 
 Capture the current revision, status, relevant error text, and changed-file list before editing. Preserve only what is needed, redact tokens and personal details, and note when evidence is incomplete. A repair should not destroy the only useful diagnostic evidence.
+
+
+## 5. Confirm the source of truth
+
+Inspect the current default branch and relevant tracked source before relying on an old checkout or copied snippet. `main.py` remains authoritative for runtime behavior; documentation is explanatory and may become stale. Compare revisions before interpreting differences.
