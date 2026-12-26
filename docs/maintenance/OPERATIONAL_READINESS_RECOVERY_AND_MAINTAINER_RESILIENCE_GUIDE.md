@@ -79,3 +79,8 @@ Start from the documented entry point and observe screen creation, configuration
 ## 12. Verify input handling with explicit cases
 
 Choose representative valid and invalid inputs based on current source behavior. Record the input category and observed response. Check case and whitespace handling only where implemented; do not infer normalization or rejection rules without evidence.
+
+
+## 13. Verify the race lifecycle proportionately
+
+Observe initialization, movement, finish detection, result output, and shutdown as distinct stages. Random movement means one run cannot prove every possible ordering or outcome. Record what happened rather than claiming exhaustive coverage.
