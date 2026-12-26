@@ -199,3 +199,8 @@ Give each resilience improvement a clear problem statement, narrow scope, expect
 ## 36. Review readiness before returning to normal work
 
 Confirm the correct branch and revision, understood working-tree state, runtime prerequisites or limitations, and a clear next task. Check that temporary recovery files and credentials were not left in the repository.
+
+
+## 37. Periodically rehearse the written recovery path
+
+Review procedures against current repository structure and tooling. Where safe, rehearse non-destructive steps in a disposable checkout. Do not conduct destructive drills against the working repository or real user data.
