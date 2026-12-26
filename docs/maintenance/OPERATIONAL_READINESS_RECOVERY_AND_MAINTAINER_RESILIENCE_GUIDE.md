@@ -69,3 +69,8 @@ Use documented prerequisites and inspect actual imports before installing packag
 ## 10. Treat graphical availability as a separate prerequisite
 
 A working interpreter does not prove that a turtle application can launch. Check Tk support and a usable desktop/display session. In headless environments, record that GUI execution was not verified; do not substitute syntax validation for an interactive run.
+
+
+## 11. Verify the launch path from the beginning
+
+Start from the documented entry point and observe screen creation, configuration, participant setup, and the input prompt. Record the revision and environment. Capture the first actionable error and do not claim a full race was validated merely because a window appeared.
