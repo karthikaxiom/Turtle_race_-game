@@ -169,3 +169,8 @@ Add a new canonical guide to the documentation index once, in the appropriate su
 ## 30. Keep historical records distinct from current instructions
 
 Historical notes describe a past event; current operational instructions describe what maintainers should do now. Label dated records clearly and update canonical pages when procedures change. Do not rewrite history to imply that an earlier event followed a later process.
+
+
+## 31. Handle partial completion honestly
+
+List completed recovery stages separately from remaining work. Repository synchronization may be complete while GUI execution is blocked. Avoid a single success status that hides significant unverified stages.
