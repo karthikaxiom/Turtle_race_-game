@@ -34,3 +34,8 @@ A repository can be recovered while the graphical application remains unable to 
 ## 3. Classify the interruption before acting
 
 Classify the event as a local-environment interruption, accidental file change, uncertain commit, unavailable dependency, graphical-session failure, incomplete handoff, or suspected regression. If the cause is unknown, record it as unknown rather than selecting a convenient explanation.
+
+
+## 4. Preserve evidence before repair
+
+Capture the current revision, status, relevant error text, and changed-file list before editing. Preserve only what is needed, redact tokens and personal details, and note when evidence is incomplete. A repair should not destroy the only useful diagnostic evidence.
