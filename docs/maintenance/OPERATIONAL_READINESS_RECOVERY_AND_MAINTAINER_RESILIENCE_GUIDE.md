@@ -214,3 +214,8 @@ Assess whether a maintainer can identify the revision, preserve local work, loca
 ## 39. Review the guide when the repository changes
 
 Revisit this guide when the entry point, runtime dependencies, directory structure, branch policy, or contributor workflow changes. Check every instruction against current evidence and remove obsolete assumptions.
+
+
+## 40. Final operational checklist
+
+Identify repository and revision; preserve local work; classify the interruption; consult current source; choose a reversible action; verify relevant runtime stages where possible; inspect the diff; record evidence and limits; update canonical documentation only when justified; and provide a clear handoff.
