@@ -219,3 +219,8 @@ Revisit this guide when the entry point, runtime dependencies, directory structu
 ## 40. Final operational checklist
 
 Identify repository and revision; preserve local work; classify the interruption; consult current source; choose a reversible action; verify relevant runtime stages where possible; inspect the diff; record evidence and limits; update canonical documentation only when justified; and provide a clear handoff.
+
+
+## 41. Maintainer resilience and continuity
+
+Resilience comes from understandable source, small changes, useful documentation, preserved evidence, and honest communication. Make ownership visible and leave the repository inspectable. When uncertainty remains, preserve it in the record so the next decision is evidence-led.
