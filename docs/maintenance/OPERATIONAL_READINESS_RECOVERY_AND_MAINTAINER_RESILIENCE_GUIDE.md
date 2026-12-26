@@ -174,3 +174,8 @@ Historical notes describe a past event; current operational instructions describ
 ## 31. Handle partial completion honestly
 
 List completed recovery stages separately from remaining work. Repository synchronization may be complete while GUI execution is blocked. Avoid a single success status that hides significant unverified stages.
+
+
+## 32. Reassess risk after each recovery action
+
+Compare the current state with the baseline after every material action. Check for unexpected files, configuration changes, or behavior differences. If the result differs from expectation, stop and revise the hypothesis before proceeding.
