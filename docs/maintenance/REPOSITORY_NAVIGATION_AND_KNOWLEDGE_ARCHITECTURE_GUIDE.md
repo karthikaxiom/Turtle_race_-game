@@ -94,3 +94,8 @@ An overview should orient readers and point to focused explanations. A detailed 
 
 Tables work well for compact comparisons with consistent attributes. For long explanations, procedures, or paragraphs, use headings and lists so the content remains readable on narrow screens and accessible to assistive tools.
 
+
+## 18. Design lists for scanning
+
+Use ordered lists when sequence matters and unordered lists when items are peers. Keep each item focused and parallel in structure. Do not use numbering merely for visual decoration when order carries no meaning.
+
