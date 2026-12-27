@@ -98,3 +98,8 @@ A fast-forward moves a branch reference along existing ancestry. A non-fast-forw
 
 When branches diverge, identify the unique commits on each side before merging or rebasing. Review conflicts as decisions about content, not merely markers to remove. Preserve attribution and explain any intentionally omitted change in the resulting history.
 
+
+## 19. Treat cherry-picks as new commit identities
+
+A cherry-picked change normally receives a new commit SHA even when its patch is equivalent to an earlier commit. Track both the source commit and the destination commit when provenance matters. Do not count matching patch content as proof that the original commit itself is present.
+
