@@ -118,3 +118,8 @@ Amending, rebasing, resetting, and force-pushing can change commit identities or
 
 Compare page purpose, headings, and substantive guidance before adding a new guide. Similar filenames or repeated introductory wording can hide overlapping content. Prefer improving a canonical page when the proposed material does not establish a distinct audience or task.
 
+
+## 23. Validate documentation index references
+
+For each index entry, confirm the target path exists on the branch and that the description matches the page's actual purpose. Search for duplicate links and stale paths. An index update should be part of the same reviewable change set as the page it introduces.
+
