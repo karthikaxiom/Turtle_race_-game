@@ -79,3 +79,8 @@ If a page assumes knowledge from another page, identify that prerequisite near t
 
 At the end of a task-oriented page, identify the natural next action or related reference. The next step should follow from the page's purpose rather than being a generic list of unrelated links.
 
+
+## 15. Keep navigation labels consistent
+
+Use the same name for a page across indexes, cross-links, and prose. Consistent labels reduce uncertainty and make repository searches more reliable. Update references when a canonical title changes.
+
