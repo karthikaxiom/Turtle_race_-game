@@ -1,0 +1,16 @@
+# Repository Navigation and Knowledge Architecture Guide
+
+## Purpose
+
+This guide describes how to organize repository documentation so contributors can find authoritative information, understand page relationships, and move from a question to relevant evidence without confusing historical notes with current instructions. It treats navigation as part of maintainability: a technically accurate page is less useful when its purpose, location, or relationship to other material is unclear.
+
+The guide applies to the Turtle Race repository's Markdown documentation. It does not change application behavior, establish an undocumented product requirement, or replace source inspection. Runtime claims must continue to be checked against the current `main.py` implementation.
+
+## Scope and working method
+
+Use these principles when adding a page, revising an index, consolidating overlapping material, or reviewing whether a contributor can locate an answer. Start with the reader's task, identify the canonical destination, and verify navigation against the actual repository tree. Prefer a small, coherent information structure over a large collection of near-duplicate pages.
+
+## 1. Organize around reader tasks
+
+Group documentation according to the questions a reader needs to answer: getting started, understanding behavior, changing the project, verifying a result, or maintaining the documentation. A directory should help a reader predict where information belongs. Avoid organizing solely around the sequence in which pages happened to be written.
+
