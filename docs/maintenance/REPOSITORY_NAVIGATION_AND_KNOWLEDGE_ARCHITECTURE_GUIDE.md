@@ -39,3 +39,8 @@ Identify which page is the maintained source for a topic. Other pages should lin
 
 Make the status of dated notes explicit. Historical records explain what was recorded at a point in time; they should not be mistaken for current instructions unless reviewed and adopted as such.
 
+
+## 7. Build a predictable directory structure
+
+Place pages in directories according to their durable subject and role. Avoid moving files merely to make a directory look symmetrical. A path change should improve findability enough to justify updating references.
+
