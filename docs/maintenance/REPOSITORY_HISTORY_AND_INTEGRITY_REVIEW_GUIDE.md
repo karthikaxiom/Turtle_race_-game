@@ -18,3 +18,8 @@ Confirm the repository URL and working directory before running Git commands. Si
 
 Capture the full commit SHA, branch name, and observation date before interpreting history. Short SHAs are convenient for discussion but should be expanded when resolving ambiguity. A branch name is a movable reference; the commit SHA identifies the snapshot being reviewed.
 
+
+## 3. Read the commit graph before drawing conclusions
+
+Inspect the recent commit graph and identify the parent relationship of the revision under review. A linear-looking log does not prove that no branches were merged earlier. Use graph-aware history when topology matters, and distinguish a commit's parentage from the order in which a hosting interface displays commits.
+
