@@ -149,3 +149,8 @@ Where the repository uses front matter or other metadata conventions, follow the
 
 If a page is time-sensitive or maintained by a particular role, state the review expectation or owner where the repository's conventions support it. Avoid decorative last-reviewed dates that are not actually maintained.
 
+
+## 29. Handle superseded pages explicitly
+
+When a page is replaced, mark its status and link to the successor if the old path must remain for historical reasons. Remove obsolete navigation entries when the old page is no longer a useful destination.
+
