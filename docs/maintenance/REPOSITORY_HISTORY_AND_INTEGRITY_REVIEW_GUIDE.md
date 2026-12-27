@@ -33,3 +33,8 @@ Git records author and committer timestamps, which can differ because commits ma
 
 Record the commit at each branch tip and determine whether one branch is ahead, behind, or diverged from another. A matching file at two branch tips does not imply that the branches share the same history. Compare ancestry and content independently.
 
+
+## 6. Distinguish a missing commit from a missing change
+
+A commit may not appear on the current branch because it exists on another branch, was reverted, or was never pushed. Search by commit identity and inspect reachable references before concluding it was lost. Separately search for the resulting content because a change may have been recreated in a different commit.
+
