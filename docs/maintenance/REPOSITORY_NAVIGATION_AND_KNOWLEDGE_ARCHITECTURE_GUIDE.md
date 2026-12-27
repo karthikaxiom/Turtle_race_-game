@@ -139,3 +139,8 @@ Use meaningful link labels, logical heading order, descriptive filenames, and te
 
 Use words contributors are likely to search for in titles, headings, and introductory text. Include a small number of useful synonyms when terminology varies, but avoid keyword stuffing or repeating the same phrase unnaturally.
 
+
+## 27. Keep page metadata useful
+
+Where the repository uses front matter or other metadata conventions, follow the established format consistently. Do not invent a new metadata scheme for a single page without a clear maintenance benefit.
+
