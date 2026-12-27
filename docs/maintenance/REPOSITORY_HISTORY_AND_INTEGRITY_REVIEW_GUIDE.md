@@ -48,3 +48,8 @@ Review the full SHA, parent list, author, committer, timestamps, and message. Me
 
 List the paths changed by a commit, then inspect the relevant diff and final file content. A path list helps scope review but cannot reveal whether a change is correct, complete, or consistent with related files.
 
+
+## 9. Compare snapshots rather than relying on memory
+
+When a file's state is disputed, compare its content at the relevant revisions. This establishes what changed between snapshots and avoids relying on an old local copy, an editor buffer, or recollection of a prior version.
+
