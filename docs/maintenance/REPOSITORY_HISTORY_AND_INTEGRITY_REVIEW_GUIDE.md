@@ -93,3 +93,8 @@ After pushing, compare the remote branch tip with the expected commit and confir
 
 A fast-forward moves a branch reference along existing ancestry. A non-fast-forward update requires reconciliation and may involve a merge or rebase. Understand the history effect before selecting a resolution; do not force an update merely to clear a push rejection.
 
+
+## 18. Reconcile divergent work without losing provenance
+
+When branches diverge, identify the unique commits on each side before merging or rebasing. Review conflicts as decisions about content, not merely markers to remove. Preserve attribution and explain any intentionally omitted change in the resulting history.
+
