@@ -58,3 +58,8 @@ When a file's state is disputed, compare its content at the relevant revisions. 
 
 Git may detect a rename by comparing content similarity, and that presentation can vary with the comparison settings. Verify the old and new paths and inspect the actual content. Do not assume that a displayed rename means the file was moved without edits.
 
+
+## 11. Identify additions, deletions, and replacements
+
+Review whether a change adds a new path, removes an existing path, or replaces content in place. For documentation, confirm that a removed page has an intentional successor and that navigation does not retain broken references.
+
