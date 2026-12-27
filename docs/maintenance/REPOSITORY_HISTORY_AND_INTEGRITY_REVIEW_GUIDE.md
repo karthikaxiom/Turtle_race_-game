@@ -73,3 +73,8 @@ Inspect the directory tree at the exact commit being reviewed. The current defau
 
 Git stores file content as objects. Matching blob identifiers can establish identical stored content across paths or revisions, while different identifiers indicate different content. Blob identity does not establish that the content is correct or appropriate.
 
+
+## 14. Distinguish tracked files from local untracked files
+
+A file visible in a working directory may not be part of the commit. Check tracked, modified, staged, and untracked states separately. Do not describe an untracked local artifact as repository content until it has been committed and pushed.
+
