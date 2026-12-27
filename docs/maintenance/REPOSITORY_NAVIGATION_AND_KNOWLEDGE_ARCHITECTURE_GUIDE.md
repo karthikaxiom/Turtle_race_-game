@@ -44,3 +44,8 @@ Make the status of dated notes explicit. Historical records explain what was rec
 
 Place pages in directories according to their durable subject and role. Avoid moving files merely to make a directory look symmetrical. A path change should improve findability enough to justify updating references.
 
+
+## 8. Keep the top-level entry point selective
+
+The main documentation index should guide readers to key starting points and important subject collections. Do not turn it into an exhaustive dump of every paragraph or every dated maintenance artifact.
+
