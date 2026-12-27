@@ -138,3 +138,8 @@ Compare the commit message with the actual changed paths and diff. A narrow mess
 
 After a sequence of commits, inspect the final tree and relevant file contents at the branch tip. Confirm that the promised page, index entry, or correction is present and that no intermediate assumption was mistaken for the final state.
 
+
+## 27. Keep integrity findings reproducible
+
+Record the exact revision, command or interface used, paths examined, and observed result. Avoid screenshots or summaries that omit the branch and commit identity. Another maintainer should be able to repeat the inspection without relying on private local state.
+
