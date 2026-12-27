@@ -128,3 +128,8 @@ For each index entry, confirm the target path exists on the branch and that the 
 
 When a canonical page changes, identify overview pages, checklists, and related guides that may now conflict. Update only genuine dependents and avoid copying the same instructions into multiple places. Record unresolved inconsistencies rather than silently choosing one version.
 
+
+## 25. Examine commit scope and message alignment
+
+Compare the commit message with the actual changed paths and diff. A narrow message attached to a broad unrelated change is misleading. Correct the message before committing when possible; after publication, clarify through a follow-up commit rather than rewriting shared history.
+
