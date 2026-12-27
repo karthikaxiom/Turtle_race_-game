@@ -88,3 +88,4 @@ When pages overlap, prefer the maintained overview linked above and check `main.
 
 - [Operational readiness, recovery, and maintainer resilience guide](maintenance/OPERATIONAL_READINESS_RECOVERY_AND_MAINTAINER_RESILIENCE_GUIDE.md) — an evidence-led guide to interruption classification, safe recovery, runtime verification, privacy, handoff, and continuity.
 - [Repository history and integrity review guide](maintenance/REPOSITORY_HISTORY_AND_INTEGRITY_REVIEW_GUIDE.md) — a Git-focused method for reviewing commit ancestry, branch divergence, tracked content, provenance, history repair, and bounded integrity conclusions.
+- [Repository navigation and knowledge architecture guide](maintenance/REPOSITORY_NAVIGATION_AND_KNOWLEDGE_ARCHITECTURE_GUIDE.md) — principles for task-oriented organization, canonical page ownership, readable indexes, stable links, accessibility, and documentation lifecycle.
