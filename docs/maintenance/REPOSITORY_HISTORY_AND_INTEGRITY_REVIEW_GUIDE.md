@@ -53,3 +53,8 @@ List the paths changed by a commit, then inspect the relevant diff and final fil
 
 When a file's state is disputed, compare its content at the relevant revisions. This establishes what changed between snapshots and avoids relying on an old local copy, an editor buffer, or recollection of a prior version.
 
+
+## 10. Review renames and moves carefully
+
+Git may detect a rename by comparing content similarity, and that presentation can vary with the comparison settings. Verify the old and new paths and inspect the actual content. Do not assume that a displayed rename means the file was moved without edits.
+
