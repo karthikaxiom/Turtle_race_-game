@@ -69,3 +69,8 @@ Prefer relative links for files within the repository so navigation remains usef
 
 Line numbers change as files are edited. Use them only when a task genuinely requires a precise code location and the reference is expected to be short-lived. Prefer linking to a file and naming the relevant symbol or heading.
 
+
+## 13. Make prerequisite relationships visible
+
+If a page assumes knowledge from another page, identify that prerequisite near the beginning. Keep the dependency focused; do not force readers through a long chain when a short contextual explanation would suffice.
+
