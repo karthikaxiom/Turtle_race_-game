@@ -108,3 +108,8 @@ A cherry-picked change normally receives a new commit SHA even when its patch is
 
 A revert adds a new commit that counteracts an earlier change; it does not erase the original commit. Inspect both the original change and the revert, then assess the net state at the target revision. A later reapplication may alter that net result.
 
+
+## 21. Avoid rewriting shared history casually
+
+Amending, rebasing, resetting, and force-pushing can change commit identities or remove references to previously shared commits. Prefer additive corrections on shared branches. If rewriting is genuinely required, obtain authorization, preserve a recovery reference, and communicate the impact first.
+
