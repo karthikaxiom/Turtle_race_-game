@@ -104,3 +104,8 @@ Use ordered lists when sequence matters and unordered lists when items are peers
 
 Expand an acronym at its first meaningful appearance unless it is universally understood by the intended audience. Keep terminology consistent after introducing it and avoid creating unnecessary project-specific abbreviations.
 
+
+## 20. Keep terminology aligned with the source
+
+Use names and terms that match the implementation where practical. If documentation introduces a more reader-friendly phrase, define its relationship to the source term so readers can map explanation to code.
+
