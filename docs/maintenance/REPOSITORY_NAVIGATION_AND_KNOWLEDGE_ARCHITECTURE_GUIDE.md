@@ -64,3 +64,8 @@ A link should help readers move to a related source, prerequisite, or next step.
 
 Prefer relative links for files within the repository so navigation remains useful across clones and branches. Verify the path and filename exactly, including capitalization, because case-sensitive environments may behave differently from a local machine.
 
+
+## 12. Avoid fragile references to line numbers
+
+Line numbers change as files are edited. Use them only when a task genuinely requires a precise code location and the reference is expected to be short-lived. Prefer linking to a file and naming the relevant symbol or heading.
+
