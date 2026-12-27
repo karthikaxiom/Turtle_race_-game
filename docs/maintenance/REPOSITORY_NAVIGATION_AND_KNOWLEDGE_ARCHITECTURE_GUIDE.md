@@ -74,3 +74,8 @@ Line numbers change as files are edited. Use them only when a task genuinely req
 
 If a page assumes knowledge from another page, identify that prerequisite near the beginning. Keep the dependency focused; do not force readers through a long chain when a short contextual explanation would suffice.
 
+
+## 14. Provide a clear next step
+
+At the end of a task-oriented page, identify the natural next action or related reference. The next step should follow from the page's purpose rather than being a generic list of unrelated links.
+
