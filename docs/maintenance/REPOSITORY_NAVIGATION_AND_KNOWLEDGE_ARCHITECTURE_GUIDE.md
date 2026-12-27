@@ -84,3 +84,8 @@ At the end of a task-oriented page, identify the natural next action or related 
 
 Use the same name for a page across indexes, cross-links, and prose. Consistent labels reduce uncertainty and make repository searches more reliable. Update references when a canonical title changes.
 
+
+## 16. Distinguish overview pages from detailed references
+
+An overview should orient readers and point to focused explanations. A detailed reference should answer a specific question thoroughly. Avoid making the overview a second full copy of all detailed pages.
+
