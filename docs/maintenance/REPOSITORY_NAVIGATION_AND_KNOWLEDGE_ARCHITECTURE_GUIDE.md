@@ -169,3 +169,8 @@ Review links and paths from the repository tree rather than relying only on an e
 
 Do not split every short concept into its own file. A page should be independently useful and have a clear reason to exist. Combine tightly related material when doing so improves continuity and does not create an unwieldy document.
 
+
+## 33. Avoid oversized all-in-one pages
+
+A page that mixes unrelated audiences, tasks, and procedures becomes difficult to scan and maintain. Split it when distinct sections have independent purposes and can be linked coherently without losing essential context.
+
