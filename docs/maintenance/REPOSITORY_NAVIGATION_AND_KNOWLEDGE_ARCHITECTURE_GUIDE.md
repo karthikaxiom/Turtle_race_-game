@@ -19,3 +19,8 @@ Group documentation according to the questions a reader needs to answer: getting
 
 Give each page a clear question or task it serves. A page may contain supporting context, but its title, opening paragraph, and structure should make the primary purpose apparent. If two pages serve the same task, consider consolidation or an explicit distinction.
 
+
+## 3. Choose titles that describe the subject
+
+Use concise, descriptive titles that help readers predict the content before opening a page. Prefer concrete subject words over vague labels such as miscellaneous, notes, or overview when a more precise name is possible.
+
