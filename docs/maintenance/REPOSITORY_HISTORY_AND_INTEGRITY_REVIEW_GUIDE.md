@@ -78,3 +78,8 @@ Git stores file content as objects. Matching blob identifiers can establish iden
 
 A file visible in a working directory may not be part of the commit. Check tracked, modified, staged, and untracked states separately. Do not describe an untracked local artifact as repository content until it has been committed and pushed.
 
+
+## 15. Review staged content before creating a commit
+
+Inspect the staged diff, not only the working-tree diff. Confirm that the index contains exactly the intended paths and that no unrelated or sensitive files have been staged. A commit records the index snapshot.
+
