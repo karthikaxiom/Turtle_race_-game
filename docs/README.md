@@ -87,3 +87,4 @@ When pages overlap, prefer the maintained overview linked above and check `main.
 - [Release validation and readiness checklist guide](maintenance/RELEASE_VALIDATION_AND_READINESS_CHECKLIST_GUIDE.md) — an evidence-led release review covering revision identity, scope, prerequisites, runtime checks, documentation, known limitations, risk acceptance, and handoff.
 
 - [Operational readiness, recovery, and maintainer resilience guide](maintenance/OPERATIONAL_READINESS_RECOVERY_AND_MAINTAINER_RESILIENCE_GUIDE.md) — an evidence-led guide to interruption classification, safe recovery, runtime verification, privacy, handoff, and continuity.
+- [Repository history and integrity review guide](maintenance/REPOSITORY_HISTORY_AND_INTEGRITY_REVIEW_GUIDE.md) — a Git-focused method for reviewing commit ancestry, branch divergence, tracked content, provenance, history repair, and bounded integrity conclusions.
