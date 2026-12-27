@@ -153,3 +153,8 @@ Web interfaces may apply filters, pagination, date grouping, or branch selection
 
 A small documentation edit may need a path, diff, link, and branch-tip check. A history repair or branch reconciliation needs deeper ancestry and provenance review. Apply the checks that answer the actual risk; do not imply that every possible Git object or remote reference was exhaustively audited.
 
+
+## 30. Close the review with a bounded conclusion
+
+State which revision and paths were inspected, what integrity properties were confirmed, and what was not checked. Separate repository-history confidence from runtime correctness. A precise bounded conclusion is more useful than a blanket claim that the repository is fully verified.
+
