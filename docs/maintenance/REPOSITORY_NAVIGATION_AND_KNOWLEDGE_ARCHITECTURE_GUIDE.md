@@ -14,3 +14,8 @@ Use these principles when adding a page, revising an index, consolidating overla
 
 Group documentation according to the questions a reader needs to answer: getting started, understanding behavior, changing the project, verifying a result, or maintaining the documentation. A directory should help a reader predict where information belongs. Avoid organizing solely around the sequence in which pages happened to be written.
 
+
+## 2. Define one primary purpose per page
+
+Give each page a clear question or task it serves. A page may contain supporting context, but its title, opening paragraph, and structure should make the primary purpose apparent. If two pages serve the same task, consider consolidation or an explicit distinction.
+
