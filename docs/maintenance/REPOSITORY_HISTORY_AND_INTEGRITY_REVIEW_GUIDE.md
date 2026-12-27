@@ -1,0 +1,20 @@
+# Repository History and Integrity Review Guide
+
+## Purpose
+
+This guide provides a disciplined method for reviewing the integrity and explainability of a Git repository's history and tracked content. It focuses on repository-level evidence: commit ancestry, tree snapshots, tracked paths, object identity, branch divergence, and the relationship between a change and its recorded commit. It complements source-behavior and documentation-maintenance guides without claiming that a clean history proves correct application behavior.
+
+The Turtle Race implementation remains authoritative for runtime behavior. This guide does not prescribe rewriting shared history, changing branch protection, or introducing automation. Reviewers should use read-only inspection first and choose corrective actions only when the evidence and ownership are clear.
+
+## Scope and intended use
+
+Use this guide when a commit appears missing, a branch differs unexpectedly, a file seems to have changed without an obvious explanation, a documentation index is inconsistent, or a maintainer needs to establish what a particular revision contains. It is also useful before a handoff or when reviewing a sequence of documentation-only changes.
+
+## 1. Begin with repository identity
+
+Confirm the repository URL and working directory before running Git commands. Similar project names and multiple local checkouts can make an otherwise correct command operate on the wrong repository. Record the remote and branch being inspected, and avoid relying on a directory name as proof of repository identity.
+
+## 2. Record the revision under review
+
+Capture the full commit SHA, branch name, and observation date before interpreting history. Short SHAs are convenient for discussion but should be expanded when resolving ambiguity. A branch name is a movable reference; the commit SHA identifies the snapshot being reviewed.
+
