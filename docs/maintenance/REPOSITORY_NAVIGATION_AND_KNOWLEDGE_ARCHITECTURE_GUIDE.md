@@ -34,3 +34,8 @@ Begin with the page's purpose, audience, scope, and any important authority boun
 
 Identify which page is the maintained source for a topic. Other pages should link to it rather than independently restating the same detailed procedure. This reduces conflicting copies when guidance changes.
 
+
+## 6. Separate current guidance from historical records
+
+Make the status of dated notes explicit. Historical records explain what was recorded at a point in time; they should not be mistaken for current instructions unless reviewed and adopted as such.
+
