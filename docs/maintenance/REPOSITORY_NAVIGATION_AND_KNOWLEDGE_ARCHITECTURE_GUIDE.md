@@ -54,3 +54,8 @@ The main documentation index should guide readers to key starting points and imp
 
 Use headings that describe the information in the section. Keep heading levels hierarchical and avoid skipping levels for visual effect. A reader scanning the outline should be able to locate the relevant step or concept.
 
+
+## 10. Use links to explain relationships
+
+A link should help readers move to a related source, prerequisite, or next step. Surround it with enough context to explain why the destination matters. Avoid link text such as click here or this when the destination's subject can be named.
+
