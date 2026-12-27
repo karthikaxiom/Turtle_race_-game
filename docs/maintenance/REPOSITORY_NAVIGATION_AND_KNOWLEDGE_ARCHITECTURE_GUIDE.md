@@ -49,3 +49,8 @@ Place pages in directories according to their durable subject and role. Avoid mo
 
 The main documentation index should guide readers to key starting points and important subject collections. Do not turn it into an exhaustive dump of every paragraph or every dated maintenance artifact.
 
+
+## 9. Use section headings as navigation landmarks
+
+Use headings that describe the information in the section. Keep heading levels hierarchical and avoid skipping levels for visual effect. A reader scanning the outline should be able to locate the relevant step or concept.
+
