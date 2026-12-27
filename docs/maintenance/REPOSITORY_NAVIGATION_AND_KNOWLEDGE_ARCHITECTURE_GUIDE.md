@@ -89,3 +89,8 @@ Use the same name for a page across indexes, cross-links, and prose. Consistent 
 
 An overview should orient readers and point to focused explanations. A detailed reference should answer a specific question thoroughly. Avoid making the overview a second full copy of all detailed pages.
 
+
+## 17. Use tables only when comparison benefits
+
+Tables work well for compact comparisons with consistent attributes. For long explanations, procedures, or paragraphs, use headings and lists so the content remains readable on narrow screens and accessible to assistive tools.
+
