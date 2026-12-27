@@ -154,3 +154,8 @@ If a page is time-sensitive or maintained by a particular role, state the review
 
 When a page is replaced, mark its status and link to the successor if the old path must remain for historical reasons. Remove obsolete navigation entries when the old page is no longer a useful destination.
 
+
+## 30. Review navigation after file moves
+
+After renaming or moving a page, search the repository for references to the old path. Update indexes and cross-links, then verify the new destination exists on the target branch.
+
