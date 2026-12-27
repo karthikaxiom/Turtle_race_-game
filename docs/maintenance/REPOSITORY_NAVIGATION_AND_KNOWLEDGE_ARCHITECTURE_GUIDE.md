@@ -159,3 +159,8 @@ When a page is replaced, mark its status and link to the successor if the old pa
 
 After renaming or moving a page, search the repository for references to the old path. Update indexes and cross-links, then verify the new destination exists on the target branch.
 
+
+## 31. Check navigation from a clean checkout
+
+Review links and paths from the repository tree rather than relying only on an editor preview or local untracked files. A clean checkout helps reveal references that accidentally point to files absent from version control.
+
