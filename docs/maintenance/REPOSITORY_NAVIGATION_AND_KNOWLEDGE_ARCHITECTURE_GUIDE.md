@@ -124,3 +124,8 @@ A checklist should state what completion means and what evidence is expected. Di
 
 Explain what a command is intended to inspect or change before presenting it. Identify the expected working directory and any destructive effect. Avoid commands that depend on unstated local paths or credentials.
 
+
+## 24. Avoid duplicate procedural copies
+
+When a procedure already exists, link to the canonical page and add only the context needed for the current task. If a second copy is unavoidable for a distinct audience, state which copy owns future updates and how synchronization is reviewed.
+
