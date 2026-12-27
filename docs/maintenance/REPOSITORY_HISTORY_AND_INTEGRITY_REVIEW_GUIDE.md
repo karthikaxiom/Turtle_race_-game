@@ -113,3 +113,8 @@ A revert adds a new commit that counteracts an earlier change; it does not erase
 
 Amending, rebasing, resetting, and force-pushing can change commit identities or remove references to previously shared commits. Prefer additive corrections on shared branches. If rewriting is genuinely required, obtain authorization, preserve a recovery reference, and communicate the impact first.
 
+
+## 22. Detect duplicate or near-duplicate documentation
+
+Compare page purpose, headings, and substantive guidance before adding a new guide. Similar filenames or repeated introductory wording can hide overlapping content. Prefer improving a canonical page when the proposed material does not establish a distinct audience or task.
+
