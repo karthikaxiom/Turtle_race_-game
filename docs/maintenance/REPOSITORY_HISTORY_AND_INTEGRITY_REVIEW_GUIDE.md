@@ -23,3 +23,8 @@ Capture the full commit SHA, branch name, and observation date before interpreti
 
 Inspect the recent commit graph and identify the parent relationship of the revision under review. A linear-looking log does not prove that no branches were merged earlier. Use graph-aware history when topology matters, and distinguish a commit's parentage from the order in which a hosting interface displays commits.
 
+
+## 4. Separate author time from commit time
+
+Git records author and committer timestamps, which can differ because commits may be amended, cherry-picked, or recreated. For date-based accounting, state which timestamp is being used and convert it to the intended time zone. Do not infer local calendar dates from UTC timestamps without conversion.
+
