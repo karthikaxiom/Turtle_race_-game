@@ -143,3 +143,8 @@ After a sequence of commits, inspect the final tree and relevant file contents a
 
 Record the exact revision, command or interface used, paths examined, and observed result. Avoid screenshots or summaries that omit the branch and commit identity. Another maintainer should be able to repeat the inspection without relying on private local state.
 
+
+## 28. Interpret hosting-interface counts cautiously
+
+Web interfaces may apply filters, pagination, date grouping, or branch selection. For a count, define the repository, branch, time zone, timestamp field, and date boundary. Retrieve enough pages to cover the period and verify individual commit timestamps before reporting a total.
+
