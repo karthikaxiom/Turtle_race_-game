@@ -38,3 +38,8 @@ Record the commit at each branch tip and determine whether one branch is ahead, 
 
 A commit may not appear on the current branch because it exists on another branch, was reverted, or was never pushed. Search by commit identity and inspect reachable references before concluding it was lost. Separately search for the resulting content because a change may have been recreated in a different commit.
 
+
+## 7. Inspect the complete commit metadata
+
+Review the full SHA, parent list, author, committer, timestamps, and message. Metadata provides context but is not proof that the described work is present. Confirm the actual tree and changed paths before accepting the message as an accurate summary.
+
