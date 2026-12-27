@@ -88,3 +88,8 @@ Inspect the staged diff, not only the working-tree diff. Confirm that the index 
 
 After pushing, compare the remote branch tip with the expected commit and confirm that the commit is reachable from that branch. A successful local commit alone does not establish that the remote repository was updated.
 
+
+## 17. Understand fast-forward and non-fast-forward updates
+
+A fast-forward moves a branch reference along existing ancestry. A non-fast-forward update requires reconciliation and may involve a merge or rebase. Understand the history effect before selecting a resolution; do not force an update merely to clear a push rejection.
+
