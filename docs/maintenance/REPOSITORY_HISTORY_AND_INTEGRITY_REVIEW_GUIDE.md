@@ -148,3 +148,8 @@ Record the exact revision, command or interface used, paths examined, and observ
 
 Web interfaces may apply filters, pagination, date grouping, or branch selection. For a count, define the repository, branch, time zone, timestamp field, and date boundary. Retrieve enough pages to cover the period and verify individual commit timestamps before reporting a total.
 
+
+## 29. Use integrity checks proportionately
+
+A small documentation edit may need a path, diff, link, and branch-tip check. A history repair or branch reconciliation needs deeper ancestry and provenance review. Apply the checks that answer the actual risk; do not imply that every possible Git object or remote reference was exhaustively audited.
+
