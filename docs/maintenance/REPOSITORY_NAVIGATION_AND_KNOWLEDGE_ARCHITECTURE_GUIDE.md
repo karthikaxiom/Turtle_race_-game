@@ -29,3 +29,8 @@ Use concise, descriptive titles that help readers predict the content before ope
 
 Begin with the page's purpose, audience, scope, and any important authority boundary. Readers should know whether the page is a current procedure, conceptual explanation, checklist, or historical record.
 
+
+## 5. Establish canonical ownership
+
+Identify which page is the maintained source for a topic. Other pages should link to it rather than independently restating the same detailed procedure. This reduces conflicting copies when guidance changes.
+
