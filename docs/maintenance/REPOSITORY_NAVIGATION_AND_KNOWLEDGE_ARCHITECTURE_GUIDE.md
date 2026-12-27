@@ -59,3 +59,8 @@ Use headings that describe the information in the section. Keep heading levels h
 
 A link should help readers move to a related source, prerequisite, or next step. Surround it with enough context to explain why the destination matters. Avoid link text such as click here or this when the destination's subject can be named.
 
+
+## 11. Link to stable repository-relative paths
+
+Prefer relative links for files within the repository so navigation remains useful across clones and branches. Verify the path and filename exactly, including capitalization, because case-sensitive environments may behave differently from a local machine.
+
