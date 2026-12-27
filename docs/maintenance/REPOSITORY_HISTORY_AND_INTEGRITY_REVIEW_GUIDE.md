@@ -28,3 +28,8 @@ Inspect the recent commit graph and identify the parent relationship of the revi
 
 Git records author and committer timestamps, which can differ because commits may be amended, cherry-picked, or recreated. For date-based accounting, state which timestamp is being used and convert it to the intended time zone. Do not infer local calendar dates from UTC timestamps without conversion.
 
+
+## 5. Compare branch tips explicitly
+
+Record the commit at each branch tip and determine whether one branch is ahead, behind, or diverged from another. A matching file at two branch tips does not imply that the branches share the same history. Compare ancestry and content independently.
+
