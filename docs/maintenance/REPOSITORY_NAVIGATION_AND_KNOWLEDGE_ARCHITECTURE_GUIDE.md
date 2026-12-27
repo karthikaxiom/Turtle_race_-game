@@ -164,3 +164,8 @@ After renaming or moving a page, search the repository for references to the old
 
 Review links and paths from the repository tree rather than relying only on an editor preview or local untracked files. A clean checkout helps reveal references that accidentally point to files absent from version control.
 
+
+## 32. Avoid over-fragmenting the knowledge base
+
+Do not split every short concept into its own file. A page should be independently useful and have a clear reason to exist. Combine tightly related material when doing so improves continuity and does not create an unwieldy document.
+
