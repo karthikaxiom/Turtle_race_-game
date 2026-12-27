@@ -24,3 +24,8 @@ Give each page a clear question or task it serves. A page may contain supporting
 
 Use concise, descriptive titles that help readers predict the content before opening a page. Prefer concrete subject words over vague labels such as miscellaneous, notes, or overview when a more precise name is possible.
 
+
+## 4. Write a useful opening summary
+
+Begin with the page's purpose, audience, scope, and any important authority boundary. Readers should know whether the page is a current procedure, conceptual explanation, checklist, or historical record.
+
