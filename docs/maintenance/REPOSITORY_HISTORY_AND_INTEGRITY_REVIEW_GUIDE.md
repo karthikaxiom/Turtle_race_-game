@@ -123,3 +123,8 @@ Compare page purpose, headings, and substantive guidance before adding a new gui
 
 For each index entry, confirm the target path exists on the branch and that the description matches the page's actual purpose. Search for duplicate links and stale paths. An index update should be part of the same reviewable change set as the page it introduces.
 
+
+## 24. Check consistency across related documentation
+
+When a canonical page changes, identify overview pages, checklists, and related guides that may now conflict. Update only genuine dependents and avoid copying the same instructions into multiple places. Record unresolved inconsistencies rather than silently choosing one version.
+
