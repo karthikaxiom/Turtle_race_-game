@@ -119,3 +119,8 @@ Place examples near the concept they illustrate and label assumptions. An exampl
 
 A checklist should state what completion means and what evidence is expected. Distinguish required steps from optional suggestions, and do not let a checked box imply that an unperformed runtime check succeeded.
 
+
+## 23. Keep commands close to their explanation
+
+Explain what a command is intended to inspect or change before presenting it. Identify the expected working directory and any destructive effect. Avoid commands that depend on unstated local paths or credentials.
+
