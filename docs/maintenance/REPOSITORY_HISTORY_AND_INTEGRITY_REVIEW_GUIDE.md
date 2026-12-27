@@ -133,3 +133,8 @@ When a canonical page changes, identify overview pages, checklists, and related 
 
 Compare the commit message with the actual changed paths and diff. A narrow message attached to a broad unrelated change is misleading. Correct the message before committing when possible; after publication, clarify through a follow-up commit rather than rewriting shared history.
 
+
+## 26. Verify that the final tree matches the review claim
+
+After a sequence of commits, inspect the final tree and relevant file contents at the branch tip. Confirm that the promised page, index entry, or correction is present and that no intermediate assumption was mistaken for the final state.
+
