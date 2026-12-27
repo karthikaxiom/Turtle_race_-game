@@ -103,3 +103,8 @@ When branches diverge, identify the unique commits on each side before merging o
 
 A cherry-picked change normally receives a new commit SHA even when its patch is equivalent to an earlier commit. Track both the source commit and the destination commit when provenance matters. Do not count matching patch content as proof that the original commit itself is present.
 
+
+## 20. Review reverts as explicit history events
+
+A revert adds a new commit that counteracts an earlier change; it does not erase the original commit. Inspect both the original change and the revert, then assess the net state at the target revision. A later reapplication may alter that net result.
+
