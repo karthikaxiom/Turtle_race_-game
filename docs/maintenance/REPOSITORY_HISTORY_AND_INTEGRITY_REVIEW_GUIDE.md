@@ -83,3 +83,8 @@ A file visible in a working directory may not be part of the commit. Check track
 
 Inspect the staged diff, not only the working-tree diff. Confirm that the index contains exactly the intended paths and that no unrelated or sensitive files have been staged. A commit records the index snapshot.
 
+
+## 16. Confirm the remote received the intended revision
+
+After pushing, compare the remote branch tip with the expected commit and confirm that the commit is reachable from that branch. A successful local commit alone does not establish that the remote repository was updated.
+
