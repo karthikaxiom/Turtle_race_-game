@@ -114,3 +114,8 @@ Use names and terms that match the implementation where practical. If documentat
 
 Place examples near the concept they illustrate and label assumptions. An example should clarify a general rule without implying that an illustrative value or scenario is an exhaustive list of supported behavior.
 
+
+## 22. Label checklists by their completion meaning
+
+A checklist should state what completion means and what evidence is expected. Distinguish required steps from optional suggestions, and do not let a checked box imply that an unperformed runtime check succeeded.
+
