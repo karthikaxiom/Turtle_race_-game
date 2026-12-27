@@ -43,3 +43,8 @@ A commit may not appear on the current branch because it exists on another branc
 
 Review the full SHA, parent list, author, committer, timestamps, and message. Metadata provides context but is not proof that the described work is present. Confirm the actual tree and changed paths before accepting the message as an accurate summary.
 
+
+## 8. Use changed-file lists as an initial map
+
+List the paths changed by a commit, then inspect the relevant diff and final file content. A path list helps scope review but cannot reveal whether a change is correct, complete, or consistent with related files.
+
