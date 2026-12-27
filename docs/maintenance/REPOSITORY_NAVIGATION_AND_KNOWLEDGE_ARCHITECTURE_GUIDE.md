@@ -134,3 +134,8 @@ When a procedure already exists, link to the canonical page and add only the con
 
 Use meaningful link labels, logical heading order, descriptive filenames, and text alternatives when images convey information. Do not rely on color, position, or visual styling alone to communicate status.
 
+
+## 26. Review search terms and synonyms
+
+Use words contributors are likely to search for in titles, headings, and introductory text. Include a small number of useful synonyms when terminology varies, but avoid keyword stuffing or repeating the same phrase unnaturally.
+
