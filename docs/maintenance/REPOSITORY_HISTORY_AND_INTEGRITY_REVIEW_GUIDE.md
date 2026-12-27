@@ -63,3 +63,8 @@ Git may detect a rename by comparing content similarity, and that presentation c
 
 Review whether a change adds a new path, removes an existing path, or replaces content in place. For documentation, confirm that a removed page has an intentional successor and that navigation does not retain broken references.
 
+
+## 12. Check the repository tree at the target revision
+
+Inspect the directory tree at the exact commit being reviewed. The current default branch may contain later additions or deletions. Confirm that every path cited in a historical review existed at the revision under discussion.
+
