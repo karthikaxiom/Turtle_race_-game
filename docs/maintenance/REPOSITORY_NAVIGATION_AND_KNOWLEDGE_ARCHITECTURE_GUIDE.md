@@ -109,3 +109,8 @@ Expand an acronym at its first meaningful appearance unless it is universally un
 
 Use names and terms that match the implementation where practical. If documentation introduces a more reader-friendly phrase, define its relationship to the source term so readers can map explanation to code.
 
+
+## 21. Make examples discoverable and bounded
+
+Place examples near the concept they illustrate and label assumptions. An example should clarify a general rule without implying that an illustrative value or scenario is an exhaustive list of supported behavior.
+
