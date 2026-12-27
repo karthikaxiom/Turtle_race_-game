@@ -129,3 +129,8 @@ Explain what a command is intended to inspect or change before presenting it. Id
 
 When a procedure already exists, link to the canonical page and add only the context needed for the current task. If a second copy is unavoidable for a distinct audience, state which copy owns future updates and how synchronization is reviewed.
 
+
+## 25. Review accessibility of navigation
+
+Use meaningful link labels, logical heading order, descriptive filenames, and text alternatives when images convey information. Do not rely on color, position, or visual styling alone to communicate status.
+
