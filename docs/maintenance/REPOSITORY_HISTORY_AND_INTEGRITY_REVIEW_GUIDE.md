@@ -68,3 +68,8 @@ Review whether a change adds a new path, removes an existing path, or replaces c
 
 Inspect the directory tree at the exact commit being reviewed. The current default branch may contain later additions or deletions. Confirm that every path cited in a historical review existed at the revision under discussion.
 
+
+## 13. Verify blob identity when content identity matters
+
+Git stores file content as objects. Matching blob identifiers can establish identical stored content across paths or revisions, while different identifiers indicate different content. Blob identity does not establish that the content is correct or appropriate.
+
