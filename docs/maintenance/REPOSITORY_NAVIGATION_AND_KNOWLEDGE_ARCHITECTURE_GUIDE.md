@@ -144,3 +144,8 @@ Use words contributors are likely to search for in titles, headings, and introdu
 
 Where the repository uses front matter or other metadata conventions, follow the established format consistently. Do not invent a new metadata scheme for a single page without a clear maintenance benefit.
 
+
+## 28. Make ownership and freshness understandable
+
+If a page is time-sensitive or maintained by a particular role, state the review expectation or owner where the repository's conventions support it. Avoid decorative last-reviewed dates that are not actually maintained.
+
