@@ -99,3 +99,8 @@ Tables work well for compact comparisons with consistent attributes. For long ex
 
 Use ordered lists when sequence matters and unordered lists when items are peers. Keep each item focused and parallel in structure. Do not use numbering merely for visual decoration when order carries no meaning.
 
+
+## 19. Explain acronyms at first use
+
+Expand an acronym at its first meaningful appearance unless it is universally understood by the intended audience. Keep terminology consistent after introducing it and avoid creating unnecessary project-specific abbreviations.
+
