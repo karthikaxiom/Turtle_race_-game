@@ -68,3 +68,7 @@ A setup guide should state prerequisites, working directory, commands, expected 
 ## 15. Evaluate verification coverage by risk
 
 Map important behavior and failure boundaries to checks that can observe them. A short manual checklist may be appropriate for a small graphical program, while automated checks may suit deterministic logic. Avoid claiming comprehensive coverage from a narrow smoke test. State which behaviors were exercised, which were not, and why the chosen evidence is proportionate.
+
+## 16. Preserve expected-versus-observed results
+
+For each meaningful check, record the expected behavior and what actually happened. If a check was skipped, blocked, or not applicable, say so. A passing result without a stated expectation is difficult to interpret, and an observation without revision and environment context may be impossible to reproduce.
