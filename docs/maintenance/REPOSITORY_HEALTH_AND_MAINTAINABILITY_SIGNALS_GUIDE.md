@@ -16,3 +16,7 @@ Commit frequency, file count, line count, and documentation volume describe acti
 ## 2. Separate observable signals from assumptions
 
 A useful health review distinguishes what the repository directly demonstrates from what a reviewer infers. A clean working tree, a passing check, a recent commit, and a readable README are observations with limited scope. They do not independently prove correctness, security, usability, or long-term maintainability. Record the observation first, then state the narrow conclusion it supports. Mark assumptions and unknowns explicitly so a later maintainer does not inherit them as facts.
+
+## 3. Define the review question before collecting signals
+
+Start with a question such as whether a contributor can locate the entry point, whether a change is easy to review, or whether the documented run path is reproducible. Avoid collecting metrics without a decision they can inform. The review question determines which files, history, checks, and user journeys matter. It also prevents a broad repository-health exercise from turning into an unfocused inventory.
