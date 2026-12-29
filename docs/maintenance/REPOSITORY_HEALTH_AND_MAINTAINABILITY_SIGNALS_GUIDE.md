@@ -60,3 +60,7 @@ When the same procedure or fact appears in several places, identify which page o
 ## 13. Check dependency declarations against actual use
 
 Compare declared dependencies and runtime imports with the current source and documented setup. Distinguish standard-library modules from external packages and identify platform-provided requirements such as graphical libraries or desktop services. Do not add a dependency merely because a tool was used during maintenance; record only requirements needed by the project or its supported workflow.
+
+## 14. Review setup instructions for reproducibility
+
+A setup guide should state prerequisites, working directory, commands, expected outcome, and known environmental constraints. Commands should not rely on hidden local paths, personal credentials, or unstated shell state. Where behavior depends on a graphical desktop, say so rather than implying that a headless environment is equivalent.
