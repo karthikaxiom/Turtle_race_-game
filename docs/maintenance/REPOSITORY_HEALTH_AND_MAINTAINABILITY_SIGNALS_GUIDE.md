@@ -48,3 +48,7 @@ Search for pages that are no longer linked, references to renamed files, outdate
 ## 10. Assess change size and reviewability
 
 Review whether a change has one clear purpose, a comprehensible boundary, and a diff that can be inspected without reconstructing unrelated history. Large changes are not inherently wrong, but they need explicit decomposition or a review plan. Documentation-only work should remain documentation-only unless the task authorizes source changes. A reviewer should be able to identify what changed and why from the commit and pull-request context.
+
+## 11. Examine commit message usefulness
+
+Commit subjects should describe the intent of the change rather than merely announce that a file was edited. Consistent prefixes can help scanning when the repository already uses them, but consistency should not become empty ceremony. A useful history lets maintainers identify the reason for a change and locate its supporting discussion or evidence.
