@@ -12,3 +12,7 @@ Use this guide during periodic maintenance, contributor onboarding, or before a 
 
 Commit frequency, file count, line count, and documentation volume describe activity or size; none is a reliable quality score by itself. A healthy repository helps people understand, run, verify, and safely change the project. Prefer evidence about those tasks over vanity measures. A small, well-explained change can improve maintainability more than many cosmetic edits, while a quiet period does not by itself indicate neglect.
 
+
+## 2. Separate observable signals from assumptions
+
+A useful health review distinguishes what the repository directly demonstrates from what a reviewer infers. A clean working tree, a passing check, a recent commit, and a readable README are observations with limited scope. They do not independently prove correctness, security, usability, or long-term maintainability. Record the observation first, then state the narrow conclusion it supports. Mark assumptions and unknowns explicitly so a later maintainer does not inherit them as facts.
