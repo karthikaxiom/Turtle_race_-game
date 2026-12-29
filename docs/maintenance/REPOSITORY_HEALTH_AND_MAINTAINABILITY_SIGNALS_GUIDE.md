@@ -80,3 +80,7 @@ Record known constraints such as platform dependencies, unavailable test environ
 ## 18. Review issue reports for actionable detail
 
 A useful report identifies the affected revision, environment, steps, expected result, actual result, and relevant output while excluding secrets and unnecessary personal information. Vague reports should be clarified before a fix is proposed. Do not infer a root cause from a symptom alone; preserve the distinction between reporter observation and maintainer diagnosis.
+
+## 19. Make risk and priority explicit
+
+Describe the potential consequence, likelihood, affected surface, and uncertainty of a finding. Use a simple priority vocabulary consistently and explain what makes an item urgent. Do not inflate severity to attract attention or assign numerical risk scores without a defined method. A prioritized list should help maintainers decide what to address first, not imply precision unsupported by the evidence.
