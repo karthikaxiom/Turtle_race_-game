@@ -108,3 +108,7 @@ State supported operating systems, interpreter versions, and runtime assumptions
 ## 25. Make maintenance ownership sustainable
 
 A repository should explain how a new maintainer can orient themselves, locate canonical guidance, reproduce key checks, and understand open limitations. Avoid relying on undocumented personal knowledge or a single person's machine. Where ownership is informal, document the handoff information needed for continuity without inventing roles or service commitments.
+
+## 26. Convert findings into bounded follow-up work
+
+Each accepted finding should have a clear next action, an observable completion condition, and a scope small enough to review. Link related work rather than copying long descriptions across trackers and documentation. If a finding is deferred or rejected, record the rationale when that decision will matter to future maintainers.
