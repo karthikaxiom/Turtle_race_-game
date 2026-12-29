@@ -24,3 +24,7 @@ Start with a question such as whether a contributor can locate the entry point, 
 ## 4. Establish a revision-pinned baseline
 
 Record the branch and commit identifier before inspection. Repository state changes over time, so a statement about file presence, links, checks, or history is only reproducible when tied to a revision. If the working tree contains local modifications, record that fact separately and do not describe the checkout as identical to the committed revision.
+
+## 5. Inspect the top-level entry points
+
+Review the README and the first-level directory structure as a new contributor would. Confirm that the project purpose, authoritative source location, prerequisites, and next steps are discoverable. A useful entry point reduces the need to infer project structure from filenames or commit history. Keep the landing page concise and direct readers to focused references.
