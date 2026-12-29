@@ -52,3 +52,7 @@ Review whether a change has one clear purpose, a comprehensible boundary, and a 
 ## 11. Examine commit message usefulness
 
 Commit subjects should describe the intent of the change rather than merely announce that a file was edited. Consistent prefixes can help scanning when the repository already uses them, but consistency should not become empty ceremony. A useful history lets maintainers identify the reason for a change and locate its supporting discussion or evidence.
+
+## 12. Look for duplicated sources of truth
+
+When the same procedure or fact appears in several places, identify which page owns future updates. Replace unnecessary copies with links and keep only audience-specific context in secondary pages. Duplication is especially risky for setup steps, behavioral descriptions, and checklists because a later edit may update only one copy.
