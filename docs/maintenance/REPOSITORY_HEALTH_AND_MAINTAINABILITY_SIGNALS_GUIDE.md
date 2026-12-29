@@ -84,3 +84,7 @@ A useful report identifies the affected revision, environment, steps, expected r
 ## 19. Make risk and priority explicit
 
 Describe the potential consequence, likelihood, affected surface, and uncertainty of a finding. Use a simple priority vocabulary consistently and explain what makes an item urgent. Do not inflate severity to attract attention or assign numerical risk scores without a defined method. A prioritized list should help maintainers decide what to address first, not imply precision unsupported by the evidence.
+
+## 20. Distinguish defects from improvement opportunities
+
+A defect is a demonstrated mismatch with expected behavior or a stated requirement. An improvement opportunity may reduce future effort, clarify intent, or improve discoverability without correcting a current failure. Label these categories separately so maintenance planning does not treat every preference as a correctness issue.
