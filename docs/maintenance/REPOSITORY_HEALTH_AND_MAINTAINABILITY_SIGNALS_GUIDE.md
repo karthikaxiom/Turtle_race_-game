@@ -72,3 +72,7 @@ Map important behavior and failure boundaries to checks that can observe them. A
 ## 16. Preserve expected-versus-observed results
 
 For each meaningful check, record the expected behavior and what actually happened. If a check was skipped, blocked, or not applicable, say so. A passing result without a stated expectation is difficult to interpret, and an observation without revision and environment context may be impossible to reproduce.
+
+## 17. Track limitations without disguising them
+
+Record known constraints such as platform dependencies, unavailable test environments, manual-only checks, or nondeterministic behavior. A limitation is not necessarily a defect, but hiding it creates false confidence. Keep limitations specific, distinguish confirmed facts from suspected causes, and revisit them when project scope or supported environments change.
