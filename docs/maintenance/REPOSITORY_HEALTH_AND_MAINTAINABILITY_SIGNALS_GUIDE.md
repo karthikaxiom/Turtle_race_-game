@@ -100,3 +100,7 @@ Inspect examples, logs, screenshots, and issue templates for credentials, person
 ## 23. Keep generated and temporary files intentional
 
 Determine whether generated files are required for a reproducible build or are incidental outputs. Explain the role of committed generated artifacts and how they are refreshed. Keep transient caches, editor state, and local runtime output out of version control unless a documented workflow requires them.
+
+## 24. Check compatibility claims against evidence
+
+State supported operating systems, interpreter versions, and runtime assumptions only when they have been verified or are explicitly scoped as expectations. A successful run on one machine demonstrates compatibility with that tested environment, not every platform. Record untested combinations as unknown rather than silently extending the support claim.
