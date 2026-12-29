@@ -40,3 +40,7 @@ Each directory should have a recognizable purpose, and files should have a natur
 ## 8. Evaluate navigation paths
 
 Follow links from the README into overview pages and from those pages into focused details. Verify that destinations exist in the target revision and that link text communicates the destination. Check both forward navigation and the reader's route back to a stable overview. A page can be accurate yet difficult to maintain if readers cannot discover it.
+
+## 9. Identify stale or orphaned material
+
+Search for pages that are no longer linked, references to renamed files, outdated instructions, and duplicated explanations that may drift. An unlinked file is not automatically obsolete; it may be intentionally retained as an archive or reference. Determine its purpose before removing it, and document a successor when historical retention is necessary.
