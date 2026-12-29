@@ -28,3 +28,7 @@ Record the branch and commit identifier before inspection. Repository state chan
 ## 5. Inspect the top-level entry points
 
 Review the README and the first-level directory structure as a new contributor would. Confirm that the project purpose, authoritative source location, prerequisites, and next steps are discoverable. A useful entry point reduces the need to infer project structure from filenames or commit history. Keep the landing page concise and direct readers to focused references.
+
+## 6. Check source and documentation alignment
+
+Compare behavioral claims against the current implementation rather than relying on historical explanations. Focus on names, defaults, control-flow boundaries, input handling, output, and shutdown behavior. Record mismatches with the exact claim and source location. A documentation mismatch is a maintenance finding even when the program itself still runs.
