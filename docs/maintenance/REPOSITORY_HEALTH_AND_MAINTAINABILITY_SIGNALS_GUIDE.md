@@ -104,3 +104,7 @@ Determine whether generated files are required for a reproducible build or are i
 ## 24. Check compatibility claims against evidence
 
 State supported operating systems, interpreter versions, and runtime assumptions only when they have been verified or are explicitly scoped as expectations. A successful run on one machine demonstrates compatibility with that tested environment, not every platform. Record untested combinations as unknown rather than silently extending the support claim.
+
+## 25. Make maintenance ownership sustainable
+
+A repository should explain how a new maintainer can orient themselves, locate canonical guidance, reproduce key checks, and understand open limitations. Avoid relying on undocumented personal knowledge or a single person's machine. Where ownership is informal, document the handoff information needed for continuity without inventing roles or service commitments.
