@@ -88,3 +88,7 @@ Describe the potential consequence, likelihood, affected surface, and uncertaint
 ## 20. Distinguish defects from improvement opportunities
 
 A defect is a demonstrated mismatch with expected behavior or a stated requirement. An improvement opportunity may reduce future effort, clarify intent, or improve discoverability without correcting a current failure. Label these categories separately so maintenance planning does not treat every preference as a correctness issue.
+
+## 21. Review accessibility of contributor workflows
+
+Check whether instructions are understandable, headings are hierarchical, links are descriptive, and essential information is not communicated by color or layout alone. For interactive behavior, identify keyboard and assistive-technology considerations when they are within project scope. Do not claim accessibility conformance without an appropriate evaluation and evidence.
