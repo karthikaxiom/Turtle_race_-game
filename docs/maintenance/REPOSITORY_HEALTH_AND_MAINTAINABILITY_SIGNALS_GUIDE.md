@@ -76,3 +76,7 @@ For each meaningful check, record the expected behavior and what actually happen
 ## 17. Track limitations without disguising them
 
 Record known constraints such as platform dependencies, unavailable test environments, manual-only checks, or nondeterministic behavior. A limitation is not necessarily a defect, but hiding it creates false confidence. Keep limitations specific, distinguish confirmed facts from suspected causes, and revisit them when project scope or supported environments change.
+
+## 18. Review issue reports for actionable detail
+
+A useful report identifies the affected revision, environment, steps, expected result, actual result, and relevant output while excluding secrets and unnecessary personal information. Vague reports should be clarified before a fix is proposed. Do not infer a root cause from a symptom alone; preserve the distinction between reporter observation and maintainer diagnosis.
