@@ -112,3 +112,7 @@ A repository should explain how a new maintainer can orient themselves, locate c
 ## 26. Convert findings into bounded follow-up work
 
 Each accepted finding should have a clear next action, an observable completion condition, and a scope small enough to review. Link related work rather than copying long descriptions across trackers and documentation. If a finding is deferred or rejected, record the rationale when that decision will matter to future maintainers.
+
+## 27. Record the review outcome and revisit triggers
+
+Summarize the revision inspected, areas reviewed, evidence gathered, findings, limitations, and decisions. State what was not reviewed. Revisit the assessment after meaningful changes to source structure, dependencies, supported environments, or contributor workflows; do not treat an old review record as a permanent health certificate.
