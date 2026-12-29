@@ -20,3 +20,7 @@ A useful health review distinguishes what the repository directly demonstrates f
 ## 3. Define the review question before collecting signals
 
 Start with a question such as whether a contributor can locate the entry point, whether a change is easy to review, or whether the documented run path is reproducible. Avoid collecting metrics without a decision they can inform. The review question determines which files, history, checks, and user journeys matter. It also prevents a broad repository-health exercise from turning into an unfocused inventory.
+
+## 4. Establish a revision-pinned baseline
+
+Record the branch and commit identifier before inspection. Repository state changes over time, so a statement about file presence, links, checks, or history is only reproducible when tied to a revision. If the working tree contains local modifications, record that fact separately and do not describe the checkout as identical to the committed revision.
