@@ -32,3 +32,7 @@ Review the README and the first-level directory structure as a new contributor w
 ## 6. Check source and documentation alignment
 
 Compare behavioral claims against the current implementation rather than relying on historical explanations. Focus on names, defaults, control-flow boundaries, input handling, output, and shutdown behavior. Record mismatches with the exact claim and source location. A documentation mismatch is a maintenance finding even when the program itself still runs.
+
+## 7. Review file and directory responsibility
+
+Each directory should have a recognizable purpose, and files should have a natural home. Look for duplicated canonical material, unexplained catch-all folders, and files whose names conceal their audience or role. Do not reorganize a tree solely to make it look uniform; a move is justified when it improves discovery or reduces ambiguity and its references can be updated safely.
