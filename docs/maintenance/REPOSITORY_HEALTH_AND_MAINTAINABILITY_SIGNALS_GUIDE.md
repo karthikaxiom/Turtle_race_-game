@@ -44,3 +44,7 @@ Follow links from the README into overview pages and from those pages into focus
 ## 9. Identify stale or orphaned material
 
 Search for pages that are no longer linked, references to renamed files, outdated instructions, and duplicated explanations that may drift. An unlinked file is not automatically obsolete; it may be intentionally retained as an archive or reference. Determine its purpose before removing it, and document a successor when historical retention is necessary.
+
+## 10. Assess change size and reviewability
+
+Review whether a change has one clear purpose, a comprehensible boundary, and a diff that can be inspected without reconstructing unrelated history. Large changes are not inherently wrong, but they need explicit decomposition or a review plan. Documentation-only work should remain documentation-only unless the task authorizes source changes. A reviewer should be able to identify what changed and why from the commit and pull-request context.
