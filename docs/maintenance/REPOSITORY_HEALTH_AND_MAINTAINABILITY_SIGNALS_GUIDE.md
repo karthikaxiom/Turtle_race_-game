@@ -92,3 +92,7 @@ A defect is a demonstrated mismatch with expected behavior or a stated requireme
 ## 21. Review accessibility of contributor workflows
 
 Check whether instructions are understandable, headings are hierarchical, links are descriptive, and essential information is not communicated by color or layout alone. For interactive behavior, identify keyboard and assistive-technology considerations when they are within project scope. Do not claim accessibility conformance without an appropriate evaluation and evidence.
+
+## 22. Protect privacy and repository hygiene
+
+Inspect examples, logs, screenshots, and issue templates for credentials, personal data, local machine identifiers, or private paths. Avoid committing generated artifacts, caches, and environment-specific files unless they are intentionally part of the project. If sensitive material is discovered, follow the repository's incident and credential-rotation process rather than simply deleting the visible line and assuming exposure is resolved.
