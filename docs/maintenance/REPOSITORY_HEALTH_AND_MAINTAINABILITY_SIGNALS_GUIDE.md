@@ -56,3 +56,7 @@ Commit subjects should describe the intent of the change rather than merely anno
 ## 12. Look for duplicated sources of truth
 
 When the same procedure or fact appears in several places, identify which page owns future updates. Replace unnecessary copies with links and keep only audience-specific context in secondary pages. Duplication is especially risky for setup steps, behavioral descriptions, and checklists because a later edit may update only one copy.
+
+## 13. Check dependency declarations against actual use
+
+Compare declared dependencies and runtime imports with the current source and documented setup. Distinguish standard-library modules from external packages and identify platform-provided requirements such as graphical libraries or desktop services. Do not add a dependency merely because a tool was used during maintenance; record only requirements needed by the project or its supported workflow.
