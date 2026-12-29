@@ -64,3 +64,7 @@ Compare declared dependencies and runtime imports with the current source and do
 ## 14. Review setup instructions for reproducibility
 
 A setup guide should state prerequisites, working directory, commands, expected outcome, and known environmental constraints. Commands should not rely on hidden local paths, personal credentials, or unstated shell state. Where behavior depends on a graphical desktop, say so rather than implying that a headless environment is equivalent.
+
+## 15. Evaluate verification coverage by risk
+
+Map important behavior and failure boundaries to checks that can observe them. A short manual checklist may be appropriate for a small graphical program, while automated checks may suit deterministic logic. Avoid claiming comprehensive coverage from a narrow smoke test. State which behaviors were exercised, which were not, and why the chosen evidence is proportionate.
