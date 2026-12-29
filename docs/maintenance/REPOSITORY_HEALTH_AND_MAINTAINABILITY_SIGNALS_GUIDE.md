@@ -36,3 +36,7 @@ Compare behavioral claims against the current implementation rather than relying
 ## 7. Review file and directory responsibility
 
 Each directory should have a recognizable purpose, and files should have a natural home. Look for duplicated canonical material, unexplained catch-all folders, and files whose names conceal their audience or role. Do not reorganize a tree solely to make it look uniform; a move is justified when it improves discovery or reduces ambiguity and its references can be updated safely.
+
+## 8. Evaluate navigation paths
+
+Follow links from the README into overview pages and from those pages into focused details. Verify that destinations exist in the target revision and that link text communicates the destination. Check both forward navigation and the reader's route back to a stable overview. A page can be accurate yet difficult to maintain if readers cannot discover it.
