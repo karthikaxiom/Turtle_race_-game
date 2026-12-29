@@ -96,3 +96,7 @@ Check whether instructions are understandable, headings are hierarchical, links 
 ## 22. Protect privacy and repository hygiene
 
 Inspect examples, logs, screenshots, and issue templates for credentials, personal data, local machine identifiers, or private paths. Avoid committing generated artifacts, caches, and environment-specific files unless they are intentionally part of the project. If sensitive material is discovered, follow the repository's incident and credential-rotation process rather than simply deleting the visible line and assuming exposure is resolved.
+
+## 23. Keep generated and temporary files intentional
+
+Determine whether generated files are required for a reproducible build or are incidental outputs. Explain the role of committed generated artifacts and how they are refreshed. Keep transient caches, editor state, and local runtime output out of version control unless a documented workflow requires them.
