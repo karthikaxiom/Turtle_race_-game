@@ -124,3 +124,7 @@ Do not include credentials, private contact details, personal data, or confident
 ## 29. Review the record as part of the change
 
 Check that the record matches the final diff, the named revision, and the verification actually performed. Remove stale draft language and unresolved placeholders before merging. A decision record that contradicts the delivered change is worse than no record.
+
+## 30. Make the audit trail navigable
+
+Use a descriptive title, a predictable location, and links to the related change or issue where available. Add the record to an appropriate index when it is intended as a maintained reference. Avoid adding every small record to the top-level landing page.
