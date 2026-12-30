@@ -100,3 +100,7 @@ Document limitations that remain after the decision, including unsupported envir
 ## 23. Make follow-up actions actionable
 
 Each follow-up should name a concrete action and an observable completion condition. Assign an owner only when one is known and accepted. Avoid creating broad tasks that cannot be verified or closed.
+
+## 24. Keep the record proportionate
+
+Use the shortest record that preserves the reasoning future maintainers need. A concise entry can be sufficient for a contained decision; a higher-impact change may need a structured explanation. Repeated boilerplate adds noise and makes important context harder to find.
