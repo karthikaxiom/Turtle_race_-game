@@ -52,3 +52,7 @@ Label facts that were directly observed, assumptions used for planning, and ques
 ## 11. Describe alternatives considered
 
 Record realistic alternatives, including the option to make no change. Explain why each was accepted or rejected using the same constraints and evidence. A list of options without reasoning does not preserve useful decision context.
+
+## 12. Explain the trade-off
+
+Every meaningful choice may improve one aspect while adding cost or risk elsewhere. State the relevant trade-off plainly, such as simpler navigation versus more files, or broader compatibility versus a narrower tested support claim.
