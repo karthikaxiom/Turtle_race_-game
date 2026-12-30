@@ -88,3 +88,7 @@ Prefer repository-relative links for files in the same repository and stable iss
 ## 20. Preserve rejected options without over-documenting
 
 Retain alternatives when their rejection may be questioned later or when they reveal a meaningful constraint. Omit speculative brainstorming that did not influence the decision. The goal is useful context, not a transcript of every thought.
+
+## 21. Record deferred work explicitly
+
+If an issue is postponed, state what remains unresolved, why it was deferred, and what condition should trigger reconsideration. Avoid vague “later” commitments. A deferred item should not be mistaken for a completed fix.
