@@ -120,3 +120,7 @@ When a decision is reversed or replaced, link the newer record and state what ch
 ## 28. Protect sensitive information
 
 Do not include credentials, private contact details, personal data, or confidential material in decision records. Link to an access-controlled source when necessary and ensure the public record contains only information appropriate for the repository.
+
+## 29. Review the record as part of the change
+
+Check that the record matches the final diff, the named revision, and the verification actually performed. Remove stale draft language and unresolved placeholders before merging. A decision record that contradicts the delivered change is worse than no record.
