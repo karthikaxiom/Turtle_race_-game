@@ -96,3 +96,7 @@ If an issue is postponed, state what remains unresolved, why it was deferred, an
 ## 22. Explain accepted limitations
 
 Document limitations that remain after the decision, including unsupported environments, manual checks, incomplete evidence, or known behavior boundaries. State their practical impact and avoid presenting a limitation as resolved merely because it has been recorded.
+
+## 23. Make follow-up actions actionable
+
+Each follow-up should name a concrete action and an observable completion condition. Assign an owner only when one is known and accepted. Avoid creating broad tasks that cannot be verified or closed.
