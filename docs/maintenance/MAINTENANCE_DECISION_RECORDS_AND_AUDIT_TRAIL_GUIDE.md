@@ -24,3 +24,7 @@ Record the responsible role or contributor and the people who reviewed the chang
 ## 4. Pin the repository revision
 
 Include the branch and commit identifier used as the decision baseline. If the decision is recorded in the same change, identify the prior revision that was inspected. This avoids ambiguity when the repository moves after the record is written.
+
+## 5. Describe the problem or opportunity
+
+Explain the observed condition that made a decision necessary. Include the affected file, workflow, behavior, or contributor task. Separate the symptom from a suspected cause and avoid presenting an unverified diagnosis as fact.
