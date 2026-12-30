@@ -60,3 +60,7 @@ Every meaningful choice may improve one aspect while adding cost or risk elsewhe
 ## 13. Document why the selected option fits
 
 Connect the chosen action to the stated problem, evidence, and constraints. Avoid relying on authority or preference alone. The rationale should be understandable to a maintainer who was not part of the original discussion.
+
+## 14. Record expected effects
+
+Describe the intended effect on contributors, users, source behavior, documentation, or maintenance effort. Keep expected outcomes separate from verified outcomes; a decision record is not proof that the implementation achieved its goal.
