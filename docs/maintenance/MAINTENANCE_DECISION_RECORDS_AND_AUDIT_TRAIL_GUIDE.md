@@ -104,3 +104,7 @@ Each follow-up should name a concrete action and an observable completion condit
 ## 24. Keep the record proportionate
 
 Use the shortest record that preserves the reasoning future maintainers need. A concise entry can be sufficient for a contained decision; a higher-impact change may need a structured explanation. Repeated boilerplate adds noise and makes important context harder to find.
+
+## 25. Use consistent terminology
+
+Use repository terms and file names consistently across the decision, diff, and related documentation. If a term changes, explain the mapping to its former meaning. Consistent vocabulary improves searchability and reduces ambiguity.
