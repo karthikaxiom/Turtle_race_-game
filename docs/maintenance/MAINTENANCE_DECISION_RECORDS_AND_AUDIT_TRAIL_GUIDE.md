@@ -116,3 +116,7 @@ Do not rewrite a record to make the original choice appear inevitable after the 
 ## 27. Handle changed decisions transparently
 
 When a decision is reversed or replaced, link the newer record and state what changed. Do not silently edit history in a way that erases why the earlier decision was reasonable under its original conditions.
+
+## 28. Protect sensitive information
+
+Do not include credentials, private contact details, personal data, or confidential material in decision records. Link to an access-controlled source when necessary and ensure the public record contains only information appropriate for the repository.
