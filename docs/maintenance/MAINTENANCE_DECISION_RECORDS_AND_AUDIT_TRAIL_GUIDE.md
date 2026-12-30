@@ -48,3 +48,7 @@ Link or identify the source, check, observation, issue, or discussion that suppo
 ## 10. Separate facts from assumptions
 
 Label facts that were directly observed, assumptions used for planning, and questions that remain unanswered. If an assumption later proves false, the record should make it possible to see which conclusion needs review.
+
+## 11. Describe alternatives considered
+
+Record realistic alternatives, including the option to make no change. Explain why each was accepted or rejected using the same constraints and evidence. A list of options without reasoning does not preserve useful decision context.
