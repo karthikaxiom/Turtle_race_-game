@@ -128,3 +128,7 @@ Check that the record matches the final diff, the named revision, and the verifi
 ## 30. Make the audit trail navigable
 
 Use a descriptive title, a predictable location, and links to the related change or issue where available. Add the record to an appropriate index when it is intended as a maintained reference. Avoid adding every small record to the top-level landing page.
+
+## 31. Revisit records when context changes
+
+Review a decision when dependencies, source behavior, supported environments, repository structure, or project goals change materially. The record should guide reconsideration, not freeze a choice indefinitely.
