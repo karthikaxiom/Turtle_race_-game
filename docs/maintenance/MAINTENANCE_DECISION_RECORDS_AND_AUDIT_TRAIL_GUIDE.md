@@ -1,0 +1,14 @@
+# Maintenance Decision Records and Audit Trail Guide
+
+## Purpose
+
+This guide explains how to create useful, proportionate records for repository maintenance decisions. It covers the reasoning behind a change, the evidence considered, alternatives, review outcomes, and follow-up. The aim is not to create paperwork for every edit; it is to preserve context when a future maintainer would otherwise have to reconstruct why a decision was made.
+
+## Scope and working method
+
+Use this guide for decisions with lasting consequences: changing canonical documentation, altering supported environments, reorganizing files, adjusting verification expectations, accepting known limitations, or deferring a material issue. Keep routine low-risk edits lightweight. Records should describe the revision actually inspected and distinguish confirmed observations from assumptions, proposals, and unresolved questions.
+
+## 1. Decide when a record is warranted
+
+Create a decision record when the rationale is not obvious from the diff, when alternatives were considered, when a trade-off affects future maintainers, or when the change establishes a precedent. A one-line typo correction rarely needs a separate record. A change to the canonical run instructions may deserve one because later contributors need to understand the evidence and compatibility assumptions behind it.
+
