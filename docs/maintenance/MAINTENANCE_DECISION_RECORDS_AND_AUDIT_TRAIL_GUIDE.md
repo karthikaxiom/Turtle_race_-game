@@ -112,3 +112,7 @@ Use repository terms and file names consistently across the decision, diff, and 
 ## 26. Avoid retrospective certainty
 
 Do not rewrite a record to make the original choice appear inevitable after the outcome is known. Preserve the evidence and uncertainty available at decision time. If later evidence changes the conclusion, add a dated follow-up or superseding record.
+
+## 27. Handle changed decisions transparently
+
+When a decision is reversed or replaced, link the newer record and state what changed. Do not silently edit history in a way that erases why the earlier decision was reasonable under its original conditions.
