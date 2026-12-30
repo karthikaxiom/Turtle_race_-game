@@ -16,3 +16,7 @@ Create a decision record when the rationale is not obvious from the diff, when a
 ## 2. State the decision in one sentence
 
 Write the chosen action as a clear, testable statement. Avoid opening with a long history or vague wording such as “improve things.” A precise decision lets readers distinguish the outcome from the discussion that led to it.
+
+## 3. Identify the decision owner and reviewers
+
+Record the responsible role or contributor and the people who reviewed the change when that information is relevant and known. Do not invent formal approval roles where the project has none. The record should make responsibility traceable without implying a governance structure that does not exist.
