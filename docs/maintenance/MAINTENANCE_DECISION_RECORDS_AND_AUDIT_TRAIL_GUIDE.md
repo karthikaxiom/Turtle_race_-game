@@ -44,3 +44,7 @@ Link or identify the source, check, observation, issue, or discussion that suppo
 ## 9. Record evidence, not impressions
 
 Link or identify the source, check, observation, issue, or discussion that supports the decision. Explain what the evidence demonstrates and its limits. Avoid unsupported adjectives such as “safe,” “complete,” or “fully tested.”
+
+## 10. Separate facts from assumptions
+
+Label facts that were directly observed, assumptions used for planning, and questions that remain unanswered. If an assumption later proves false, the record should make it possible to see which conclusion needs review.
