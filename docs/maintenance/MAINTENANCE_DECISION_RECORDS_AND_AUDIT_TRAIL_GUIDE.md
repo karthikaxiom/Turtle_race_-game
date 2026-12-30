@@ -40,3 +40,7 @@ List constraints that materially shaped the outcome, such as compatibility, sour
 ## 8. Record evidence, not impressions
 
 Link or identify the source, check, observation, issue, or discussion that supports the decision. Explain what the evidence demonstrates and its limits. Avoid unsupported adjectives such as “safe,” “complete,” or “fully tested.”
+
+## 9. Record evidence, not impressions
+
+Link or identify the source, check, observation, issue, or discussion that supports the decision. Explain what the evidence demonstrates and its limits. Avoid unsupported adjectives such as “safe,” “complete,” or “fully tested.”
