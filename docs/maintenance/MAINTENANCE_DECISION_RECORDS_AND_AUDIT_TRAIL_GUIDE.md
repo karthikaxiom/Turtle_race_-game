@@ -80,3 +80,7 @@ After the change, report the checks that were actually performed and their outco
 ## 18. Distinguish review from execution
 
 A reviewer reading a diff has not necessarily run the program or exercised a workflow. State whether the evidence came from static inspection, automated execution, manual interaction, or another method. Do not describe review as runtime validation.
+
+## 19. Keep links durable
+
+Prefer repository-relative links for files in the same repository and stable issue or pull-request references for external discussion. Verify that each destination exists at the recorded revision. If a path later moves, update the record or provide a clear successor reference.
