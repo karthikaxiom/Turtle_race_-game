@@ -76,3 +76,7 @@ State what evidence would show that the decision was carried out correctly. Exam
 ## 17. Record verification results accurately
 
 After the change, report the checks that were actually performed and their outcomes. Include relevant revision identity and environment context. Mark checks as not run or blocked where appropriate rather than implying success through omission.
+
+## 18. Distinguish review from execution
+
+A reviewer reading a diff has not necessarily run the program or exercised a workflow. State whether the evidence came from static inspection, automated execution, manual interaction, or another method. Do not describe review as runtime validation.
