@@ -72,3 +72,7 @@ Consider neighboring pages, links, scripts, workflows, issue templates, and down
 ## 16. Define verification before implementation
 
 State what evidence would show that the decision was carried out correctly. Examples include checking target paths, reviewing rendered Markdown, comparing source claims, or running a documented command. Choose checks that match the actual risk.
+
+## 17. Record verification results accurately
+
+After the change, report the checks that were actually performed and their outcomes. Include relevant revision identity and environment context. Mark checks as not run or blocked where appropriate rather than implying success through omission.
