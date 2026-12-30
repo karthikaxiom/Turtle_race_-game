@@ -92,3 +92,7 @@ Retain alternatives when their rejection may be questioned later or when they re
 ## 21. Record deferred work explicitly
 
 If an issue is postponed, state what remains unresolved, why it was deferred, and what condition should trigger reconsideration. Avoid vague “later” commitments. A deferred item should not be mistaken for a completed fix.
+
+## 22. Explain accepted limitations
+
+Document limitations that remain after the decision, including unsupported environments, manual checks, incomplete evidence, or known behavior boundaries. State their practical impact and avoid presenting a limitation as resolved merely because it has been recorded.
