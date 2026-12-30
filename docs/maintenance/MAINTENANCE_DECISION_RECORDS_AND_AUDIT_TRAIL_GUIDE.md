@@ -64,3 +64,7 @@ Connect the chosen action to the stated problem, evidence, and constraints. Avoi
 ## 14. Record expected effects
 
 Describe the intended effect on contributors, users, source behavior, documentation, or maintenance effort. Keep expected outcomes separate from verified outcomes; a decision record is not proof that the implementation achieved its goal.
+
+## 15. Identify potential side effects
+
+Consider neighboring pages, links, scripts, workflows, issue templates, and downstream expectations that may be affected. Mention plausible side effects even when the decision is small, but do not inflate speculative risks into confirmed defects.
