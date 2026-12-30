@@ -36,3 +36,7 @@ State what the decision includes and what it deliberately leaves unchanged. A na
 ## 7. Capture relevant constraints
 
 List constraints that materially shaped the outcome, such as compatibility, source authority, available test environments, repository conventions, or time. Distinguish hard requirements from preferences so future maintainers know which constraints can be reconsidered.
+
+## 8. Record evidence, not impressions
+
+Link or identify the source, check, observation, issue, or discussion that supports the decision. Explain what the evidence demonstrates and its limits. Avoid unsupported adjectives such as “safe,” “complete,” or “fully tested.”
