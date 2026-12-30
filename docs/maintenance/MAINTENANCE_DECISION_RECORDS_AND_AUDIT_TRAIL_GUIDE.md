@@ -132,3 +132,7 @@ Use a descriptive title, a predictable location, and links to the related change
 ## 31. Revisit records when context changes
 
 Review a decision when dependencies, source behavior, supported environments, repository structure, or project goals change materially. The record should guide reconsideration, not freeze a choice indefinitely.
+
+## 32. Use a lightweight decision template consistently
+
+For recurring decision types, a compact template can improve completeness without forcing every change into a lengthy report. Useful fields include context, decision, scope, evidence, alternatives, rationale, verification, limitations, and follow-up. Treat fields as prompts rather than mandatory ceremony: omit what genuinely does not apply, mark unknowns clearly, and never fill a section with invented evidence. The template should make the reasoning easier to review, not replace judgment.
