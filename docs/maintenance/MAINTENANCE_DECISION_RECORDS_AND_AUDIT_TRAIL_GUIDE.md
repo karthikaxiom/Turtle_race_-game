@@ -68,3 +68,7 @@ Describe the intended effect on contributors, users, source behavior, documentat
 ## 15. Identify potential side effects
 
 Consider neighboring pages, links, scripts, workflows, issue templates, and downstream expectations that may be affected. Mention plausible side effects even when the decision is small, but do not inflate speculative risks into confirmed defects.
+
+## 16. Define verification before implementation
+
+State what evidence would show that the decision was carried out correctly. Examples include checking target paths, reviewing rendered Markdown, comparing source claims, or running a documented command. Choose checks that match the actual risk.
