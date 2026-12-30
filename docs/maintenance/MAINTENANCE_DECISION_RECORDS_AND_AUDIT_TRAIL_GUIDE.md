@@ -56,3 +56,7 @@ Record realistic alternatives, including the option to make no change. Explain w
 ## 12. Explain the trade-off
 
 Every meaningful choice may improve one aspect while adding cost or risk elsewhere. State the relevant trade-off plainly, such as simpler navigation versus more files, or broader compatibility versus a narrower tested support claim.
+
+## 13. Document why the selected option fits
+
+Connect the chosen action to the stated problem, evidence, and constraints. Avoid relying on authority or preference alone. The rationale should be understandable to a maintainer who was not part of the original discussion.
