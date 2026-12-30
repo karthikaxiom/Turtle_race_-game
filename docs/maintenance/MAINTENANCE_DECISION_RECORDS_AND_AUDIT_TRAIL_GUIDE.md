@@ -20,3 +20,7 @@ Write the chosen action as a clear, testable statement. Avoid opening with a lon
 ## 3. Identify the decision owner and reviewers
 
 Record the responsible role or contributor and the people who reviewed the change when that information is relevant and known. Do not invent formal approval roles where the project has none. The record should make responsibility traceable without implying a governance structure that does not exist.
+
+## 4. Pin the repository revision
+
+Include the branch and commit identifier used as the decision baseline. If the decision is recorded in the same change, identify the prior revision that was inspected. This avoids ambiguity when the repository moves after the record is written.
