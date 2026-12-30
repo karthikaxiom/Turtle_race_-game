@@ -84,3 +84,7 @@ A reviewer reading a diff has not necessarily run the program or exercised a wor
 ## 19. Keep links durable
 
 Prefer repository-relative links for files in the same repository and stable issue or pull-request references for external discussion. Verify that each destination exists at the recorded revision. If a path later moves, update the record or provide a clear successor reference.
+
+## 20. Preserve rejected options without over-documenting
+
+Retain alternatives when their rejection may be questioned later or when they reveal a meaningful constraint. Omit speculative brainstorming that did not influence the decision. The goal is useful context, not a transcript of every thought.
