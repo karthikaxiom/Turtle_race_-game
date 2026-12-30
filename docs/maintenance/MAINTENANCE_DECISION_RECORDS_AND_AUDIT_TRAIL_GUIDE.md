@@ -12,3 +12,7 @@ Use this guide for decisions with lasting consequences: changing canonical docum
 
 Create a decision record when the rationale is not obvious from the diff, when alternatives were considered, when a trade-off affects future maintainers, or when the change establishes a precedent. A one-line typo correction rarely needs a separate record. A change to the canonical run instructions may deserve one because later contributors need to understand the evidence and compatibility assumptions behind it.
 
+
+## 2. State the decision in one sentence
+
+Write the chosen action as a clear, testable statement. Avoid opening with a long history or vague wording such as “improve things.” A precise decision lets readers distinguish the outcome from the discussion that led to it.
