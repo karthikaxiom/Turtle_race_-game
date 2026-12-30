@@ -28,3 +28,7 @@ Include the branch and commit identifier used as the decision baseline. If the d
 ## 5. Describe the problem or opportunity
 
 Explain the observed condition that made a decision necessary. Include the affected file, workflow, behavior, or contributor task. Separate the symptom from a suspected cause and avoid presenting an unverified diagnosis as fact.
+
+## 6. Define the scope boundary
+
+State what the decision includes and what it deliberately leaves unchanged. A narrow scope helps reviewers detect accidental expansion and gives future maintainers a clear reference when a related request appears.
