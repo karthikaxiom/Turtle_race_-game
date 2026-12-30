@@ -108,3 +108,7 @@ Use the shortest record that preserves the reasoning future maintainers need. A 
 ## 25. Use consistent terminology
 
 Use repository terms and file names consistently across the decision, diff, and related documentation. If a term changes, explain the mapping to its former meaning. Consistent vocabulary improves searchability and reduces ambiguity.
+
+## 26. Avoid retrospective certainty
+
+Do not rewrite a record to make the original choice appear inevitable after the outcome is known. Preserve the evidence and uncertainty available at decision time. If later evidence changes the conclusion, add a dated follow-up or superseding record.
