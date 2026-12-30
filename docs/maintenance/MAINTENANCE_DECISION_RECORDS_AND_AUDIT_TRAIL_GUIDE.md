@@ -32,3 +32,7 @@ Explain the observed condition that made a decision necessary. Include the affec
 ## 6. Define the scope boundary
 
 State what the decision includes and what it deliberately leaves unchanged. A narrow scope helps reviewers detect accidental expansion and gives future maintainers a clear reference when a related request appears.
+
+## 7. Capture relevant constraints
+
+List constraints that materially shaped the outcome, such as compatibility, source authority, available test environments, repository conventions, or time. Distinguish hard requirements from preferences so future maintainers know which constraints can be reconsidered.
