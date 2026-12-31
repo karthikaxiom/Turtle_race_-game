@@ -104,3 +104,7 @@ Record the exact message and punctuation when investigating result reporting. Pa
 ## 23. Diagnose missing output conservatively
 
 No visible terminal message may mean the race did not reach the threshold check, the loop never started, or output was not observed in the expected terminal. Gather evidence before selecting a cause.
+
+## 24. Review the shutdown path
+
+After the result branch, the script waits for a screen click before ending the graphics interaction. A window that remains open may be waiting for that expected interaction rather than being stuck.
