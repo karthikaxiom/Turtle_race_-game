@@ -100,3 +100,7 @@ Consider whether the change can be safely reverted and whether it introduces per
 ## 23. Communicate residual risk
 
 State which risks remain after verification and why they were not eliminated. Distinguish low confidence from known defects and identify any environment or coverage limitation that affects the conclusion. Do not use a generic “no known issues” statement to hide untested areas.
+
+## 24. Decide whether broader review is needed
+
+Escalate review when a change crosses module boundaries, alters public behavior, affects compatibility, or has consequences that a single contributor cannot reasonably assess. Seek review from people with relevant context when available; do not invent mandatory approvers.
