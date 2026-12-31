@@ -136,3 +136,7 @@ Write the expected behavior from the current source, then record the actual obse
 ## 31. Check documentation against source
 
 Before updating a diagnostic page, verify relevant statements in main.py. If implementation and documentation disagree, identify the source revision and correct the documentation without changing runtime code.
+
+## 32. Record diagnostic limitations
+
+State what could not be observed, reproduced, or verified. A missing display, unavailable GUI session, or absent traceback limits the conclusion and should remain visible in the record.
