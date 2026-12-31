@@ -52,3 +52,7 @@ Consider the number of affected paths, uncertainty, reversibility, user impact, 
 ## 11. Consider failure modes
 
 Ask how the change could fail, including missing inputs, invalid values, unavailable dependencies, unexpected environment state, and interruption during execution. Focus on plausible failure modes connected to the actual implementation, not generic lists detached from the code.
+
+## 12. Identify regression-sensitive boundaries
+
+Pay special attention to conditionals, loop boundaries, state updates, initialization order, exception paths, and cleanup. Small edits near these boundaries can affect behavior beyond the edited lines. Explain which boundaries were inspected.
