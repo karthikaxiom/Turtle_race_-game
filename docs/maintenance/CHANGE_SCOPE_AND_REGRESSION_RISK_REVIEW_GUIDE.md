@@ -48,3 +48,7 @@ List important behaviors that the change must preserve. Examples include existin
 ## 10. Classify the change by risk
 
 Consider the number of affected paths, uncertainty, reversibility, user impact, and verification difficulty. Use a simple qualitative scale consistently. Do not assign precise numerical scores unless the project defines a scoring method and evidence supports it.
+
+## 11. Consider failure modes
+
+Ask how the change could fail, including missing inputs, invalid values, unavailable dependencies, unexpected environment state, and interruption during execution. Focus on plausible failure modes connected to the actual implementation, not generic lists detached from the code.
