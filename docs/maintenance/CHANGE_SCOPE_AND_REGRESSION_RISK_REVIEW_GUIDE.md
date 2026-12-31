@@ -40,3 +40,7 @@ Follow the relevant data, control, configuration, and documentation relationship
 ## 8. Trace user-visible behavior
 
 Identify what a user or contributor can observe before and after the change. Consider startup, input, normal operation, boundary conditions, output, and shutdown where relevant. Do not assume an internal edit is behavior-neutral without checking its observable path.
+
+## 9. Identify invariants that must remain true
+
+List important behaviors that the change must preserve. Examples include existing input interpretation, ordering, defaults, output wording, or documented prerequisites. Tie each invariant to source or established project requirements rather than personal expectation.
