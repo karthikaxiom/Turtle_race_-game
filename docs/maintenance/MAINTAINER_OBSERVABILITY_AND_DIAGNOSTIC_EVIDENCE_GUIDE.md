@@ -76,3 +76,7 @@ For manual comparisons, keep the same revision, input, environment, and observat
 ## 16. Observe the threshold condition
 
 The finish check uses a strict greater-than comparison against the right-side boundary. A turtle exactly at the boundary does not satisfy that check at that evaluation.
+
+## 17. Respect statement ordering
+
+Within each participant pass, movement and the subsequent threshold check occur in a particular order. Describe the order from the source; do not infer a continuous collision detector.
