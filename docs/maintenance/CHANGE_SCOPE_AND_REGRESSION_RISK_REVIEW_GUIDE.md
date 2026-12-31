@@ -120,3 +120,7 @@ Capture the revision, files changed, rationale, verification performed, findings
 ## 28. Handle deferred fixes deliberately
 
 If a regression risk cannot be resolved within scope, describe the remaining concern and a concrete trigger for follow-up. Avoid leaving vague TODOs or implying that a known issue is harmless without evidence.
+
+## 29. Reassess risk after implementation
+
+Implementation can reveal new dependencies or failure modes that were not visible during planning. Revisit the risk assessment after inspecting the final diff and verification results. Adjust conclusions when evidence changes rather than preserving the initial estimate.
