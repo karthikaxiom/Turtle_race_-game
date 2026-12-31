@@ -92,3 +92,7 @@ The winner is derived from the turtle's pen color when the threshold condition i
 ## 20. Compare the user's guess correctly
 
 The comparison lowercases the winning color and compares it with the original input value. Capitalization in the guess is therefore relevant; do not assume all input variants are normalized.
+
+## 21. Distinguish cancellation from a losing guess
+
+Cancellation prevents the race loop from starting, whereas a non-empty guess can lead to a win or loss message. These are different execution paths and should be reported separately.
