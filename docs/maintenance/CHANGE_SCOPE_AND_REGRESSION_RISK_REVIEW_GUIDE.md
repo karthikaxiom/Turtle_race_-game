@@ -36,3 +36,7 @@ State what the change will not modify, such as runtime behavior, public interfac
 ## 7. Build a dependency map
 
 Follow the relevant data, control, configuration, and documentation relationships from the changed area. Use actual source references rather than assumed architecture. Keep the map focused on dependencies that could influence the requested outcome or its regression risk.
+
+## 8. Trace user-visible behavior
+
+Identify what a user or contributor can observe before and after the change. Consider startup, input, normal operation, boundary conditions, output, and shutdown where relevant. Do not assume an internal edit is behavior-neutral without checking its observable path.
