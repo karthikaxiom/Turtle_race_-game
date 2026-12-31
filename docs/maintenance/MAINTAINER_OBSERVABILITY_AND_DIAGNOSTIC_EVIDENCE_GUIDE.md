@@ -28,3 +28,7 @@ Keep raw observations distinct from explanations. “The prompt returned no valu
 ## 4. Identify the observable surfaces
 
 For this script, relevant surfaces include the graphics window, the text-input dialog, turtle positions and appearance, terminal output, and the final click-to-close interaction. Do not imply hidden telemetry exists.
+
+## 5. Build a source-led execution outline
+
+Trace screen creation, configuration, input collection, turtle creation, race activation, movement, threshold checks, result output, and shutdown in source order. This outline helps locate where an observed symptom could arise.
