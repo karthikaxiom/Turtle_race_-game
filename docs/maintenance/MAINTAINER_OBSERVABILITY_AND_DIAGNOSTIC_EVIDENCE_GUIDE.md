@@ -20,3 +20,7 @@ Record the branch, commit identifier, and working-tree state before investigatin
 ## 2. Define the reported symptom precisely
 
 Rewrite broad descriptions such as “the race is broken” into a visible outcome: prompt absent, window not appearing, no movement, unexpected winner message, or window remaining open. Avoid adding causes to the symptom statement.
+
+## 3. Separate observation from interpretation
+
+Keep raw observations distinct from explanations. “The prompt returned no value” is an observation; “the GUI toolkit failed” is a hypothesis that needs separate evidence.
