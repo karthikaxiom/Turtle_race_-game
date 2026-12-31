@@ -148,3 +148,7 @@ Remove personal paths, usernames, tokens, and unrelated desktop content from sha
 ## 34. Avoid speculative instrumentation claims
 
 Do not describe the project as having structured logs, metrics, tracing, or diagnostic modes unless those mechanisms are present in the inspected revision. Proposed future instrumentation must be labelled as a proposal.
+
+## 35. Choose proportionate next checks
+
+Prefer the smallest source inspection or manual reproduction that can distinguish the leading explanations. Do not expand a narrow report into unrelated testing without a reason.
