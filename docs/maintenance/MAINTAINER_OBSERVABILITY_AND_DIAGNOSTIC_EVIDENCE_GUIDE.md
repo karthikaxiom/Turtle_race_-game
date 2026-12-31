@@ -16,3 +16,7 @@ Separate what the source guarantees, what a particular run visibly demonstrates,
 ## 1. Establish the revision under review
 
 Record the branch, commit identifier, and working-tree state before investigating a report. A conclusion tied to an unidentified revision is difficult to reproduce and may describe code that is no longer current.
+
+## 2. Define the reported symptom precisely
+
+Rewrite broad descriptions such as “the race is broken” into a visible outcome: prompt absent, window not appearing, no movement, unexpected winner message, or window remaining open. Avoid adding causes to the symptom statement.
