@@ -100,3 +100,7 @@ Cancellation prevents the race loop from starting, whereas a non-empty guess can
 ## 22. Capture terminal output verbatim
 
 Record the exact message and punctuation when investigating result reporting. Paraphrased descriptions can conceal whether the win or loss branch actually ran.
+
+## 23. Diagnose missing output conservatively
+
+No visible terminal message may mean the race did not reach the threshold check, the loop never started, or output was not observed in the expected terminal. Gather evidence before selecting a cause.
