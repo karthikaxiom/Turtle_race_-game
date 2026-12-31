@@ -40,3 +40,7 @@ Note Python version, operating system, desktop session, display availability, an
 ## 7. Distinguish launch failure from runtime behavior
 
 A process that fails before creating the window has not demonstrated race-loop behavior. Capture the earliest visible error and identify whether execution reached the relevant source statement.
+
+## 8. Verify prompt handling carefully
+
+The text-input dialog may return a color string or a false-like value when cancelled. Record the actual interaction and avoid treating cancellation as proof of a graphics failure.
