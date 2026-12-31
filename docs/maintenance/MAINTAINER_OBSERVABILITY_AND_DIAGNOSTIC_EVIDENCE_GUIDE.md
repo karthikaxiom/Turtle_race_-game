@@ -144,3 +144,7 @@ State what could not be observed, reproduced, or verified. A missing display, un
 ## 33. Protect private information
 
 Remove personal paths, usernames, tokens, and unrelated desktop content from shared evidence. Retain only details needed to reproduce or understand the reported behavior.
+
+## 34. Avoid speculative instrumentation claims
+
+Do not describe the project as having structured logs, metrics, tracing, or diagnostic modes unless those mechanisms are present in the inspected revision. Proposed future instrumentation must be labelled as a proposal.
