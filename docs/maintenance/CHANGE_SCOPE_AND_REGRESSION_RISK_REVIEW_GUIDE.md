@@ -20,3 +20,7 @@ Identify what must be true after the change and what is merely one possible way 
 ## 3. Establish the baseline revision
 
 Capture the branch and commit identifier before editing. Inspect the committed source and note any local modifications that could affect conclusions. A baseline makes it possible to compare the final state and reproduce the review.
+
+## 4. Identify the files directly in scope
+
+List the files that must change to achieve the outcome. Explain each file's role and why it is included. If the proposed change touches unrelated files, reconsider whether the scope has expanded without a clear need.
