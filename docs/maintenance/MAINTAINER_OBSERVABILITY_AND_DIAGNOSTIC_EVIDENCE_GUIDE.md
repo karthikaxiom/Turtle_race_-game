@@ -64,3 +64,7 @@ The color list and vertical-position list are indexed together during creation. 
 ## 13. Inspect initial placement
 
 The turtles are placed at a common horizontal starting coordinate and separate vertical lanes. Distinguish an initialization placement issue from later movement.
+
+## 14. Treat random movement as variable
+
+Movement uses random values, so two runs need not produce identical trajectories. A different winner alone is not evidence of a regression.
