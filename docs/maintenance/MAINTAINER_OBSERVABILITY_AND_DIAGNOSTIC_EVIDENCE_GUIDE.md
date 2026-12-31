@@ -36,3 +36,7 @@ Trace screen creation, configuration, input collection, turtle creation, race ac
 ## 6. Record environment context
 
 Note Python version, operating system, desktop session, display availability, and relevant turtle/Tk support when known. Mark unknown values explicitly rather than filling them with assumptions.
+
+## 7. Distinguish launch failure from runtime behavior
+
+A process that fails before creating the window has not demonstrated race-loop behavior. Capture the earliest visible error and identify whether execution reached the relevant source statement.
