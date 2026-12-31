@@ -48,3 +48,7 @@ The text-input dialog may return a color string or a false-like value when cance
 ## 9. Preserve input as observed
 
 Capture the exact entered value, including capitalization and surrounding whitespace, when it is safe and necessary to reproduce the behavior. Do not silently normalize the report before comparing it with the code.
+
+## 10. Understand the activation condition
+
+The race starts only when the input result is truthy. A cancelled or empty response leaves the race loop inactive; this is a source-defined branch, not necessarily a crash.
