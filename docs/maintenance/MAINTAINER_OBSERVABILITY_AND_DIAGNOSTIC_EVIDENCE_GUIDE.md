@@ -56,3 +56,7 @@ The race starts only when the input result is truthy. A cancelled or empty respo
 ## 11. Check turtle initialization as a sequence
 
 Review object creation, color assignment, pen-up state, initial coordinates, and collection insertion in order. A partial setup may produce a different visible window from a fully initialized race.
+
+## 12. Compare participant configuration
+
+The color list and vertical-position list are indexed together during creation. When diagnosing a mismatch, verify their lengths and order in the current source rather than relying on an old screenshot.
