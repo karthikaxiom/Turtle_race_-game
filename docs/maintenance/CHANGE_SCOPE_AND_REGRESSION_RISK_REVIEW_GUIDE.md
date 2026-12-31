@@ -104,3 +104,7 @@ State which risks remain after verification and why they were not eliminated. Di
 ## 24. Decide whether broader review is needed
 
 Escalate review when a change crosses module boundaries, alters public behavior, affects compatibility, or has consequences that a single contributor cannot reasonably assess. Seek review from people with relevant context when available; do not invent mandatory approvers.
+
+## 25. Record findings with actionable detail
+
+For each finding, identify the location, observed condition, expected condition, impact, and evidence. Separate blocking defects from suggestions. A finding should give the author enough information to reproduce or evaluate it without guessing.
