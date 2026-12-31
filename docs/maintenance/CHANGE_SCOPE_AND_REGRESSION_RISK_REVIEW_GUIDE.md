@@ -72,3 +72,7 @@ Update documentation when the change alters a documented fact, workflow, or supp
 ## 16. Choose verification for each risk
 
 Match each risk to a check capable of detecting it. Static inspection may verify a link or a source-level invariant, while execution may be required for runtime behavior. A check that cannot observe a suspected failure mode should not be presented as evidence against that risk.
+
+## 17. Define expected results before running checks
+
+Write down what a successful check should demonstrate before execution. Clear expected results reduce confirmation bias and make it easier to distinguish a genuine pass from an ambiguous observation.
