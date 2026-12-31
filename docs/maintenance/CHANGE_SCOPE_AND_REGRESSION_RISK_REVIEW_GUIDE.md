@@ -108,3 +108,7 @@ Escalate review when a change crosses module boundaries, alters public behavior,
 ## 25. Record findings with actionable detail
 
 For each finding, identify the location, observed condition, expected condition, impact, and evidence. Separate blocking defects from suggestions. A finding should give the author enough information to reproduce or evaluate it without guessing.
+
+## 26. Confirm acceptance against the original outcome
+
+Review the completed change against the outcome defined at the start. Confirm that required behavior is addressed and exclusions remain intact. If the outcome changed during implementation, record the reason and obtain appropriate agreement rather than silently redefining success.
