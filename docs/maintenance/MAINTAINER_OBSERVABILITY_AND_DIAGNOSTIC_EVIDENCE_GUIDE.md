@@ -72,3 +72,7 @@ Movement uses random values, so two runs need not produce identical trajectories
 ## 15. Record run conditions for comparisons
 
 For manual comparisons, keep the same revision, input, environment, and observation method where possible. State remaining differences, especially the uncontrolled random progression.
+
+## 16. Observe the threshold condition
+
+The finish check uses a strict greater-than comparison against the right-side boundary. A turtle exactly at the boundary does not satisfy that check at that evaluation.
