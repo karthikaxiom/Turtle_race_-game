@@ -88,3 +88,7 @@ Record whether evidence came from automated checks, source inspection, manual in
 ## 20. Review the complete diff
 
 Inspect the final diff, not only the intended edits. Look for accidental deletions, whitespace damage, duplicated content, unrelated changes, and stale references. Confirm that every changed line contributes to the stated outcome or is required to keep the result coherent.
+
+## 21. Check for hidden scope expansion
+
+Compare the final file list with the original scope. Investigate unexpected generated files, dependency changes, formatting churn, and unrelated documentation edits. Revert unnecessary expansion before review so the meaningful change remains easy to understand.
