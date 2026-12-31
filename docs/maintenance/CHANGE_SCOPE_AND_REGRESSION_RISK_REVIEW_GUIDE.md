@@ -76,3 +76,7 @@ Match each risk to a check capable of detecting it. Static inspection may verify
 ## 17. Define expected results before running checks
 
 Write down what a successful check should demonstrate before execution. Clear expected results reduce confirmation bias and make it easier to distinguish a genuine pass from an ambiguous observation.
+
+## 18. Preserve a regression checklist
+
+List the existing behaviors most likely to be affected and the checks that protect them. Keep the checklist specific to the change and avoid copying a generic test inventory that no reviewer can realistically complete.
