@@ -124,3 +124,7 @@ If a regression risk cannot be resolved within scope, describe the remaining con
 ## 29. Reassess risk after implementation
 
 Implementation can reveal new dependencies or failure modes that were not visible during planning. Revisit the risk assessment after inspecting the final diff and verification results. Adjust conclusions when evidence changes rather than preserving the initial estimate.
+
+## 30. Close the review with a clear disposition
+
+Summarize whether the change meets its stated outcome, what evidence supports that conclusion, and what remains unverified. Use a clear disposition such as accepted, needs revision, or deferred, and explain the reason. A disposition is a review conclusion, not a substitute for the underlying evidence.
