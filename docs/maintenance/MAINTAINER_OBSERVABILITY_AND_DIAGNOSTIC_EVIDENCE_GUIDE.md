@@ -80,3 +80,7 @@ The finish check uses a strict greater-than comparison against the right-side bo
 ## 17. Respect statement ordering
 
 Within each participant pass, movement and the subsequent threshold check occur in a particular order. Describe the order from the source; do not infer a continuous collision detector.
+
+## 18. Account for same-pass processing
+
+After a finish is detected, the loop's remaining statements and participant iteration should be considered when explaining the observed result. Avoid claiming an immediate interruption unless the source performs one.
