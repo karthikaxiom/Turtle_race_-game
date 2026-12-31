@@ -132,3 +132,7 @@ One run can establish that a particular outcome occurred under recorded conditio
 ## 30. Compare expected and observed behavior
 
 Write the expected behavior from the current source, then record the actual observation. If the expectation itself is uncertain, mark it for source review rather than presenting it as fact.
+
+## 31. Check documentation against source
+
+Before updating a diagnostic page, verify relevant statements in main.py. If implementation and documentation disagree, identify the source revision and correct the documentation without changing runtime code.
