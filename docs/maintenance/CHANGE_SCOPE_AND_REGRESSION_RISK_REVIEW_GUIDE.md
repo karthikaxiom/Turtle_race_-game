@@ -84,3 +84,7 @@ List the existing behaviors most likely to be affected and the checks that prote
 ## 19. Distinguish automated and manual evidence
 
 Record whether evidence came from automated checks, source inspection, manual interaction, or documentation review. A successful static review does not prove runtime behavior, and a manual smoke test does not establish broad coverage. Describe each method accurately.
+
+## 20. Review the complete diff
+
+Inspect the final diff, not only the intended edits. Look for accidental deletions, whitespace damage, duplicated content, unrelated changes, and stale references. Confirm that every changed line contributes to the stated outcome or is required to keep the result coherent.
