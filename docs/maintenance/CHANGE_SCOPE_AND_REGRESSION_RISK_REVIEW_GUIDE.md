@@ -24,3 +24,7 @@ Capture the branch and commit identifier before editing. Inspect the committed s
 ## 4. Identify the files directly in scope
 
 List the files that must change to achieve the outcome. Explain each file's role and why it is included. If the proposed change touches unrelated files, reconsider whether the scope has expanded without a clear need.
+
+## 5. Identify adjacent files and workflows
+
+Trace references, imports, documentation links, configuration, and contributor workflows connected to the target files. Adjacent files may not require edits, but they should be considered when assessing impact. Record why they are unaffected when that conclusion matters.
