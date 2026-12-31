@@ -96,3 +96,7 @@ Compare the final file list with the original scope. Investigate unexpected gene
 ## 22. Evaluate reversibility
 
 Consider whether the change can be safely reverted and whether it introduces persistent state or irreversible effects. Document any migration, cleanup, or coordination needed before rollback. Reversibility should be assessed from actual behavior rather than assumed from a small diff.
+
+## 23. Communicate residual risk
+
+State which risks remain after verification and why they were not eliminated. Distinguish low confidence from known defects and identify any environment or coverage limitation that affects the conclusion. Do not use a generic “no known issues” statement to hide untested areas.
