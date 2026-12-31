@@ -68,3 +68,7 @@ The turtles are placed at a common horizontal starting coordinate and separate v
 ## 14. Treat random movement as variable
 
 Movement uses random values, so two runs need not produce identical trajectories. A different winner alone is not evidence of a regression.
+
+## 15. Record run conditions for comparisons
+
+For manual comparisons, keep the same revision, input, environment, and observation method where possible. State remaining differences, especially the uncontrolled random progression.
