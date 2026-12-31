@@ -140,3 +140,7 @@ Before updating a diagnostic page, verify relevant statements in main.py. If imp
 ## 32. Record diagnostic limitations
 
 State what could not be observed, reproduced, or verified. A missing display, unavailable GUI session, or absent traceback limits the conclusion and should remain visible in the record.
+
+## 33. Protect private information
+
+Remove personal paths, usernames, tokens, and unrelated desktop content from shared evidence. Retain only details needed to reproduce or understand the reported behavior.
