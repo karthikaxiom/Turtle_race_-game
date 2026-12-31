@@ -92,3 +92,7 @@ Inspect the final diff, not only the intended edits. Look for accidental deletio
 ## 21. Check for hidden scope expansion
 
 Compare the final file list with the original scope. Investigate unexpected generated files, dependency changes, formatting churn, and unrelated documentation edits. Revert unnecessary expansion before review so the meaningful change remains easy to understand.
+
+## 22. Evaluate reversibility
+
+Consider whether the change can be safely reverted and whether it introduces persistent state or irreversible effects. Document any migration, cleanup, or coordination needed before rollback. Reversibility should be assessed from actual behavior rather than assumed from a small diff.
