@@ -116,3 +116,7 @@ Review the completed change against the outcome defined at the start. Confirm th
 ## 27. Update the change record
 
 Capture the revision, files changed, rationale, verification performed, findings, and residual limitations. Keep the record concise and link to durable evidence where available. Do not claim checks or approvals that did not occur.
+
+## 28. Handle deferred fixes deliberately
+
+If a regression risk cannot be resolved within scope, describe the remaining concern and a concrete trigger for follow-up. Avoid leaving vague TODOs or implying that a known issue is harmless without evidence.
