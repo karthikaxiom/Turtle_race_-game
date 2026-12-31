@@ -96,3 +96,7 @@ The comparison lowercases the winning color and compares it with the original in
 ## 21. Distinguish cancellation from a losing guess
 
 Cancellation prevents the race loop from starting, whereas a non-empty guess can lead to a win or loss message. These are different execution paths and should be reported separately.
+
+## 22. Capture terminal output verbatim
+
+Record the exact message and punctuation when investigating result reporting. Paraphrased descriptions can conceal whether the win or loss branch actually ran.
