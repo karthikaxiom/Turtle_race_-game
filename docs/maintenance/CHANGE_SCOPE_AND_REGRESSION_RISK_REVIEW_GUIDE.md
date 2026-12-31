@@ -32,3 +32,7 @@ Trace references, imports, documentation links, configuration, and contributor w
 ## 6. Define explicit exclusions
 
 State what the change will not modify, such as runtime behavior, public interfaces, dependencies, or unrelated documentation. Exclusions protect against accidental scope creep and help reviewers detect unexpected side effects.
+
+## 7. Build a dependency map
+
+Follow the relevant data, control, configuration, and documentation relationships from the changed area. Use actual source references rather than assumed architecture. Keep the map focused on dependencies that could influence the requested outcome or its regression risk.
