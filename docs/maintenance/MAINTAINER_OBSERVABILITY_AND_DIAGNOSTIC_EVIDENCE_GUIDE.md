@@ -44,3 +44,7 @@ A process that fails before creating the window has not demonstrated race-loop b
 ## 8. Verify prompt handling carefully
 
 The text-input dialog may return a color string or a false-like value when cancelled. Record the actual interaction and avoid treating cancellation as proof of a graphics failure.
+
+## 9. Preserve input as observed
+
+Capture the exact entered value, including capitalization and surrounding whitespace, when it is safe and necessary to reproduce the behavior. Do not silently normalize the report before comparing it with the code.
