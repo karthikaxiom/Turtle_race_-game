@@ -88,3 +88,7 @@ After a finish is detected, the loop's remaining statements and participant iter
 ## 19. Interpret the winner value
 
 The winner is derived from the turtle's pen color when the threshold condition is met. Confirm that the visible participant color and stored pen color correspond before diagnosing a mismatch.
+
+## 20. Compare the user's guess correctly
+
+The comparison lowercases the winning color and compares it with the original input value. Capitalization in the guess is therefore relevant; do not assume all input variants are normalized.
