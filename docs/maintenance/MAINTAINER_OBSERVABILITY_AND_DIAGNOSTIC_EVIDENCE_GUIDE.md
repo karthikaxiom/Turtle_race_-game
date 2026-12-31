@@ -52,3 +52,7 @@ Capture the exact entered value, including capitalization and surrounding whites
 ## 10. Understand the activation condition
 
 The race starts only when the input result is truthy. A cancelled or empty response leaves the race loop inactive; this is a source-defined branch, not necessarily a crash.
+
+## 11. Check turtle initialization as a sequence
+
+Review object creation, color assignment, pen-up state, initial coordinates, and collection insertion in order. A partial setup may produce a different visible window from a fully initialized race.
