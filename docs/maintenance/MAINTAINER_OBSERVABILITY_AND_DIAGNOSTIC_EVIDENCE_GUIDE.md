@@ -60,3 +60,7 @@ Review object creation, color assignment, pen-up state, initial coordinates, and
 ## 12. Compare participant configuration
 
 The color list and vertical-position list are indexed together during creation. When diagnosing a mismatch, verify their lengths and order in the current source rather than relying on an old screenshot.
+
+## 13. Inspect initial placement
+
+The turtles are placed at a common horizontal starting coordinate and separate vertical lanes. Distinguish an initialization placement issue from later movement.
