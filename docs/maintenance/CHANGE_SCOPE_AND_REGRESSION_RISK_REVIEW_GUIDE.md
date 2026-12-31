@@ -68,3 +68,7 @@ A refactor should support the requested outcome or remove a demonstrated mainten
 ## 15. Keep documentation changes aligned
 
 Update documentation when the change alters a documented fact, workflow, or supported expectation. Avoid rewriting unrelated pages. Verify links, names, and instructions against the final source rather than relying on the pre-change state.
+
+## 16. Choose verification for each risk
+
+Match each risk to a check capable of detecting it. Static inspection may verify a link or a source-level invariant, while execution may be required for runtime behavior. A check that cannot observe a suspected failure mode should not be presented as evidence against that risk.
