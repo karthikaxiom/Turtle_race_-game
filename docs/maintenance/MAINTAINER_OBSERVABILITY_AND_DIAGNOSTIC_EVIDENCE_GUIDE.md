@@ -112,3 +112,7 @@ After the result branch, the script waits for a screen click before ending the g
 ## 25. Separate GUI and terminal evidence
 
 The turtle window and terminal are different observation surfaces. Record where an error or message appeared and whether the graphics window remained responsive.
+
+## 26. Preserve error text and traceback
+
+If execution raises an exception, capture the complete traceback and the first relevant project frame. Do not replace it with a guessed summary or omit the exception type.
