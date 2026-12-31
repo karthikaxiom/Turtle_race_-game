@@ -24,3 +24,7 @@ Rewrite broad descriptions such as “the race is broken” into a visible outco
 ## 3. Separate observation from interpretation
 
 Keep raw observations distinct from explanations. “The prompt returned no value” is an observation; “the GUI toolkit failed” is a hypothesis that needs separate evidence.
+
+## 4. Identify the observable surfaces
+
+For this script, relevant surfaces include the graphics window, the text-input dialog, turtle positions and appearance, terminal output, and the final click-to-close interaction. Do not imply hidden telemetry exists.
