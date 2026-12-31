@@ -80,3 +80,7 @@ Write down what a successful check should demonstrate before execution. Clear ex
 ## 18. Preserve a regression checklist
 
 List the existing behaviors most likely to be affected and the checks that protect them. Keep the checklist specific to the change and avoid copying a generic test inventory that no reviewer can realistically complete.
+
+## 19. Distinguish automated and manual evidence
+
+Record whether evidence came from automated checks, source inspection, manual interaction, or documentation review. A successful static review does not prove runtime behavior, and a manual smoke test does not establish broad coverage. Describe each method accurately.
