@@ -1,0 +1,14 @@
+# Maintainer Observability and Diagnostic Evidence Guide
+
+## Purpose
+
+This guide explains how maintainers can reason from observable behavior to carefully bounded diagnostic conclusions in the Turtle Race project. It is a documentation aid, not a claim that the repository contains a logging, telemetry, or automated diagnostics subsystem.
+
+## Scope
+
+The current implementation in `main.py` is authoritative. This guide addresses evidence that can be gathered from source inspection and ordinary manual execution without changing runtime behavior. It does not prescribe speculative instrumentation or claim that unobserved internal states are externally visible.
+
+## Working principle
+
+Separate what the source guarantees, what a particular run visibly demonstrates, what the environment may influence, and what remains unknown. Record the revision and conditions before drawing conclusions.
+
