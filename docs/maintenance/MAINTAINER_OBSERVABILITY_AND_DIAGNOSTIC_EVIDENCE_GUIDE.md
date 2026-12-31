@@ -124,3 +124,7 @@ Direct source statements and reproducible observations are stronger than recolle
 ## 28. Use screenshots with context
 
 A screenshot can show window appearance or a visible state, but usually cannot prove the preceding execution path. Pair it with steps, input, revision, and a short explanation of what it captures.
+
+## 29. Avoid over-reading a single run
+
+One run can establish that a particular outcome occurred under recorded conditions. It cannot establish that random outcomes are deterministic or that a rare failure is impossible.
