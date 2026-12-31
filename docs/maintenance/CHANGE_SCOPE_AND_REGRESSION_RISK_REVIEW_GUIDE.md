@@ -112,3 +112,7 @@ For each finding, identify the location, observed condition, expected condition,
 ## 26. Confirm acceptance against the original outcome
 
 Review the completed change against the outcome defined at the start. Confirm that required behavior is addressed and exclusions remain intact. If the outcome changed during implementation, record the reason and obtain appropriate agreement rather than silently redefining success.
+
+## 27. Update the change record
+
+Capture the revision, files changed, rationale, verification performed, findings, and residual limitations. Keep the record concise and link to durable evidence where available. Do not claim checks or approvals that did not occur.
