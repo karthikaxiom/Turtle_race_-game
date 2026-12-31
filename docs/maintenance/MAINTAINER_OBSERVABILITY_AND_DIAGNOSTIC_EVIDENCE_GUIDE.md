@@ -156,3 +156,7 @@ Prefer the smallest source inspection or manual reproduction that can distinguis
 ## 36. Record a diagnostic disposition
 
 Classify the report as reproduced, not reproduced, environment-dependent, insufficient evidence, or resolved only when the available evidence supports that label. Include the reason and remaining uncertainty.
+
+## 37. Link findings to maintenance work
+
+When a finding leads to a documentation or code change, record the related issue or commit and the exact behavior addressed. Keep the diagnostic record separate from assumptions about future fixes.
