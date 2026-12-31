@@ -12,3 +12,7 @@ The current implementation in `main.py` is authoritative. This guide addresses e
 
 Separate what the source guarantees, what a particular run visibly demonstrates, what the environment may influence, and what remains unknown. Record the revision and conditions before drawing conclusions.
 
+
+## 1. Establish the revision under review
+
+Record the branch, commit identifier, and working-tree state before investigating a report. A conclusion tied to an unidentified revision is difficult to reproduce and may describe code that is no longer current.
