@@ -108,3 +108,7 @@ No visible terminal message may mean the race did not reach the threshold check,
 ## 24. Review the shutdown path
 
 After the result branch, the script waits for a screen click before ending the graphics interaction. A window that remains open may be waiting for that expected interaction rather than being stuck.
+
+## 25. Separate GUI and terminal evidence
+
+The turtle window and terminal are different observation surfaces. Record where an error or message appeared and whether the graphics window remained responsive.
