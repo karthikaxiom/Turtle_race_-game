@@ -120,3 +120,7 @@ If execution raises an exception, capture the complete traceback and the first r
 ## 27. Classify evidence by strength
 
 Direct source statements and reproducible observations are stronger than recollection. Screenshots, exact output, environment notes, and revision identifiers help others assess a report.
+
+## 28. Use screenshots with context
+
+A screenshot can show window appearance or a visible state, but usually cannot prove the preceding execution path. Pair it with steps, input, revision, and a short explanation of what it captures.
