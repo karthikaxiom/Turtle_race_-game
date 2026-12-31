@@ -152,3 +152,7 @@ Do not describe the project as having structured logs, metrics, tracing, or diag
 ## 35. Choose proportionate next checks
 
 Prefer the smallest source inspection or manual reproduction that can distinguish the leading explanations. Do not expand a narrow report into unrelated testing without a reason.
+
+## 36. Record a diagnostic disposition
+
+Classify the report as reproduced, not reproduced, environment-dependent, insufficient evidence, or resolved only when the available evidence supports that label. Include the reason and remaining uncertainty.
