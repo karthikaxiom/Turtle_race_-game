@@ -64,3 +64,7 @@ Check whether the change affects interpreter versions, operating systems, graphi
 ## 14. Decide whether a refactor is necessary
 
 A refactor should support the requested outcome or remove a demonstrated maintenance obstacle. Avoid bundling speculative cleanup with a focused fix. If a refactor is necessary, separate mechanical movement from behavioral change where practical.
+
+## 15. Keep documentation changes aligned
+
+Update documentation when the change alters a documented fact, workflow, or supported expectation. Avoid rewriting unrelated pages. Verify links, names, and instructions against the final source rather than relying on the pre-change state.
