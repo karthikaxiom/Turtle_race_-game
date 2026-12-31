@@ -28,3 +28,7 @@ List the files that must change to achieve the outcome. Explain each file's role
 ## 5. Identify adjacent files and workflows
 
 Trace references, imports, documentation links, configuration, and contributor workflows connected to the target files. Adjacent files may not require edits, but they should be considered when assessing impact. Record why they are unaffected when that conclusion matters.
+
+## 6. Define explicit exclusions
+
+State what the change will not modify, such as runtime behavior, public interfaces, dependencies, or unrelated documentation. Exclusions protect against accidental scope creep and help reviewers detect unexpected side effects.
