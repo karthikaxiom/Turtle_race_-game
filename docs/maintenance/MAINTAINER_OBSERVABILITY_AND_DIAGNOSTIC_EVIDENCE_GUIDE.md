@@ -116,3 +116,7 @@ The turtle window and terminal are different observation surfaces. Record where 
 ## 26. Preserve error text and traceback
 
 If execution raises an exception, capture the complete traceback and the first relevant project frame. Do not replace it with a guessed summary or omit the exception type.
+
+## 27. Classify evidence by strength
+
+Direct source statements and reproducible observations are stronger than recollection. Screenshots, exact output, environment notes, and revision identifiers help others assess a report.
