@@ -44,3 +44,7 @@ Identify what a user or contributor can observe before and after the change. Con
 ## 9. Identify invariants that must remain true
 
 List important behaviors that the change must preserve. Examples include existing input interpretation, ordering, defaults, output wording, or documented prerequisites. Tie each invariant to source or established project requirements rather than personal expectation.
+
+## 10. Classify the change by risk
+
+Consider the number of affected paths, uncertainty, reversibility, user impact, and verification difficulty. Use a simple qualitative scale consistently. Do not assign precise numerical scores unless the project defines a scoring method and evidence supports it.
