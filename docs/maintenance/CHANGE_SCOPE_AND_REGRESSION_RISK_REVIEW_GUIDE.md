@@ -60,3 +60,7 @@ Pay special attention to conditionals, loop boundaries, state updates, initializ
 ## 13. Review compatibility implications
 
 Check whether the change affects interpreter versions, operating systems, graphical environments, dependencies, file formats, or documented setup steps. State only compatibility conclusions supported by evidence; do not generalize from one tested environment.
+
+## 14. Decide whether a refactor is necessary
+
+A refactor should support the requested outcome or remove a demonstrated maintenance obstacle. Avoid bundling speculative cleanup with a focused fix. If a refactor is necessary, separate mechanical movement from behavioral change where practical.
