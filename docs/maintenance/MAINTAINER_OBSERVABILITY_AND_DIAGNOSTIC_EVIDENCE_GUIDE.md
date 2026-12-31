@@ -160,3 +160,7 @@ Classify the report as reproduced, not reproduced, environment-dependent, insuff
 ## 37. Link findings to maintenance work
 
 When a finding leads to a documentation or code change, record the related issue or commit and the exact behavior addressed. Keep the diagnostic record separate from assumptions about future fixes.
+
+## 38. Recheck after a change
+
+Repeat the relevant observation on the resulting revision and compare it with the original evidence. A successful edit or clean diff alone does not demonstrate corrected runtime behavior.
