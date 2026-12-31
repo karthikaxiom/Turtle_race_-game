@@ -12,3 +12,7 @@ Use the current source and repository state as the baseline. Start with the requ
 
 Describe the result the change is intended to achieve in observable terms. Avoid treating a suggested implementation as the outcome unless the user explicitly requires that implementation. A clear outcome gives reviewers a stable basis for evaluating scope and deciding whether the change is complete.
 
+
+## 2. Separate required behavior from implementation preference
+
+Identify what must be true after the change and what is merely one possible way to achieve it. This distinction prevents unnecessary redesign and makes it easier to compare a minimal correction with broader alternatives. Record explicit constraints separately from inferred preferences.
