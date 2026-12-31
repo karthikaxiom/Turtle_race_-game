@@ -16,3 +16,7 @@ Describe the result the change is intended to achieve in observable terms. Avoid
 ## 2. Separate required behavior from implementation preference
 
 Identify what must be true after the change and what is merely one possible way to achieve it. This distinction prevents unnecessary redesign and makes it easier to compare a minimal correction with broader alternatives. Record explicit constraints separately from inferred preferences.
+
+## 3. Establish the baseline revision
+
+Capture the branch and commit identifier before editing. Inspect the committed source and note any local modifications that could affect conclusions. A baseline makes it possible to compare the final state and reproduce the review.
