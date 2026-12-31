@@ -56,3 +56,7 @@ Ask how the change could fail, including missing inputs, invalid values, unavail
 ## 12. Identify regression-sensitive boundaries
 
 Pay special attention to conditionals, loop boundaries, state updates, initialization order, exception paths, and cleanup. Small edits near these boundaries can affect behavior beyond the edited lines. Explain which boundaries were inspected.
+
+## 13. Review compatibility implications
+
+Check whether the change affects interpreter versions, operating systems, graphical environments, dependencies, file formats, or documented setup steps. State only compatibility conclusions supported by evidence; do not generalize from one tested environment.
