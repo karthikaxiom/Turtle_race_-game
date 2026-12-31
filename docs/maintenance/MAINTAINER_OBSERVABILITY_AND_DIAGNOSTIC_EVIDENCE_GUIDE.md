@@ -84,3 +84,7 @@ Within each participant pass, movement and the subsequent threshold check occur 
 ## 18. Account for same-pass processing
 
 After a finish is detected, the loop's remaining statements and participant iteration should be considered when explaining the observed result. Avoid claiming an immediate interruption unless the source performs one.
+
+## 19. Interpret the winner value
+
+The winner is derived from the turtle's pen color when the threshold condition is met. Confirm that the visible participant color and stored pen color correspond before diagnosing a mismatch.
