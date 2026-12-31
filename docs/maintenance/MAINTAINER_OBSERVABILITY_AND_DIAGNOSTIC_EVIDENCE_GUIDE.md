@@ -164,3 +164,7 @@ When a finding leads to a documentation or code change, record the related issue
 ## 38. Recheck after a change
 
 Repeat the relevant observation on the resulting revision and compare it with the original evidence. A successful edit or clean diff alone does not demonstrate corrected runtime behavior.
+
+## 39. Close with a bounded conclusion
+
+Summarize the symptom, revision, environment, evidence, source explanation, checks performed, and limitations. State only what the evidence supports and identify any follow-up needed.
