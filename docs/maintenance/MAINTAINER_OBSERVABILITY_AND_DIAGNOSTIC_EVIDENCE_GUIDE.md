@@ -32,3 +32,7 @@ For this script, relevant surfaces include the graphics window, the text-input d
 ## 5. Build a source-led execution outline
 
 Trace screen creation, configuration, input collection, turtle creation, race activation, movement, threshold checks, result output, and shutdown in source order. This outline helps locate where an observed symptom could arise.
+
+## 6. Record environment context
+
+Note Python version, operating system, desktop session, display availability, and relevant turtle/Tk support when known. Mark unknown values explicitly rather than filling them with assumptions.
