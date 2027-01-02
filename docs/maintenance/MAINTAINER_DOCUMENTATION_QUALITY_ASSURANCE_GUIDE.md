@@ -120,3 +120,7 @@ Use a table only when readers need to compare structured attributes. Give column
 ## 27. Check image context
 
 Ensure each image supports the surrounding explanation and has an accurate caption or alternative description when needed. Remove screenshots that are stale, redundant, or expose unrelated private information.
+
+## 28. Avoid unnecessary duplication
+
+Search nearby documentation before adding repeated explanations. Prefer a canonical page and link to it, while retaining only the context a reader needs at the point of use.
