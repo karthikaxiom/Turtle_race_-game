@@ -124,3 +124,7 @@ Ensure each image supports the surrounding explanation and has an accurate capti
 ## 28. Avoid unnecessary duplication
 
 Search nearby documentation before adding repeated explanations. Prefer a canonical page and link to it, while retaining only the context a reader needs at the point of use.
+
+## 29. Preserve useful historical context
+
+Dated maintenance records can explain why a decision was made, but clearly distinguish them from current behavior specifications. Link to current guidance where appropriate.
