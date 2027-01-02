@@ -136,3 +136,7 @@ Identify untested platforms, unavailable environments, manual-only checks, and a
 ## 31. Review privacy and security
 
 Inspect examples, screenshots, paths, and copied diagnostics for personal information or secrets. Share only what is necessary for the documentation purpose.
+
+## 32. Check maintenance ownership
+
+Make clear which page is canonical and who or what process should keep it current. If no owner is defined, identify the maintenance responsibility without inventing a named owner.
