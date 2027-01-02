@@ -44,3 +44,7 @@ Use the same name for a concept throughout a page and across linked pages. Expla
 ## 8. Review heading hierarchy
 
 Use headings to expose the page's logical structure. Avoid skipped levels, headings that merely decorate paragraphs, and long sequences of headings with no explanatory content.
+
+## 9. Make titles descriptive
+
+A title should communicate the page's subject and intended value without requiring the reader to open it. Avoid vague labels such as “notes” when a more specific name is available.
