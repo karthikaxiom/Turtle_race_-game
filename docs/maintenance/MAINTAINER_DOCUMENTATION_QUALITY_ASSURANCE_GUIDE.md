@@ -72,3 +72,7 @@ Briefly define technical terms that a reader needs to understand the page. Avoid
 ## 15. Use lists for parallel items
 
 Use bullets for comparable items and numbered lists for ordered procedures. Keep list items grammatically consistent and avoid mixing instructions, rationale, and warnings without clear labels.
+
+## 16. Review code formatting
+
+Put filenames, paths, identifiers, commands, and literal values in code formatting. Check spelling and capitalization carefully because readers may copy these references.
