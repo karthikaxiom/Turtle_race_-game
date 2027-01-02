@@ -16,3 +16,7 @@ A documentation change should make a specific reader task easier while remaining
 ## 1. Identify the reader task
 
 State what the intended reader is trying to do: understand startup, inspect input behavior, reproduce a symptom, review a change, or navigate the repository. A page without a clear task is difficult to evaluate for usefulness.
+
+## 2. Define the page's responsibility
+
+Give each page a distinct purpose and boundary. If a topic already has a canonical explanation, extend or link that page instead of creating a competing account.
