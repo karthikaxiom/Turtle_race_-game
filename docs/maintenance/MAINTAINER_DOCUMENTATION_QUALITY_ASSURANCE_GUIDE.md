@@ -20,3 +20,7 @@ State what the intended reader is trying to do: understand startup, inspect inpu
 ## 2. Define the page's responsibility
 
 Give each page a distinct purpose and boundary. If a topic already has a canonical explanation, extend or link that page instead of creating a competing account.
+
+## 3. Confirm source authority
+
+Inspect the current main.py before documenting runtime behavior. Treat historical notes, screenshots, and recollection as supporting context rather than authority over the implementation.
