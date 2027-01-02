@@ -128,3 +128,7 @@ Search nearby documentation before adding repeated explanations. Prefer a canoni
 ## 29. Preserve useful historical context
 
 Dated maintenance records can explain why a decision was made, but clearly distinguish them from current behavior specifications. Link to current guidance where appropriate.
+
+## 30. State limitations honestly
+
+Identify untested platforms, unavailable environments, manual-only checks, and assumptions. Do not convert absence of a reported issue into a guarantee of correctness.
