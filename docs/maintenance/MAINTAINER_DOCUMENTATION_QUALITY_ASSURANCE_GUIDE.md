@@ -32,3 +32,7 @@ Record the commit or revision used for source-sensitive review. This allows a la
 ## 5. Separate fact from guidance
 
 Label source-derived behavior, recommended review practice, and hypothetical examples distinctly. Readers should not mistake a suggested workflow for functionality implemented by the project.
+
+## 6. Check every behavioral claim
+
+For each statement about execution, identify the relevant source construct or verify it during a controlled manual run. Remove or qualify claims that cannot be supported.
