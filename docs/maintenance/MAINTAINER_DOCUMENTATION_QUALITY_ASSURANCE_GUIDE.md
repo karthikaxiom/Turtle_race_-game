@@ -76,3 +76,7 @@ Use bullets for comparable items and numbered lists for ordered procedures. Keep
 ## 16. Review code formatting
 
 Put filenames, paths, identifiers, commands, and literal values in code formatting. Check spelling and capitalization carefully because readers may copy these references.
+
+## 17. Make examples reproducible
+
+State prerequisites, inputs, actions, and expected observations for examples. Mark illustrative or hypothetical examples so readers do not treat them as verified project output.
