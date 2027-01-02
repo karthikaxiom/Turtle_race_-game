@@ -40,3 +40,7 @@ For each statement about execution, identify the relevant source construct or ve
 ## 7. Validate terminology
 
 Use the same name for a concept throughout a page and across linked pages. Explain project-specific terms at first use and avoid introducing alternate names that could imply different behavior.
+
+## 8. Review heading hierarchy
+
+Use headings to expose the page's logical structure. Avoid skipped levels, headings that merely decorate paragraphs, and long sequences of headings with no explanatory content.
