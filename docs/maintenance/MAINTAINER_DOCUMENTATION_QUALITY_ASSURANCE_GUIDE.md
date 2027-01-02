@@ -28,3 +28,7 @@ Inspect the current main.py before documenting runtime behavior. Treat historica
 ## 4. Pin the reviewed revision
 
 Record the commit or revision used for source-sensitive review. This allows a later maintainer to distinguish an outdated statement from a mistake in the original review.
+
+## 5. Separate fact from guidance
+
+Label source-derived behavior, recommended review practice, and hypothetical examples distinctly. Readers should not mistake a suggested workflow for functionality implemented by the project.
