@@ -112,3 +112,7 @@ Compare terminology, source references, and stated boundaries across pages that 
 ## 25. Review accessibility
 
 Use meaningful heading order, descriptive links, readable wording, and text alternatives where images are included. Do not rely on color or visual position alone to convey essential meaning.
+
+## 26. Keep tables purposeful
+
+Use a table only when readers need to compare structured attributes. Give columns clear headings, keep cells concise, and prefer lists when the relationship is sequential or narrative.
