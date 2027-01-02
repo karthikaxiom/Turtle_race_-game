@@ -100,3 +100,7 @@ Add a page to the most relevant section of the documentation index. Use a concis
 ## 22. Keep navigation balanced
 
 Group related pages under meaningful categories. If one category becomes unwieldy, consider a focused sub-index rather than adding arbitrary headings or repeated links.
+
+## 23. Check link text quality
+
+Use descriptive link labels that make sense out of context. Avoid repeated labels such as “here” when several destinations appear on the same page.
