@@ -96,3 +96,7 @@ Review external destinations when practical and avoid relying on a link as the o
 ## 21. Verify index placement
 
 Add a page to the most relevant section of the documentation index. Use a concise description that tells readers why the link is useful, and avoid duplicate entries.
+
+## 22. Keep navigation balanced
+
+Group related pages under meaningful categories. If one category becomes unwieldy, consider a focused sub-index rather than adding arbitrary headings or repeated links.
