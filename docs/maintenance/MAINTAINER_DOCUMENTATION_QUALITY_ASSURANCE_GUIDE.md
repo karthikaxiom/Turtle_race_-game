@@ -80,3 +80,7 @@ Put filenames, paths, identifiers, commands, and literal values in code formatti
 ## 17. Make examples reproducible
 
 State prerequisites, inputs, actions, and expected observations for examples. Mark illustrative or hypothetical examples so readers do not treat them as verified project output.
+
+## 18. Avoid fabricated output
+
+Only present terminal output or screenshots as actual project evidence when captured from a real run. Otherwise label the content as illustrative and avoid implying execution occurred.
