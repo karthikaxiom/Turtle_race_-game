@@ -88,3 +88,7 @@ Only present terminal output or screenshots as actual project evidence when capt
 ## 19. Check internal links
 
 Open each changed relative link and verify that its target exists at the intended repository path. Confirm that renamed or moved pages have no stale references in nearby navigation.
+
+## 20. Check external links proportionately
+
+Review external destinations when practical and avoid relying on a link as the only explanation. If access or availability cannot be checked, say so rather than claiming the destination works.
