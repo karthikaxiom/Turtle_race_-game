@@ -104,3 +104,7 @@ Group related pages under meaningful categories. If one category becomes unwield
 ## 23. Check link text quality
 
 Use descriptive link labels that make sense out of context. Avoid repeated labels such as “here” when several destinations appear on the same page.
+
+## 24. Review cross-page consistency
+
+Compare terminology, source references, and stated boundaries across pages that cover related topics. Resolve contradictions or explain why their scopes differ.
