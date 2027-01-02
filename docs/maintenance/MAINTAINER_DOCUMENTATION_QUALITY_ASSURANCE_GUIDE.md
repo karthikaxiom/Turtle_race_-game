@@ -92,3 +92,7 @@ Open each changed relative link and verify that its target exists at the intende
 ## 20. Check external links proportionately
 
 Review external destinations when practical and avoid relying on a link as the only explanation. If access or availability cannot be checked, say so rather than claiming the destination works.
+
+## 21. Verify index placement
+
+Add a page to the most relevant section of the documentation index. Use a concise description that tells readers why the link is useful, and avoid duplicate entries.
