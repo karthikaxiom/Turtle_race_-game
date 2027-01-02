@@ -60,3 +60,7 @@ Give each paragraph one main idea and enough context to understand it. Split den
 ## 12. Explain sequence explicitly
 
 When order matters, use numbered steps or a clear sequence description. Do not rely on readers to infer ordering from a collection of loosely related bullets.
+
+## 13. Prefer concrete wording
+
+Use direct descriptions of actions and outcomes. Replace ambiguous terms such as “handles” or “works” with the specific operation or observable result where the source supports it.
