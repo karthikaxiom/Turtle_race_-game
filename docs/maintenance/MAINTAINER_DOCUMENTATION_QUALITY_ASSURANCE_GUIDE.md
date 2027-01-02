@@ -140,3 +140,7 @@ Inspect examples, screenshots, paths, and copied diagnostics for personal inform
 ## 32. Check maintenance ownership
 
 Make clear which page is canonical and who or what process should keep it current. If no owner is defined, identify the maintenance responsibility without inventing a named owner.
+
+## 33. Evaluate change size
+
+Keep each documentation update focused enough to review. Separate unrelated reorganizations or topic expansions so reviewers can understand the purpose and evidence for each change.
