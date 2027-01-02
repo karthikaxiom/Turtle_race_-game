@@ -52,3 +52,7 @@ A title should communicate the page's subject and intended value without requiri
 ## 10. Write useful introductions
 
 Open with the page's purpose, scope, and relationship to the source or other documentation. Help readers decide quickly whether the page answers their question.
+
+## 11. Keep paragraphs focused
+
+Give each paragraph one main idea and enough context to understand it. Split dense passages when readers must hold several unrelated conditions in mind.
