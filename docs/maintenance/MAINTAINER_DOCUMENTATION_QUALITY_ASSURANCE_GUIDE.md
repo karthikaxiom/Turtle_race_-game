@@ -132,3 +132,7 @@ Dated maintenance records can explain why a decision was made, but clearly disti
 ## 30. State limitations honestly
 
 Identify untested platforms, unavailable environments, manual-only checks, and assumptions. Do not convert absence of a reported issue into a guarantee of correctness.
+
+## 31. Review privacy and security
+
+Inspect examples, screenshots, paths, and copied diagnostics for personal information or secrets. Share only what is necessary for the documentation purpose.
