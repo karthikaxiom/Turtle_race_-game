@@ -56,3 +56,7 @@ Open with the page's purpose, scope, and relationship to the source or other doc
 ## 11. Keep paragraphs focused
 
 Give each paragraph one main idea and enough context to understand it. Split dense passages when readers must hold several unrelated conditions in mind.
+
+## 12. Explain sequence explicitly
+
+When order matters, use numbered steps or a clear sequence description. Do not rely on readers to infer ordering from a collection of loosely related bullets.
