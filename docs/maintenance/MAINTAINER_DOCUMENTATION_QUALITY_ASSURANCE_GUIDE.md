@@ -84,3 +84,7 @@ State prerequisites, inputs, actions, and expected observations for examples. Ma
 ## 18. Avoid fabricated output
 
 Only present terminal output or screenshots as actual project evidence when captured from a real run. Otherwise label the content as illustrative and avoid implying execution occurred.
+
+## 19. Check internal links
+
+Open each changed relative link and verify that its target exists at the intended repository path. Confirm that renamed or moved pages have no stale references in nearby navigation.
