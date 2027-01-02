@@ -36,3 +36,7 @@ Label source-derived behavior, recommended review practice, and hypothetical exa
 ## 6. Check every behavioral claim
 
 For each statement about execution, identify the relevant source construct or verify it during a controlled manual run. Remove or qualify claims that cannot be supported.
+
+## 7. Validate terminology
+
+Use the same name for a concept throughout a page and across linked pages. Explain project-specific terms at first use and avoid introducing alternate names that could imply different behavior.
