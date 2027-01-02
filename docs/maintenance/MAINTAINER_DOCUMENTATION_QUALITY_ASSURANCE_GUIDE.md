@@ -68,3 +68,7 @@ Use direct descriptions of actions and outcomes. Replace ambiguous terms such as
 ## 14. Define unfamiliar terms
 
 Briefly define technical terms that a reader needs to understand the page. Avoid over-explaining familiar language or expanding into unrelated background material.
+
+## 15. Use lists for parallel items
+
+Use bullets for comparable items and numbered lists for ordered procedures. Keep list items grammatically consistent and avoid mixing instructions, rationale, and warnings without clear labels.
