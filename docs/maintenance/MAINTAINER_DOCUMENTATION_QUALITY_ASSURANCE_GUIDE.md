@@ -48,3 +48,7 @@ Use headings to expose the page's logical structure. Avoid skipped levels, headi
 ## 9. Make titles descriptive
 
 A title should communicate the page's subject and intended value without requiring the reader to open it. Avoid vague labels such as “notes” when a more specific name is available.
+
+## 10. Write useful introductions
+
+Open with the page's purpose, scope, and relationship to the source or other documentation. Help readers decide quickly whether the page answers their question.
