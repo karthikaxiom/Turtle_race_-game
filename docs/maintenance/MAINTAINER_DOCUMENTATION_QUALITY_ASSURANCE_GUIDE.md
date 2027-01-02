@@ -64,3 +64,7 @@ When order matters, use numbered steps or a clear sequence description. Do not r
 ## 13. Prefer concrete wording
 
 Use direct descriptions of actions and outcomes. Replace ambiguous terms such as “handles” or “works” with the specific operation or observable result where the source supports it.
+
+## 14. Define unfamiliar terms
+
+Briefly define technical terms that a reader needs to understand the page. Avoid over-explaining familiar language or expanding into unrelated background material.
