@@ -108,3 +108,7 @@ Use descriptive link labels that make sense out of context. Avoid repeated label
 ## 24. Review cross-page consistency
 
 Compare terminology, source references, and stated boundaries across pages that cover related topics. Resolve contradictions or explain why their scopes differ.
+
+## 25. Review accessibility
+
+Use meaningful heading order, descriptive links, readable wording, and text alternatives where images are included. Do not rely on color or visual position alone to convey essential meaning.
