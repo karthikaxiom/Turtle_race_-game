@@ -144,3 +144,7 @@ Make clear which page is canonical and who or what process should keep it curren
 ## 33. Evaluate change size
 
 Keep each documentation update focused enough to review. Separate unrelated reorganizations or topic expansions so reviewers can understand the purpose and evidence for each change.
+
+## 34. Perform a final reader pass
+
+Read the page from the perspective of its intended audience. Check whether the reader can find the purpose, follow the explanation, understand caveats, and reach the next useful resource.
