@@ -148,3 +148,7 @@ Keep each documentation update focused enough to review. Separate unrelated reor
 ## 34. Perform a final reader pass
 
 Read the page from the perspective of its intended audience. Check whether the reader can find the purpose, follow the explanation, understand caveats, and reach the next useful resource.
+
+## 35. Record review evidence
+
+Summarize the source revision, links checked, examples inspected, and any manual validation performed. State what was not checked so the record does not overstate assurance.
