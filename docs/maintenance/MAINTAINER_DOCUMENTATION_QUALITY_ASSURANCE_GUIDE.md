@@ -116,3 +116,7 @@ Use meaningful heading order, descriptive links, readable wording, and text alte
 ## 26. Keep tables purposeful
 
 Use a table only when readers need to compare structured attributes. Give columns clear headings, keep cells concise, and prefer lists when the relationship is sequential or narrative.
+
+## 27. Check image context
+
+Ensure each image supports the surrounding explanation and has an accurate caption or alternative description when needed. Remove screenshots that are stale, redundant, or expose unrelated private information.
