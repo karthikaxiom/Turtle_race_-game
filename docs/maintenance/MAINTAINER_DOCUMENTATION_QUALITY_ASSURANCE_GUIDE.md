@@ -152,3 +152,7 @@ Read the page from the perspective of its intended audience. Check whether the r
 ## 35. Record review evidence
 
 Summarize the source revision, links checked, examples inspected, and any manual validation performed. State what was not checked so the record does not overstate assurance.
+
+## 36. Approve only supported claims
+
+Before merging, confirm that the page is internally coherent, source-faithful, navigable, and appropriately qualified. Leave unresolved claims out or mark them clearly for later verification.
